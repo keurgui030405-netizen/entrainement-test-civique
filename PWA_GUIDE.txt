@@ -1,0 +1,305 @@
+Transformer une app React simple en PWA
+======================================
+
+Ce guide resume les principes et les etapes appliquees dans ce projet pour transformer une application React/Vite en Progressive Web App avec installation, cache offline, service worker et gestion des mises a jour.
+
+
+1. Ce qu'est une PWA
+--------------------
+
+Une PWA, ou Progressive Web App, est une application web qui peut se comporter comme une application installee.
+
+Elle repose surtout sur trois elements :
+
+- un manifest web, qui decrit le nom de l'app, ses icones, sa couleur, son mode d'affichage et son URL de demarrage ;
+- un service worker, qui tourne en arriere-plan dans le navigateur et peut intercepter les requetes reseau ;
+- une strategie de cache, qui permet de garder les fichiers importants disponibles meme sans connexion.
+
+Dans une app React simple, le but principal est generalement :
+
+- permettre l'installation de l'app sur mobile ou desktop ;
+- charger l'application meme sans connexion apres une premiere visite ;
+- afficher une interface quand l'utilisateur passe offline ;
+- proposer une mise a jour quand une nouvelle version est disponible.
+
+
+2. Installer l'outil PWA
+-----------------------
+
+Avec Vite, l'approche la plus simple est d'utiliser vite-plugin-pwa.
+
+Commande :
+
+  npm install -D vite-plugin-pwa
+
+Le plugin utilise Workbox en interne. Workbox genere le service worker et gere le precache des fichiers produits par le build.
+
+
+3. Configurer vite.config.ts
+----------------------------
+
+Dans vite.config.ts, importer le plugin :
+
+  import { VitePWA } from 'vite-plugin-pwa'
+
+Puis l'ajouter aux plugins Vite :
+
+  VitePWA({
+    registerType: 'prompt',
+    injectRegister: false,
+
+    manifest: {
+      id: '/',
+      name: 'Nom complet de l application',
+      short_name: 'Nom court',
+      description: 'Description de l application',
+      lang: 'fr',
+      theme_color: '#0f766e',
+      background_color: '#ffffff',
+      display: 'standalone',
+      orientation: 'portrait',
+      start_url: '/',
+      scope: '/',
+      icons: [
+        {
+          src: '/pwa-192x192.png',
+          sizes: '192x192',
+          type: 'image/png'
+        },
+        {
+          src: '/pwa-512x512.png',
+          sizes: '512x512',
+          type: 'image/png'
+        },
+        {
+          src: '/maskable-icon-512x512.png',
+          sizes: '512x512',
+          type: 'image/png',
+          purpose: 'maskable'
+        }
+      ]
+    },
+
+    workbox: {
+      globPatterns: ['**/*.{js,css,html,ico,png,svg,webp,woff,woff2,json,webmanifest}'],
+      navigateFallback: '/index.html',
+      cleanupOutdatedCaches: true,
+      clientsClaim: true,
+      skipWaiting: false,
+      runtimeCaching: [
+        {
+          urlPattern: ({ request }) => request.mode === 'navigate',
+          handler: 'NetworkFirst',
+          options: {
+            cacheName: 'pages',
+            networkTimeoutSeconds: 3
+          }
+        },
+        {
+          urlPattern: ({ request }) => ['style', 'script', 'worker'].includes(request.destination),
+          handler: 'StaleWhileRevalidate',
+          options: {
+            cacheName: 'static-resources'
+          }
+        },
+        {
+          urlPattern: ({ request }) => request.destination === 'image',
+          handler: 'CacheFirst',
+          options: {
+            cacheName: 'images'
+          }
+        },
+        {
+          urlPattern: ({ request }) => request.destination === 'font',
+          handler: 'CacheFirst',
+          options: {
+            cacheName: 'fonts'
+          }
+        }
+      ]
+    }
+  })
+
+
+4. Comprendre les strategies de cache
+-------------------------------------
+
+Precache :
+Le precache garde automatiquement les fichiers essentiels du build : index.html, JS, CSS, manifest, icones, etc. Ces fichiers sont disponibles offline apres installation du service worker.
+
+NetworkFirst :
+Le navigateur essaie d'abord le reseau. Si la connexion echoue ou prend trop longtemps, il utilise le cache. C'est utile pour les pages HTML ou les navigations.
+
+StaleWhileRevalidate :
+Le navigateur sert rapidement la version en cache, puis met a jour le cache en arriere-plan. C'est utile pour les fichiers JS/CSS.
+
+CacheFirst :
+Le navigateur utilise d'abord le cache. C'est adapte aux images et polices, qui changent peu.
+
+navigateFallback :
+Pour une SPA React, toutes les routes doivent pouvoir retomber sur index.html. Sans cela, une route comme /settings peut echouer offline.
+
+
+5. Ajouter les icones PWA
+-------------------------
+
+Dans public/, ajouter au minimum :
+
+  public/pwa-192x192.png
+  public/pwa-512x512.png
+  public/maskable-icon-512x512.png
+  public/apple-touch-icon.png
+  public/favicon.svg
+
+Les icones referencees dans le manifest doivent vraiment exister, sinon l'installation peut etre incomplete ou refusee par certains navigateurs.
+
+L'icone maskable sert aux plateformes Android. Elle doit avoir assez de marge pour etre recadree sans couper le logo.
+
+
+6. Ajouter les balises HTML utiles
+----------------------------------
+
+Dans index.html, ajouter les metas et liens principaux :
+
+  <meta name="theme-color" content="#0f766e" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Nom court" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+Le manifest est injecte automatiquement par vite-plugin-pwa au build.
+
+
+7. Enregistrer le service worker dans React
+-------------------------------------------
+
+Creer un fichier de types si necessaire :
+
+  src/vite-env.d.ts
+
+Avec :
+
+  /// <reference types="vite/client" />
+  /// <reference types="vite-plugin-pwa/client" />
+
+Ensuite, dans un composant React racine, utiliser :
+
+  import { useRegisterSW } from 'virtual:pwa-register/react'
+
+  const {
+    offlineReady: [offlineReady, setOfflineReady],
+    needRefresh: [needRefresh, setNeedRefresh],
+    updateServiceWorker,
+  } = useRegisterSW({
+    immediate: true,
+  })
+
+offlineReady indique que l'app est prete a fonctionner hors ligne.
+needRefresh indique qu'une nouvelle version est disponible.
+updateServiceWorker(true) active la nouvelle version et recharge l'app.
+
+
+8. Detecter l'etat offline/online
+---------------------------------
+
+Un hook simple peut suivre l'etat reseau :
+
+  import { useEffect, useState } from 'react'
+
+  export function useOnlineStatus() {
+    const [isOnline, setIsOnline] = useState(() => navigator.onLine)
+
+    useEffect(() => {
+      const handleOnline = () => setIsOnline(true)
+      const handleOffline = () => setIsOnline(false)
+
+      window.addEventListener('online', handleOnline)
+      window.addEventListener('offline', handleOffline)
+
+      return () => {
+        window.removeEventListener('online', handleOnline)
+        window.removeEventListener('offline', handleOffline)
+      }
+    }, [])
+
+    return isOnline
+  }
+
+Cela permet d'afficher une banniere ou un message lorsque l'utilisateur perd la connexion.
+
+
+9. Gerer les mises a jour
+-------------------------
+
+Avec registerType: 'prompt', l'app ne remplace pas brutalement la version ouverte.
+
+Le flux est :
+
+- un nouveau build est deploye ;
+- le service worker detecte une nouvelle version ;
+- needRefresh passe a true ;
+- l'interface affiche une modale "Mise a jour disponible" ;
+- l'utilisateur clique sur "Mettre a jour" ;
+- updateServiceWorker(true) active le nouveau worker et recharge l'app.
+
+C'est plus propre qu'un auto-update silencieux, car l'utilisateur ne perd pas son contexte sans prevenir.
+
+
+10. Supprimer les fichiers PWA manuels en conflit
+-------------------------------------------------
+
+Si vite-plugin-pwa genere le manifest et le service worker, eviter de garder en meme temps :
+
+  public/manifest.webmanifest
+  public/service-worker.js
+
+Ces fichiers peuvent creer deux sources de verite et provoquer des incoherences.
+
+Dans ce projet, ils ont ete supprimes pour laisser vite-plugin-pwa generer :
+
+  dist/manifest.webmanifest
+  dist/sw.js
+  dist/workbox-*.js
+
+
+11. Verifier que tout fonctionne
+--------------------------------
+
+Construire l'app :
+
+  npm run build
+
+Lancer la preview du build :
+
+  npm run preview
+
+Ensuite, dans le navigateur :
+
+- ouvrir l'URL locale ;
+- ouvrir DevTools ;
+- aller dans Application ;
+- verifier Manifest ;
+- verifier Service Workers ;
+- verifier Cache Storage ;
+- cocher Offline ou couper la connexion ;
+- recharger la page.
+
+L'app doit continuer a se charger apres une premiere visite.
+
+
+12. Points importants a retenir
+-------------------------------
+
+Une PWA ne rend pas automatiquement toutes les donnees disponibles offline.
+Elle met en cache ce que tu lui demandes de mettre en cache.
+
+Pour une app statique React, le precache suffit souvent pour l'interface.
+Pour des donnees venant d'une API, il faut ajouter une strategie runtime adaptee ou stocker les donnees localement.
+
+Le service worker ne fonctionne correctement qu'en HTTPS ou sur localhost.
+
+Apres modification du service worker, il faut souvent fermer/reouvrir l'onglet, vider les anciens workers ou tester dans une fenetre privee pour eviter les caches precedents.
+
+Le build de production est indispensable pour tester correctement une PWA. Le mode dev Vite ne represente pas toujours le comportement final.
