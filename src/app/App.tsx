@@ -6,6 +6,7 @@ import { BottomNav } from './components/ui/BottomNav';
 import { OfflineBanner } from './components/ui/OfflineBanner';
 import { Sidebar } from './components/ui/Sidebar';
 import { UpdateAvailableModal } from './components/ui/UpdateAvailableModal';
+import { PWAInstallPrompt } from './components/ui/PWAInstallPrompt';
 import { useOnlineStatus } from './hooks/useOnlineStatus';
 
 import { SplashScreen } from './components/screens/SplashScreen';
@@ -21,6 +22,7 @@ import { ErrorsScreen } from './components/screens/ErrorsScreen';
 import { ProgressionScreen } from './components/screens/ProgressionScreen';
 import { FlashcardsScreen } from './components/screens/FlashcardsScreen';
 import { SettingsScreen } from './components/screens/SettingsScreen';
+import { normalizeObjectiveId, type ObjectiveId } from './lib/questionBank';
 
 type Screen =
   | 'splash'
@@ -46,6 +48,9 @@ export default function App() {
   const [currentScreen, setCurrentScreen] = useState<NavigationState>({ screen: 'splash' });
   const [history, setHistory] = useState<NavigationState[]>([]);
   const [hasCompletedOnboarding, setHasCompletedOnboarding] = useState(false);
+  const [objective, setObjective] = useState<ObjectiveId>(() =>
+    normalizeObjectiveId(localStorage.getItem('userObjective')),
+  );
   const isOnline = useOnlineStatus();
   const {
     offlineReady: [offlineReady, setOfflineReady],
@@ -84,9 +89,14 @@ export default function App() {
 
   const handleObjectiveComplete = (objective: string) => {
     if (objective !== 'skip') {
-      localStorage.setItem('userObjective', objective);
+      handleObjectiveChange(normalizeObjectiveId(objective));
     }
     setCurrentScreen({ screen: 'home' });
+  };
+
+  const handleObjectiveChange = (nextObjective: ObjectiveId) => {
+    localStorage.setItem('userObjective', nextObjective);
+    setObjective(nextObjective);
   };
 
   const handleUpdate = () => {
@@ -111,22 +121,30 @@ export default function App() {
         return <ObjectiveSelectionScreen onComplete={handleObjectiveComplete} />;
 
       case 'home':
-        return <HomeScreen onNavigate={navigate} />;
+        return (
+          <HomeScreen
+            objective={objective}
+            onObjectiveChange={handleObjectiveChange}
+            onNavigate={navigate}
+          />
+        );
 
       case 'themes':
         return <ThemesScreen onNavigate={navigate} onBack={goBack} />;
 
       case 'theme-detail':
-        return <ThemeDetailScreen onNavigate={navigate} onBack={goBack} />;
+        return <ThemeDetailScreen data={currentScreen.data} onNavigate={navigate} onBack={goBack} />;
 
       case 'quiz':
-        return <QuizScreen onNavigate={navigate} onBack={goBack} />;
+        return <QuizScreen data={currentScreen.data} onNavigate={navigate} onBack={goBack} />;
 
       case 'quiz-result':
         return (
           <QuizResultScreen
             score={currentScreen.data?.score || 8}
             total={currentScreen.data?.total || 10}
+            passingScore={currentScreen.data?.passingScore}
+            mode={currentScreen.data?.mode}
             onNavigate={navigate}
           />
         );
@@ -138,7 +156,7 @@ export default function App() {
         return <ErrorsScreen onNavigate={navigate} onBack={goBack} />;
 
       case 'progression':
-        return <ProgressionScreen onBack={goBack} />;
+        return <ProgressionScreen objective={objective} onBack={goBack} />;
 
       case 'flashcards':
         return <FlashcardsScreen onBack={goBack} />;
@@ -147,7 +165,13 @@ export default function App() {
         return <SettingsScreen onBack={goBack} />;
 
       default:
-        return <HomeScreen onNavigate={navigate} />;
+        return (
+          <HomeScreen
+            objective={objective}
+            onObjectiveChange={handleObjectiveChange}
+            onNavigate={navigate}
+          />
+        );
     }
   };
 
@@ -158,8 +182,16 @@ export default function App() {
         offlineReady={offlineReady}
         onDismissOfflineReady={() => setOfflineReady(false)}
       />
+      <PWAInstallPrompt isOnline={isOnline} offlineReady={offlineReady} />
 
-      {showNavigation && <Sidebar active={currentScreen.screen} onNavigate={navigate} />}
+      {showNavigation && (
+        <Sidebar
+          active={currentScreen.screen}
+          objective={objective}
+          onObjectiveChange={handleObjectiveChange}
+          onNavigate={navigate}
+        />
+      )}
 
       <AnimatePresence mode="wait">
         <motion.div

@@ -1,0 +1,2282 @@
+[
+    {
+        "t": "Valeurs",
+        "q": "À quoi correspond la date du 14 juillet ?",
+        "o": [
+            "La fin de la Première Guerre Mondiale",
+            "La Fête Nationale française, commémorant la prise de la Bastille",
+            "La fête de Noël",
+            "L'abolition de l'esclavage"
+        ],
+        "a": 1,
+        "r": "Le 14 juillet est la Fête Nationale. Ce jour-là, on célèbre la France et la prise de la Bastille en 1789."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quel est l’un des symboles de la République française ?",
+        "o": [
+            "Le drapeau européen",
+            "La Tour Eiffel",
+            "Le livre",
+            "La Marseillaise"
+        ],
+        "a": 3,
+        "r": "La Marseillaise est l'hymne national. C'est un symbole de la République française, comme le drapeau tricolore, Marianne et la devise 'Liberté, Égalité, Fraternité'."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Le principe d’égalité signifie que :",
+        "o": [
+            "Tous les citoyens gagnent le même salaire.",
+            "La loi est la même pour tout le monde.",
+            "Tous les citoyens doivent avoir les mêmes idées.",
+            "Tous les citoyens font le même travail."
+        ],
+        "a": 1,
+        "r": "En France, la loi est la même pour tous. Les règles sont les mêmes pour les hommes et pour les femmes, pour les riches et pour les pauvres."
+    },
+    {
+        "t": "Valeurs",
+        "q": "\"Liberté, Égalité, Fraternité\", c’est :",
+        "o": [
+            "Le titre de l'hymne national.",
+            "Une phrase écrite par Victor Hugo.",
+            "La devise de la République française.",
+            "Le nom du Président de la République."
+        ],
+        "a": 2,
+        "r": "C'est la devise de la France. Ces trois mots sont écrits sur les mairies, les écoles et sur les pièces de monnaie."
+    },
+    {
+        "t": "Valeurs",
+        "q": "A-t-on le droit d'insulter publiquement quelqu’un parce qu’il est différent (handicap, apparence physique, sexe…) ?",
+        "o": [
+            "Oui, si c'est pour rire.",
+            "Non, c'est interdit par la loi et puni par la justice.",
+            "Oui, mais seulement sur Internet.",
+            "Oui, si on est en colère."
+        ],
+        "a": 1,
+        "r": "C'est interdit par la loi. On ne peut pas insulter une personne parce qu'elle est différente. La justice punit ces actes."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Certains métiers peuvent-ils être réservés aux hommes ?",
+        "o": [
+            "Oui, si le travail est très physique.",
+            "Oui, pour les travaux dans le bâtiment.",
+            "Non, aucun métier n'est réservé aux hommes.",
+            "Oui, mais seulement dans les entreprises"
+        ],
+        "a": 2,
+        "r": "En France, les femmes et les hommes peuvent faire tous les métiers. La loi interdit de refuser un travail à une personne parce que c'est une femme ou un homme."
+    },
+    {
+        "t": "Institutions",
+        "q": "De quand date la Constitution de la Ve République ?",
+        "o": [
+            "1958",
+            "1946",
+            "1789",
+            "1992"
+        ],
+        "a": 0,
+        "r": "La Constitution de la Ve République date du 4 octobre 1958. Le Général de Gaulle a joué un rôle important dans sa création."
+    },
+    {
+        "t": "Institutions",
+        "q": "Le régime de la France est :",
+        "o": [
+            "Une monarchie",
+            "Un empire",
+            "Une république",
+            "Une dictature"
+        ],
+        "a": 2,
+        "r": "La France est une république. Cela veut dire que le chef de l'État n'est pas un roi et qu'il est choisi par les citoyens."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Lequel de ces symboles représente officiellement la République française ?",
+        "o": [
+            "La Tour Eiffel",
+            "Le coq gaulois",
+            "Le drapeau tricolore",
+            "Le Palais de Versailles"
+        ],
+        "a": 2,
+        "r": "Le drapeau tricolore (bleu, blanc, rouge) est le symbole officiel de la République française."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Où peut-on voir la devise de la République ?",
+        "o": [
+            "Uniquement dans les livres d'histoire",
+            "Sur les bâtiments publics comme les mairies ou les écoles",
+            "Seulement à l'Assemblée Nationale",
+            "Elle n'est inscrite nulle part"
+        ],
+        "a": 1,
+        "r": "La devise 'Liberté, Égalité, Fraternité' est écrite sur les murs des mairies et des écoles."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quels sont des symboles officiels de la République française ?",
+        "o": [
+            "La Tour Eiffel, le Louvre, le vin",
+            "Le drapeau tricolore, Marianne, la Marseillaise",
+            "Le béret, la baguette, le fromage",
+            "La Statue de la Liberté, les Champs-Élysées, l'Arc de Triomphe"
+        ],
+        "a": 1,
+        "r": "Les symboles officiels de la République française sont le drapeau tricolore, Marianne et l'hymne national, la Marseillaise."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qu’est-ce que l’égalité ?",
+        "o": [
+            "Le droit d'avoir les mêmes objets que les autres",
+            "Avoir les mêmes droits et être protégé de la même façon par la loi",
+            "L'obligation de gagner le même salaire que tout le monde",
+            "L'obligation pour tout le monde de s'habiller de la même façon"
+        ],
+        "a": 1,
+        "r": "L'égalité signifie que tous les citoyens ont les mêmes droits. La loi est la même pour tout le monde."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Que signifie la liberté ?",
+        "o": [
+            "Faire tout ce que l'on veut sans aucune règle",
+            "Pouvoir faire ce que l'on veut si on respecte la loi et les autres",
+            "Ne jamais devoir obéir à la police",
+            "Avoir le droit de ne pas respecter le code de la route"
+        ],
+        "a": 1,
+        "r": "La liberté est le droit de faire ce que l'on veut, mais il faut respecter la loi et ne pas déranger les autres."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Que signifie le mot \"fraternité\" dans la devise française ?",
+        "o": [
+            "L'obligation de partager son argent",
+            "La solidarité et l'aide entre les citoyens",
+            "Le respect de tous les membres de sa famille",
+            "Aimer seulement ses amis proches"
+        ],
+        "a": 1,
+        "r": "La fraternité, c'est la solidarité et l'aide entre les citoyens. C'est vivre ensemble dans le respect."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quel animal est un symbole de la France ?",
+        "o": [
+            "Le lion",
+            "L'aigle",
+            "Le coq",
+            "Le dauphin"
+        ],
+        "a": 2,
+        "r": "Le coq est un symbole traditionnel de la France."
+    },
+    {
+        "t": "Société",
+        "q": "Quel est l’un des rôles des associations ?",
+        "o": [
+            "Aider uniquement les Français.",
+            "Aider les personnes ou partager un loisir.",
+            "Punir les gens qui ne respectent pas la loi.",
+            "Fixer le montant des impôts."
+        ],
+        "a": 1,
+        "r": "Les associations servent à être ensemble et à faire des projets (sport, culture, aide). Elles sont ouvertes à tout le monde, pas seulement aux Français."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quel est le nom de l'hymne national ?",
+        "o": [
+            "Le Chant des Partisans",
+            "La Marseillaise",
+            "La France est belle",
+            "L'hymne de la joie"
+        ],
+        "a": 1,
+        "r": "La Marseillaise est la chanson officielle de la France. C'est l'hymne national."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quel symbole de la République française est tricolore ?",
+        "o": [
+            "Marianne",
+            "La devise",
+            "Le drapeau",
+            "La Marseillaise"
+        ],
+        "a": 2,
+        "r": "Le drapeau français est bleu, blanc, rouge. C'est le symbole tricolore de la France."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quelle est la date de la fête nationale française ?",
+        "o": [
+            "Le 8 mai",
+            "Le 11 novembre",
+            "Le 14 juillet",
+            "Le 1er mai"
+        ],
+        "a": 2,
+        "r": "La fête nationale française est le 14 juillet."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quelle est la devise de la République française ?",
+        "o": [
+            "Liberté, Travail, Famille",
+            "Unité, Justice, Progrès",
+            "Liberté, Égalité, Fraternité",
+            "Ordre, Moralité, Patrie"
+        ],
+        "a": 2,
+        "r": "La devise de la République française est 'Liberté, Égalité, Fraternité'."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quelle est la langue officielle de la République française ?",
+        "o": [
+            "L'anglais",
+            "Le français",
+            "L'espagnol",
+            "L'allemand"
+        ],
+        "a": 1,
+        "r": "En France, la seule langue officielle est le français. C'est la langue utilisée par l'État."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quelle est la place de la langue française dans la République ?",
+        "o": [
+            "C'est une langue interdite à l'école.",
+            "C'est la langue officielle de la France.",
+            "C'est une langue étrangère.",
+            "On la parle seulement à Paris."
+        ],
+        "a": 1,
+        "r": "Le français est la langue officielle. C'est la langue de l'école, du travail, de la loi et de l'administration."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quelle liberté permet à chacun d’exprimer ses idées ?",
+        "o": [
+            "La liberté de voyager",
+            "La liberté de travailler",
+            "La liberté d'expression",
+            "La liberté de choisir son sport"
+        ],
+        "a": 2,
+        "r": "La liberté d'expression est le droit de dire ou d'écrire ce que l'on pense."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quelle proposition est correcte ? La liberté d'expression :",
+        "o": [
+            "Elle permet de tout dire, même des insultes.",
+            "Elle permet de s'exprimer, mais elle a des limites.",
+            "C'est un droit réservé uniquement aux journalistes.",
+            "Elle autorise les propos racistes."
+        ],
+        "a": 1,
+        "r": "En France, on est libre de donner son avis. Mais il est interdit par la loi de diffuser de la haine, du racisme ou d'insulter les gens."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quelles sont les couleurs du drapeau français ?",
+        "o": [
+            "Rouge, blanc, or",
+            "Bleu, blanc, rouge",
+            "Vert, blanc, bleu",
+            "Jaune, rouge, noir"
+        ],
+        "a": 1,
+        "r": "Le drapeau français, appelé drapeau tricolore, est composé des couleurs bleu, blanc et rouge."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qu'est-ce que la Marseillaise ?",
+        "o": [
+            "Un monument historique",
+            "Un plat traditionnel français",
+            "L'hymne national de la France",
+            "Le surnom de Paris"
+        ],
+        "a": 2,
+        "r": "La Marseillaise est la chanson officielle (l'hymne) de la France."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qu'est ce qui est traditionnellement organisé sur les Champs Élysées le 14 juillet pour célébrer la fête nationale ?",
+        "o": [
+            "Un grand pique-nique populaire",
+            "Un défilé militaire",
+            "Un concert de musique classique",
+            "Une exposition d'art"
+        ],
+        "a": 1,
+        "r": "Le 14 juillet, c'est un grand défilé militaire sur les Champs-Élysées."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui est Marianne ?",
+        "o": [
+            "Une reine de France célèbre",
+            "Une actrice de cinéma",
+            "Le symbole de la République française",
+            "Une chanteuse connue"
+        ],
+        "a": 2,
+        "r": "Marianne est le symbole de la République française."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Une personne peut-elle changer librement de religion ?",
+        "o": [
+            "Non, on garde la même religion toute sa vie.",
+            "Oui, chacun est libre de choisir sa religion ou de n'en avoir aucune.",
+            "Oui, mais seulement une fois dans sa vie.",
+            "Non, cela est interdit par la loi."
+        ],
+        "a": 1,
+        "r": "En France, la loi dit que chacun est libre de choisir sa religion, d'en changer ou de ne pas avoir de religion."
+    },
+    {
+        "t": "Valeurs",
+        "q": "\"La France est une République indivisible, ..., démocratique et sociale\". Complétez cette phrase extraite de l'article 1er de la Constitution :",
+        "o": [
+            "chrétienne",
+            "laïque",
+            "royale",
+            "riche"
+        ],
+        "a": 1,
+        "r": "Le mot manquant est \"laïque\". Cela veut dire que la France est un pays neutre envers les religions. L'État et la religion sont séparés."
+    },
+    {
+        "t": "Valeurs",
+        "q": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+        "o": [
+            "1946",
+            "1905",
+            "1789",
+            "1871"
+        ],
+        "a": 1,
+        "r": "La loi de séparation des Églises et de l'État a été votée en 1905. Elle établit que l'État est neutre et ne favorise aucune religion."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Que permet le principe de laïcité ?",
+        "o": [
+            "Obliger tout le monde à avoir la même religion",
+            "La liberté de choisir sa religion ou de ne pas avoir de religion",
+            "Enseigner une religion officielle à l'école",
+            "Interdire toutes les fêtes religieuses"
+        ],
+        "a": 1,
+        "r": "La laïcité garantit la liberté de chacun. On peut choisir une religion ou ne pas croire en Dieu. L'État ne finance aucune religion."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quel droit est garanti par la laïcité ?",
+        "o": [
+            "Le droit d'imposer sa religion aux autres",
+            "La liberté de croire ou de ne pas croire",
+            "Le droit d'interdire toutes les religions",
+            "Le droit de refuser les lois de la République"
+        ],
+        "a": 1,
+        "r": "La laïcité permet à chacun de choisir sa religion, ou de ne pas en avoir. Mais tout le monde doit respecter la loi française."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Pourquoi le principe de laïcité doit-il être respecté à l'école ?",
+        "o": [
+            "Pour que tous les élèves apprennent la même religion",
+            "Pour que l'école soit neutre et accueille tous les élèves",
+            "Pour que les professeurs imposent leurs idées",
+            "Pour supprimer les cours d'histoire"
+        ],
+        "a": 1,
+        "r": "À l'école, la laïcité protège les élèves. L'enseignement est neutre et tous les enfants sont bienvenus, peu importe leurs croyances."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qu'est-ce que la laïcité ?",
+        "o": [
+            "L'obligation pour tous de pratiquer une religion",
+            "La séparation de l'État et des religions. L'État est neutre.",
+            "Le choix d'une seule religion par l'État",
+            "L'interdiction de prier chez soi"
+        ],
+        "a": 1,
+        "r": "La laïcité, c'est quand l'État et les religions sont séparés. On est libre de croire ou de ne pas croire."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Un enfant peut-il refuser d’aller à l’école pour une raison religieuse ?",
+        "o": [
+            "Oui, la religion est plus importante.",
+            "Non, l'école est obligatoire pour tous.",
+            "Oui, si les parents sont d'accord.",
+            "Oui, mais seulement le vendredi."
+        ],
+        "a": 1,
+        "r": "En France, l'école est obligatoire pour tous les enfants. On ne peut pas refuser d'aller à l'école à cause d'une religion."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Une personne a-t-elle le droit de ne pas croire en une religion ?",
+        "o": [
+            "Non, avoir une religion est obligatoire.",
+            "Oui, chacun est libre de choisir ses idées.",
+            "Oui, mais il faut le déclarer à la police.",
+            "Non, c'est interdit par la loi."
+        ],
+        "a": 1,
+        "r": "En France, vous êtes libre. Vous pouvez avoir une religion, changer de religion, ou ne pas avoir de religion."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui nomme le Premier ministre ?",
+        "o": [
+            "Le Parlement",
+            "Les citoyens français lors des élections",
+            "Le Président de la République",
+            "Le Conseil constitutionnel"
+        ],
+        "a": 2,
+        "r": "Le Premier ministre est nommé par le Président de la République."
+    },
+    {
+        "t": "Institutions",
+        "q": "Le Parlement est composé :",
+        "o": [
+            "Du Président et du Sénat",
+            "De l'Assemblée Nationale et du Conseil Constitutionnel",
+            "De l'Assemblée Nationale et du Sénat",
+            "Du Président et des ministres"
+        ],
+        "a": 2,
+        "r": "Le Parlement français est formé par deux groupes de personnes : l'Assemblée Nationale et le Sénat."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qu'est-ce que le pouvoir exécutif ? Le pouvoir :",
+        "o": [
+            "de voter les lois.",
+            "de juger les crimes.",
+            "d'appliquer les lois.",
+            "de changer la Constitution."
+        ],
+        "a": 2,
+        "r": "Le pouvoir exécutif (le Président et le Gouvernement) sert à diriger le pays et à faire appliquer les lois."
+    },
+    {
+        "t": "Institutions",
+        "q": "Les dirigeants sont élus par les citoyens dans :",
+        "o": [
+            "Une dictature",
+            "Une démocratie",
+            "Une monarchie absolue",
+            "Un empire"
+        ],
+        "a": 1,
+        "r": "En démocratie, les citoyens votent pour choisir leurs représentants."
+    },
+    {
+        "t": "Société",
+        "q": "A-t-on le droit de ne pas respecter une loi ?",
+        "o": [
+            "Oui, si on n'est pas d'accord.",
+            "Non, tout le monde doit respecter la loi.",
+            "Oui, mais seulement les petites lois.",
+            "Non, sauf pour les touristes."
+        ],
+        "a": 1,
+        "r": "En France, tout le monde doit respecter la loi. C'est obligatoire pour tous."
+    },
+    {
+        "t": "Société",
+        "q": "Qui doit respecter la loi ?",
+        "o": [
+            "Seulement les citoyens français.",
+            "Seulement les étrangers.",
+            "Tout le monde (Français et étrangers).",
+            "Seulement la police et les juges."
+        ],
+        "a": 2,
+        "r": "La loi s'applique à toute personne qui se trouve en France : les citoyens, les résidents étrangers, et même les touristes."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quel est le rôle de l'autorité judiciaire ?",
+        "o": [
+            "Commander la police",
+            "Organiser les élections",
+            "Juger les personnes qui ne respectent pas la loi",
+            "Écrire les lois"
+        ],
+        "a": 2,
+        "r": "La justice (les juges) décide si une personne a respecté la loi ou non."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quel pouvoir détient un juge ? Le pouvoir :",
+        "o": [
+            "Exécutif, car il dirige le pays",
+            "Législatif, car il fait les lois",
+            "Judiciaire, car il juge et applique la loi",
+            "Militaire, car il peut décider d'une guerre"
+        ],
+        "a": 2,
+        "r": "Le juge possède le pouvoir judiciaire. Son rôle est de juger si les personnes respectent la loi."
+    },
+    {
+        "t": "Institutions",
+        "q": "L'autorité judiciaire est exercée par :",
+        "o": [
+            "Les policiers et les gendarmes",
+            "Les juges et les magistrats",
+            "Les avocats et les notaires",
+            "Le Président de la République"
+        ],
+        "a": 1,
+        "r": "En France, ce sont les juges (aussi appelés magistrats) qui rendent la justice au tribunal."
+    },
+    {
+        "t": "Institutions",
+        "q": "Que se passe-t-il si un ministre ne respecte pas la loi ?",
+        "o": [
+            "Rien, il a le droit de ne pas respecter la loi.",
+            "Il peut perdre son poste et être jugé au tribunal.",
+            "Il doit juste payer une petite amende.",
+            "Il reçoit un avertissement du Président."
+        ],
+        "a": 1,
+        "r": "Tout le monde doit respecter la loi, même les ministres. S'ils font une faute grave, ils peuvent être jugés comme les autres citoyens."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui est élu lors des élections législatives ?",
+        "o": [
+            "Le Président de la République",
+            "Les conseillers municipaux",
+            "Les députés",
+            "Les sénateurs"
+        ],
+        "a": 2,
+        "r": "Les élections législatives permettent d'élire les députés qui siègent à l'Assemblée Nationale."
+    },
+    {
+        "t": "Institutions",
+        "q": "Combien de députés composent l’Assemblée nationale ?",
+        "o": [
+            "577",
+            "348",
+            "100",
+            "150"
+        ],
+        "a": 0,
+        "r": "L'Assemblée Nationale est composée de 577 députés."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quand sont élus les sénateurs ?",
+        "o": [
+            "Tous les 3 ans",
+            "Tous les 5 ans",
+            "Tous les 4 ans",
+            "Tous les 10 ans"
+        ],
+        "a": 0,
+        "r": "Il y a des élections pour le Sénat tous les 3 ans. On ne change pas tous les sénateurs en même temps."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui est élu lors des élections municipales ?",
+        "o": [
+            "Le Président de la République",
+            "Les conseillers municipaux",
+            "Les députés européens",
+            "Les préfets"
+        ],
+        "a": 1,
+        "r": "Les conseillers municipaux sont élus lors des élections municipales."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui est élu lors des élections présidentielles ?",
+        "o": [
+            "Les députés",
+            "Le Premier Ministre",
+            "Le Président de la République",
+            "Les sénateurs"
+        ],
+        "a": 2,
+        "r": "Le Président de la République est élu lors des élections présidentielles."
+    },
+    {
+        "t": "Institutions",
+        "q": "À partir de quel âge a-t-on le droit de voter ?",
+        "o": [
+            "16 ans",
+            "18 ans",
+            "21 ans",
+            "25 ans"
+        ],
+        "a": 1,
+        "r": "En France, il faut avoir 18 ans pour voter."
+    },
+    {
+        "t": "Institutions",
+        "q": "Pour combien de temps est élu le président de la République française ?",
+        "o": [
+            "7 ans",
+            "5 ans",
+            "6 ans",
+            "4 ans"
+        ],
+        "a": 1,
+        "r": "Le Président de la République française est élu pour 5 ans."
+    },
+    {
+        "t": "Institutions",
+        "q": "Pour combien de temps sont élus les députés ?",
+        "o": [
+            "7 ans",
+            "6 ans",
+            "5 ans",
+            "4 ans"
+        ],
+        "a": 2,
+        "r": "Les députés sont élus pour 5 ans."
+    },
+    {
+        "t": "Institutions",
+        "q": "Pour combien de temps sont élus les sénateurs ?",
+        "o": [
+            "5 ans",
+            "7 ans",
+            "6 ans",
+            "4 ans"
+        ],
+        "a": 2,
+        "r": "Les sénateurs sont élus pour 6 ans."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui possède le pouvoir exécutif ?",
+        "o": [
+            "Le Parlement",
+            "Les citoyens",
+            "Le Président de la République et le gouvernement",
+            "Les juges"
+        ],
+        "a": 2,
+        "r": "En France, le Président de la République et le gouvernement dirigent le pays. C'est le pouvoir exécutif."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quelle condition est nécessaire pour voter aux élections ?",
+        "o": [
+            "Être propriétaire",
+            "Être français et avoir 18 ans ou plus",
+            "Avoir un emploi stable",
+            "Être marié"
+        ],
+        "a": 1,
+        "r": "Pour voter, il faut être de nationalité française et avoir au moins 18 ans."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui peut voter aux élections en France ?",
+        "o": [
+            "Uniquement les hommes",
+            "Les citoyens français de 18 ans et plus",
+            "Toutes les personnes qui travaillent",
+            "Les touristes"
+        ],
+        "a": 1,
+        "r": "En France, les hommes et les femmes de nationalité française votent à partir de 18 ans."
+    },
+    {
+        "t": "Institutions",
+        "q": "Que signifie « suffrage universel » ?",
+        "o": [
+            "Seules les personnes qui ont étudié peuvent voter",
+            "Tous les citoyens majeurs (hommes et femmes) peuvent voter",
+            "Le vote est obligatoire pour tout le monde",
+            "Seuls les chefs de l'État peuvent voter"
+        ],
+        "a": 1,
+        "r": "Le suffrage universel veut dire que tous les citoyens français de 18 ans et plus ont le droit de voter."
+    },
+    {
+        "t": "Institutions",
+        "q": "Concernant les partis politiques, quelle proposition est correcte ?",
+        "o": [
+            "Ils sont interdits en France car ils divisent.",
+            "Ils proposent des idées et des candidats pour les élections.",
+            "Ils ne peuvent pas avoir de membres",
+            "Ils sont tous financés par l'État."
+        ],
+        "a": 1,
+        "r": "Les partis politiques aident les citoyens à choisir pour qui voter. Ils proposent des idées et des candidats."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quel est le rôle des députés ?",
+        "o": [
+            "Ils dirigent le pays au quotidien.",
+            "Ils votent les lois et surveillent le gouvernement.",
+            "Ils jugent les affaires judiciaires.",
+            "Ils représentent la France à l'étranger."
+        ],
+        "a": 1,
+        "r": "Les députés sont élus par les citoyens. Ils votent les lois. Ils surveillent le travail du gouvernement."
+    },
+    {
+        "t": "Institutions",
+        "q": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+        "o": [
+            "Le pouvoir du Roi, le pouvoir de l'Église et le pouvoir de l'Armée",
+            "Le pouvoir exécutif, le pouvoir législatif et le pouvoir judiciaire",
+            "Le pouvoir de la presse, le pouvoir de la police et le pouvoir des maires",
+            "Le pouvoir du Président, du Premier Ministre et du Préfet"
+        ],
+        "a": 1,
+        "r": "Pour que la France soit une démocratie, les pouvoirs sont séparés en trois : celui qui dirige (exécutif), celui qui fait la loi (législatif) et celui qui juge (judiciaire)."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui possède le pouvoir législatif ?",
+        "o": [
+            "Le Président de la République",
+            "Le Gouvernement",
+            "Le Parlement (Assemblée Nationale et Sénat)",
+            "Le Conseil Constitutionnel"
+        ],
+        "a": 2,
+        "r": "Le Parlement fait les lois. Il est composé de l'Assemblée Nationale et du Sénat."
+    },
+    {
+        "t": "Société",
+        "q": "Qui sanctionne l'auteur d'un vol ?",
+        "o": [
+            "La police",
+            "L'armée",
+            "Le juge",
+            "Le maire"
+        ],
+        "a": 2,
+        "r": "Après un vol, la police enquête. C'est le juge qui décide de la punition pour la personne qui a volé."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui élit les députés ?",
+        "o": [
+            "Les sénateurs",
+            "Les citoyens français",
+            "Le Président de la République",
+            "Les conseillers municipaux"
+        ],
+        "a": 1,
+        "r": "Les citoyens français votent pour choisir les députés."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui vote les lois ?",
+        "o": [
+            "Le Président de la République",
+            "Le Gouvernement",
+            "Le Parlement",
+            "Le peuple seulement"
+        ],
+        "a": 2,
+        "r": "En France, c'est le Parlement (l'Assemblée nationale et le Sénat) qui vote les lois."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui réside au palais de l'Élysée ?",
+        "o": [
+            "Le Premier Ministre",
+            "Le Président de la République",
+            "Le Président de l'Assemblée Nationale",
+            "Un juge"
+        ],
+        "a": 1,
+        "r": "Le Palais de l'Élysée est le bureau et la maison du Président de la République."
+    },
+    {
+        "t": "Géographie",
+        "q": "Combien y a-t-il de départements en France ?",
+        "o": [
+            "83",
+            "90",
+            "101",
+            "95"
+        ],
+        "a": 2,
+        "r": "La France a 101 départements. Ce nombre inclut les départements d'outre-mer."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui représente l'État dans un département ?",
+        "o": [
+            "Le Maire",
+            "Le Préfet",
+            "Un policier",
+            "Le Député"
+        ],
+        "a": 1,
+        "r": "Le Préfet représente l'État dans le département. Il fait respecter les lois."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui dirige la commune ?",
+        "o": [
+            "Le Préfet",
+            "Le Président de la République",
+            "Le Maire",
+            "Le Conseiller Départemental"
+        ],
+        "a": 2,
+        "r": "Le Maire est la personne qui dirige la commune. Il est élu par le conseil municipal."
+    },
+    {
+        "t": "Institutions",
+        "q": "Est-ce que le Président de la République a tous les pouvoirs ?",
+        "o": [
+            "Oui, il décide de tout, comme un roi.",
+            "Non, il partage le pouvoir avec le Gouvernement et le Parlement.",
+            "Non, il a seulement un rôle symbolique.",
+            "Oui, il peut changer toutes les lois tout seul."
+        ],
+        "a": 1,
+        "r": "En France, le Président ne décide pas seul. Il travaille avec le Gouvernement et le Parlement (ceux qui votent les lois). C'est une démocratie."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui est le préfet ?",
+        "o": [
+            "Le représentant du peuple au niveau local.",
+            "Le représentant de l'État dans un département ou une région.",
+            "Le chef de la police municipale.",
+            "Le maire de la plus grande ville."
+        ],
+        "a": 1,
+        "r": "Le préfet représente l'État dans un département ou une région. Il travaille pour que les lois soient respectées."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quel est le rôle du Parlement ?",
+        "o": [
+            "Il applique les lois.",
+            "Il discute et vote les lois.",
+            "Il représente la France à l'étranger.",
+            "Il juge les personnes qui ne respectent pas la loi."
+        ],
+        "a": 1,
+        "r": "Le Parlement est composé de l'Assemblée nationale et du Sénat. Son rôle principal est de discuter et de voter les lois."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quel est le régime politique de la France aujourd'hui ?",
+        "o": [
+            "Une monarchie (un roi).",
+            "Une République.",
+            "Un empire.",
+            "Une dictature."
+        ],
+        "a": 1,
+        "r": "La France est une République. Le pouvoir n'est pas transmis de père en fils comme dans une monarchie, mais par le vote des citoyens."
+    },
+    {
+        "t": "Géographie",
+        "q": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+        "o": [
+            "27",
+            "28",
+            "26",
+            "29"
+        ],
+        "a": 0,
+        "r": "Au 1er janvier 2025, 27 États membres font partie de l'Union européenne."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quel État n'est pas membre de l'Union européenne ?",
+        "o": [
+            "L'Allemagne",
+            "La Suisse",
+            "L'Italie",
+            "L'Espagne"
+        ],
+        "a": 1,
+        "r": "La Suisse n'est pas un pays de l'Union européenne."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quelle condition est nécessaire pour voter aux élections européennes ?",
+        "o": [
+            "Être obligatoirement français",
+            "Avoir 18 ans et être citoyen d'un pays de l'Union européenne",
+            "Avoir seulement une carte de séjour",
+            "Travailler en France"
+        ],
+        "a": 1,
+        "r": "Un citoyen européen qui vit en France peut voter aux élections européennes."
+    },
+    {
+        "t": "Institutions",
+        "q": "À quelle fréquence les élections européennes sont-elles organisées ?",
+        "o": [
+            "Tous les 4 ans",
+            "Tous les 5 ans",
+            "Tous les 6 ans",
+            "Tous les ans"
+        ],
+        "a": 1,
+        "r": "Les élections européennes sont organisées tous les 5 ans."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quel pays est un pays fondateur de l'Union européenne ?",
+        "o": [
+            "Le Royaume-Uni",
+            "L'Irlande",
+            "L'Allemagne",
+            "La Pologne"
+        ],
+        "a": 2,
+        "r": "L'Allemagne est l'un des premiers pays à avoir créé l'Union européenne."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quelle est la monnaie utilisée en France ?",
+        "o": [
+            "Le dollar",
+            "La livre sterling",
+            "Le franc suisse",
+            "L'euro"
+        ],
+        "a": 3,
+        "r": "En France, on utilise l'euro. C'est aussi la monnaie de beaucoup de pays en Europe."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui élit les députés européens ?",
+        "o": [
+            "Le Président de la République.",
+            "Les citoyens de l'Union européenne.",
+            "Les maires des grandes villes.",
+            "Les juges du tribunal."
+        ],
+        "a": 1,
+        "r": "Ce sont les citoyens des pays de l'Union européenne qui votent directement pour les choisir. L'élection a lieu tous les 5 ans."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quand célèbre-t-on la journée de l'Europe ?",
+        "o": [
+            "Le 1er janvier",
+            "Le 1er mai",
+            "Le 9 mai",
+            "Le 14 juillet"
+        ],
+        "a": 2,
+        "r": "On fête la journée de l'Europe le 9 mai. C'est une date importante pour l'histoire de l'Europe."
+    },
+    {
+        "t": "Institutions",
+        "q": "Comment s’appelle la Constitution actuelle de la France ?",
+        "o": [
+            "La Constitution de 1900",
+            "La Constitution de la IVe République",
+            "La Constitution de la Ve République",
+            "Le Code civil"
+        ],
+        "a": 2,
+        "r": "C’est la Constitution de la Ve (5e) République. Elle a été écrite en 1958. C'est le texte qui donne les règles principales pour le pays."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "Concernant les droits individuels, quelle proposition est correcte ?",
+        "o": [
+            "Le gouvernement peut les supprimer.",
+            "Ils sont pour chaque personne et protégés par la loi.",
+            "Ils sont seulement pour les personnes nées en France.",
+            "Il faut payer pour avoir ces droits."
+        ],
+        "a": 1,
+        "r": "Chaque personne a des droits. La loi protège ces droits pour tout le monde."
+    },
+    {
+        "t": "Histoire",
+        "q": "De quelle année date la Déclaration des droits de l’homme et du citoyen ?",
+        "o": [
+            "1793",
+            "1848",
+            "1789",
+            "1945"
+        ],
+        "a": 2,
+        "r": "Cette déclaration date de 1789. C'est le début de la Révolution française."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "Lequel de ces droits est un droit fondamental ?",
+        "o": [
+            "Le droit d'avoir une maison gratuite",
+            "Le droit d'obliger les autres à être d'accord",
+            "Le droit à la vie privée",
+            "Le droit de conduire une voiture"
+        ],
+        "a": 2,
+        "r": "Le droit à la vie privée est un droit très important. Il protège votre vie personnelle et vos secrets."
+    },
+    {
+        "t": "Institutions",
+        "q": "Parmi ces textes, lequel garantit les droits et libertés en France ?",
+        "o": [
+            "Le Code de la Route",
+            "Le Code du Travail",
+            "La Constitution et la Déclaration des Droits de l'Homme",
+            "Le règlement de l'école"
+        ],
+        "a": 2,
+        "r": "La Constitution et la Déclaration de 1789 sont les textes les plus importants pour protéger nos libertés."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "Qu’est-ce que la liberté d’expression ?",
+        "o": [
+            "Le droit de dire seulement ce que le gouvernement veut.",
+            "Dire ou écrire ce que l'on pense, en respectant les autres et la loi.",
+            "Le droit d'avoir toujours raison.",
+            "Le droit de dire des mensonges sur tout le monde."
+        ],
+        "a": 1,
+        "r": "On peut dire son opinion, mais on doit respecter la loi et les autres."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "Quel droit permet à une personne de se défendre devant la justice ?",
+        "o": [
+            "Le droit de punir soi-même",
+            "Le droit d'avoir un avocat et de connaître l'accusation",
+            "Le droit de choisir sa peine",
+            "Le droit de ne pas aller au tribunal"
+        ],
+        "a": 1,
+        "r": "Pour se défendre, on a le droit d'être aidé par un avocat et de comprendre ce qu'on nous reproche."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quel est le texte fondateur établissant en France les droits et les devoirs de chaque citoyen ?",
+        "o": [
+            "Le règlement intérieur de la mairie de votre ville.",
+            "La Déclaration des droits de l'homme et du citoyen.",
+            "Le contrat de travail signé avec votre entreprise.",
+            "Le grand livre des lois de l'Union européenne."
+        ],
+        "a": 1,
+        "r": "Écrite en 1789, la Déclaration des droits de l'homme et du citoyen est le texte historique qui donne des libertés et des obligations à tous."
+    },
+    {
+        "t": "Histoire",
+        "q": "Quel texte a été adopté pendant la Révolution française ?",
+        "o": [
+            "La loi sur le droit de vote des femmes",
+            "La Déclaration des Droits de l'Homme et du Citoyen",
+            "La loi sur l'école publique et gratuite",
+            "Le premier traité de l'Union européenne"
+        ],
+        "a": 1,
+        "r": "Ce texte très célèbre a été écrit en 1789. Il donne des libertés et des droits égaux à tous les citoyens."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quelle liberté permet à une personne de ne pas avoir de religion ?",
+        "o": [
+            "La liberté de voyager",
+            "La liberté de travailler",
+            "La liberté de conscience",
+            "La liberté de réunion"
+        ],
+        "a": 2,
+        "r": "La liberté de conscience est le droit d'avoir une religion ou de ne pas en avoir."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "Une femme peut avorter :",
+        "o": [
+            "Uniquement si elle est mariée",
+            "Librement, en respectant les règles de la loi",
+            "Jamais, c'est interdit.",
+            "Seulement si sa famille est d'accord"
+        ],
+        "a": 1,
+        "r": "En France, l'avortement est un droit. La femme peut choisir d'avorter en respectant les délais prévus par la loi."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "Est-il toujours possible de divorcer ?",
+        "o": [
+            "Non, le divorce est interdit",
+            "Oui, la loi autorise les couples à se séparer.",
+            "Oui, mais seulement après 20 ans de mariage.",
+            "Non, sauf en cas de faute grave."
+        ],
+        "a": 1,
+        "r": "En France, la loi autorise un mari et une femme à divorcer s'ils ne veulent plus vivre ensemble."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "La peine de mort est :",
+        "o": [
+            "Toujours appliquée en France pour les crimes graves.",
+            "Abolie en France depuis 1981.",
+            "Appliquée uniquement aux étrangers.",
+            "Pratiquée dans certains cas exceptionnels."
+        ],
+        "a": 1,
+        "r": "La peine de mort est abolie en France depuis 1981. Elle n'est plus appliquée."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "Concernant les limites aux libertés individuelles, quelle proposition est correcte ?",
+        "o": [
+            "Les libertés sont totales et sans aucune limite.",
+            "La loi peut limiter les libertés pour protéger les autres citoyens.",
+            "Il n'y a pas de libertés en France.",
+            "Les libertés dépendent de la religion."
+        ],
+        "a": 1,
+        "r": "En France, on est libre, mais il faut respecter la loi et la sécurité des autres."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "En France, est-ce légal d'être marié à plusieurs personnes en même temps ?",
+        "o": [
+            "Oui, c'est autorisé par la loi.",
+            "Non, on peut être marié à une seule personne à la fois.",
+            "Oui, mais seulement après 60 ans.",
+            "Oui, si tout le monde est d'accord."
+        ],
+        "a": 1,
+        "r": "C'est interdit. En France, on ne peut pas avoir plusieurs maris ou plusieurs femmes en même temps."
+    },
+    {
+        "t": "Société",
+        "q": "Faut-il réduire ses déchets ?",
+        "o": [
+            "Non, ce n'est pas important.",
+            "Oui, pour protéger la nature et la planète.",
+            "Seulement si on habite dans une grande ville.",
+            "Non, c'est le travail de la mairie."
+        ],
+        "a": 1,
+        "r": "Il faut produire moins de déchets pour moins polluer et protéger l'environnement."
+    },
+    {
+        "t": "Société",
+        "q": "Jeter une bouteille dans la rue est :",
+        "o": [
+            "Un geste autorisé.",
+            "Une action interdite par la loi.",
+            "Une action normale.",
+            "Un droit de chaque citoyen."
+        ],
+        "a": 1,
+        "r": "Il est interdit de jeter des déchets dans la rue. C'est mauvais pour la nature et on peut recevoir une amende."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "Pourquoi les libertés individuelles peuvent-elles être limitées ?",
+        "o": [
+            "Pour punir les citoyens.",
+            "Pour respecter la liberté des autres et la sécurité.",
+            "Pour donner tous les pouvoirs au Président.",
+            "C'est faux, la liberté est totale et sans limite."
+        ],
+        "a": 1,
+        "r": "La liberté n'est pas totale. Elle a des limites pour protéger la sécurité de tous et respecter les autres."
+    },
+    {
+        "t": "Société",
+        "q": "Que doit faire une personne en cas d’accident ?",
+        "o": [
+            "Partir si elle n'est pas responsable de l'accident.",
+            "Alerter les secours et aider si possible.",
+            "Ne rien faire si elle n'est pas médecin.",
+            "Filmer la scène avec son téléphone."
+        ],
+        "a": 1,
+        "r": "La loi dit qu'il faut aider une personne en danger. Il faut appeler les secours (le 15, le 18 ou le 112) et sécuriser le lieu de l'accident."
+    },
+    {
+        "t": "Institutions",
+        "q": "Que permet la citoyenneté française ?",
+        "o": [
+            "D'avoir un emploi garanti par l'État.",
+            "De voter et d'être élu aux élections.",
+            "De ne pas payer d'impôts.",
+            "De voyager gratuitement"
+        ],
+        "a": 1,
+        "r": "Être citoyen français donne le droit de voter et de participer à la vie politique. Cela ne donne pas de travail gratuit ou d'argent."
+    },
+    {
+        "t": "Société",
+        "q": "Que risque une personne qui ne respecte pas la loi ?",
+        "o": [
+            "Rien du tout.",
+            "Une amende ou une peine de prison.",
+            "Une punition pour toute sa famille",
+            "Une augmentation de ses impôts"
+        ],
+        "a": 1,
+        "r": "En France, si on ne respecte pas la loi, un juge peut décider d'une amende (argent à payer) ou d'une peine de prison."
+    },
+    {
+        "t": "Société",
+        "q": "Quel est le rôle de la gendarmerie ?",
+        "o": [
+            "Juger les personnes au tribunal.",
+            "Protéger la population, surtout à la campagne.",
+            "Voter les lois à l'Assemblée.",
+            "Éteindre les incendies."
+        ],
+        "a": 1,
+        "r": "Comme la police, la gendarmerie assure la sécurité et arrête les criminels. La différence principale est qu'elle travaille surtout dans les zones rurales (campagne) et les petites villes."
+    },
+    {
+        "t": "Société",
+        "q": "Quel est le rôle de la police ?",
+        "o": [
+            "Juger les personnes au tribunal.",
+            "Protéger la population, surtout dans les villes.",
+            "Décider des nouvelles lois.",
+            "Soigner les malades."
+        ],
+        "a": 1,
+        "r": "La police protège les citoyens et arrête les personnes qui ne respectent pas la loi. Elle travaille surtout dans les grandes villes."
+    },
+    {
+        "t": "Société",
+        "q": "Qu'est-ce qu'une infraction ?",
+        "o": [
+            "Une action autorisée par la loi.",
+            "Une action interdite par la loi.",
+            "Une punition donnée par le juge.",
+            "Une nouvelle loi votée."
+        ],
+        "a": 1,
+        "r": "Une infraction est un acte contre la loi (voler, conduire trop vite, ne pas respecter les règles). Celui qui fait une infraction risque une punition."
+    },
+    {
+        "t": "Société",
+        "q": "Comment peut-on réduire ses déchets ?",
+        "o": [
+            "En achetant beaucoup de produits en plastique.",
+            "En triant les emballages et en réparant les objets.",
+            "En brûlant ses poubelles dans le jardin.",
+            "En jetant tout dans la nature."
+        ],
+        "a": 1,
+        "r": "Pour moins jeter, il faut trier (poubelle jaune, verre) et essayer de réparer les objets cassés au lieu de les jeter. Brûler ses déchets est interdit (pollution)."
+    },
+    {
+        "t": "Société",
+        "q": "Déposer une machine à laver cassée sur le trottoir est :",
+        "o": [
+            "Autorisé si c'est devant votre maison.",
+            "Interdit, il faut l'emmener à la déchèterie.",
+            "Obligatoire pour le recyclage.",
+            "Permis avec une affiche « à donner »."
+        ],
+        "a": 1,
+        "r": "Il est interdit de laisser des gros objets (encombrants) dans la rue. Il faut aller à la déchèterie, attendre le jour des encombrants, ou appeler le service spécial de la mairie."
+    },
+    {
+        "t": "Société",
+        "q": "En quoi consiste la traite des êtres humains ?",
+        "o": [
+            "C'est le fait d'échanger des objets.",
+            "C'est exploiter une personne de force.",
+            "C'est le commerce d'animaux.",
+            "C'est la vente de produits interdits."
+        ],
+        "a": 1,
+        "r": "La traite, c'est exploiter quelqu'un de force. La personne n'est pas libre de choisir et doit travailler contre sa volonté."
+    },
+    {
+        "t": "Société",
+        "q": "Que doit faire une victime de violences ?",
+        "o": [
+            "Avoir peur et ne rien dire.",
+            "Appeler la police et porter plainte.",
+            "Attendre que ça passe.",
+            "Se venger par la violence."
+        ],
+        "a": 1,
+        "r": "Il ne faut jamais rester seul face à la violence. La victime doit appeler le 17 (Police) et porter plainte. La loi la protège."
+    },
+    {
+        "t": "Société",
+        "q": "Quelle est l'infraction la plus grave ?",
+        "o": [
+            "Voler dans un magasin.",
+            "Insulter un policier.",
+            "Tuer une personne (meurtre).",
+            "Rouler trop vite en voiture."
+        ],
+        "a": 2,
+        "r": "Tuer quelqu'un (le meurtre) est l'acte le plus grave. La loi le punit très sévèrement, beaucoup plus que voler ou rouler trop vite."
+    },
+    {
+        "t": "Histoire",
+        "q": "En quelle année a débuté la Révolution française ?",
+        "o": [
+            "1799",
+            "1815",
+            "1789",
+            "1830"
+        ],
+        "a": 2,
+        "r": "La Révolution française commence en 1789. C’est l’année de la prise de la Bastille à Paris."
+    },
+    {
+        "t": "Histoire",
+        "q": "Qui était Napoléon Ier ?",
+        "o": [
+            "Un roi de France du Moyen Âge.",
+            "Un empereur français très célèbre.",
+            "Un Président de la République.",
+            "Un chef de la Résistance."
+        ],
+        "a": 1,
+        "r": "Napoléon Bonaparte était un chef militaire. Il est devenu Empereur des Français après la Révolution."
+    },
+    {
+        "t": "Histoire",
+        "q": "Lequel de ces personnages historiques est français ?",
+        "o": [
+            "Christophe Colomb",
+            "Léonard de Vinci",
+            "Victor Hugo",
+            "Albert Einstein"
+        ],
+        "a": 2,
+        "r": "Victor Hugo est un écrivain très important. Il a écrit le livre 'Les Misérables' et 'Notre-Dame de Paris'."
+    },
+    {
+        "t": "Institutions",
+        "q": "Dans quelle République est-on aujourd'hui ?",
+        "o": [
+            "La Première République",
+            "La Deuxième République",
+            "La Troisième République",
+            "La Cinquième République"
+        ],
+        "a": 3,
+        "r": "La France est dans la Cinquième République. Elle a commencé en 1958."
+    },
+    {
+        "t": "Histoire",
+        "q": "Qu'est-ce que la Shoah ?",
+        "o": [
+            "La Première Guerre mondiale",
+            "La guerre d'Algérie",
+            "Le génocide des Juifs",
+            "La Révolution française"
+        ],
+        "a": 2,
+        "r": "Pendant la Seconde Guerre mondiale, les nazis ont tué des millions de Juifs. On appelle cet événement la Shoah."
+    },
+    {
+        "t": "Histoire",
+        "q": "Quel pays ou région du monde a été colonisé par la France ?",
+        "o": [
+            "Le Japon",
+            "La Suède",
+            "Le Sénégal",
+            "L'Australie"
+        ],
+        "a": 2,
+        "r": "Le Sénégal a été une colonie française en Afrique de l'Ouest jusqu'en 1960."
+    },
+    {
+        "t": "Histoire",
+        "q": "Qui a rendu l’école gratuite, laïque et obligatoire ?",
+        "o": [
+            "Napoléon Bonaparte",
+            "Jules Ferry",
+            "Charles de Gaulle",
+            "Louis XIV"
+        ],
+        "a": 1,
+        "r": "Jules Ferry a créé l'école gratuite et obligatoire pour tous les enfants en 1881 et 1882."
+    },
+    {
+        "t": "Histoire",
+        "q": "Quand a eu lieu la Seconde Guerre mondiale ?",
+        "o": [
+            "1914-1918",
+            "1939-1945",
+            "1945-1950",
+            "1918-1922"
+        ],
+        "a": 1,
+        "r": "La Seconde Guerre mondiale a eu lieu de 1939 à 1945."
+    },
+    {
+        "t": "Histoire",
+        "q": "Quand a eu lieu la Première Guerre mondiale ?",
+        "o": [
+            "1939-1945",
+            "1914-1918",
+            "1870-1871",
+            "1900-1905"
+        ],
+        "a": 1,
+        "r": "La Première Guerre mondiale a eu lieu de 1914 à 1918."
+    },
+    {
+        "t": "Histoire",
+        "q": "En quelle année a été créée la Communauté Économique Européenne (CEE) ?",
+        "o": [
+            "1957",
+            "1945",
+            "1989",
+            "1973"
+        ],
+        "a": 0,
+        "r": "C’est en 1957. Plusieurs pays d’Europe décident alors de travailler ensemble."
+    },
+    {
+        "t": "Histoire",
+        "q": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
+        "o": [
+            "La fin de la Seconde Guerre mondiale.",
+            "La fin de la Première Guerre mondiale.",
+            "La Fête du Travail.",
+            "La Fête Nationale."
+        ],
+        "a": 1,
+        "r": "Le 11 novembre célèbre la fin de la Première Guerre mondiale (1914-1918)."
+    },
+    {
+        "t": "Histoire",
+        "q": "Qui a été le premier Président élu sous la Ve République ?",
+        "o": [
+            "François Mitterrand",
+            "Georges Pompidou",
+            "Charles de Gaulle",
+            "Valéry Giscard d'Estaing"
+        ],
+        "a": 2,
+        "r": "Charles de Gaulle a été le premier Président de la Ve République, élu en 1959."
+    },
+    {
+        "t": "Histoire",
+        "q": "En quelle année l'esclavage a-t-il été aboli définitivement en France ?",
+        "o": [
+            "1789",
+            "1945",
+            "1848",
+            "1905"
+        ],
+        "a": 2,
+        "r": "L'esclavage a été définitivement aboli en France en 1848."
+    },
+    {
+        "t": "Institutions",
+        "q": "Depuis quelle année l'école publique est-elle gratuite ?",
+        "o": [
+            "1882",
+            "1958",
+            "1789",
+            "1905"
+        ],
+        "a": 0,
+        "r": "En France, l'école publique est gratuite depuis 1882."
+    },
+    {
+        "t": "Institutions",
+        "q": "Combien y a-t-il eu de républiques en France ?",
+        "o": [
+            "5",
+            "3",
+            "4",
+            "6"
+        ],
+        "a": 0,
+        "r": "La France a connu 5 Républiques. Nous sommes aujourd'hui dans la 5ème."
+    },
+    {
+        "t": "Histoire",
+        "q": "Qui était le roi de France au moment de la Révolution française ?",
+        "o": [
+            "Louis XVI",
+            "Napoléon Bonaparte",
+            "Henri IV",
+            "Louis XIV"
+        ],
+        "a": 0,
+        "r": "Louis XVI était le roi de France au début de la Révolution française en 1789."
+    },
+    {
+        "t": "Institutions",
+        "q": "Qui a fondé la Ve République ?",
+        "o": [
+            "Charles de Gaulle",
+            "François Mitterrand",
+            "Valéry Giscard d'Estaing",
+            "Jacques Chirac"
+        ],
+        "a": 0,
+        "r": "Le général Charles de Gaulle a créé la cinquième République en 1958."
+    },
+    {
+        "t": "Histoire",
+        "q": "Que célèbre-t-on le 14 juillet ?",
+        "o": [
+            "La Fête Nationale",
+            "Le jour de la Victoire",
+            "La Fête du Travail",
+            "L'Armistice de 1918"
+        ],
+        "a": 0,
+        "r": "Le 14 juillet est la Fête Nationale de la France. C'est un jour important pour l'histoire du pays."
+    },
+    {
+        "t": "Histoire",
+        "q": "Quelle guerre a eu lieu entre 1914 et 1918 ?",
+        "o": [
+            "La Première Guerre mondiale",
+            "La Seconde Guerre mondiale",
+            "La Guerre de Cent Ans",
+            "La Guerre d'Algérie"
+        ],
+        "a": 0,
+        "r": "La Première Guerre mondiale s'est déroulée de 1914 à 1918."
+    },
+    {
+        "t": "Histoire",
+        "q": "Pourquoi l’année 1958 est importante pour la France ?",
+        "o": [
+            "Le début de la 5e République",
+            "La fin de la Première Guerre mondiale",
+            "La Libération de Paris",
+            "La création de l'Union Européenne"
+        ],
+        "a": 0,
+        "r": "En 1958, la France change de Constitution. C'est le début de l'actuelle cinquième République."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quel fleuve coule en France ?",
+        "o": [
+            "La Seine",
+            "Le Nil",
+            "L'Amazone",
+            "Le Danube"
+        ],
+        "a": 0,
+        "r": "La Seine est un fleuve important qui traverse la France, notamment Paris."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quelle ville est française ?",
+        "o": [
+            "Marseille",
+            "Barcelone",
+            "Rome",
+            "Berlin"
+        ],
+        "a": 0,
+        "r": "Marseille est une grande ville française."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quel océan borde la côte ouest française ?",
+        "o": [
+            "L'Océan Atlantique",
+            "L'Océan Indien",
+            "L'Océan Arctique",
+            "L'Océan Pacifique"
+        ],
+        "a": 0,
+        "r": "L'Océan Atlantique borde la côte ouest de la France métropolitaine."
+    },
+    {
+        "t": "Géographie",
+        "q": "Qu'est-ce que Paris ?",
+        "o": [
+            "La capitale de la France",
+            "Un port maritime",
+            "Une chaîne de montagnes",
+            "Un département d'outre-mer"
+        ],
+        "a": 0,
+        "r": "Paris est la capitale de la France."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quelle est la capitale de la France ?",
+        "o": [
+            "Paris",
+            "Lyon",
+            "Marseille",
+            "Bordeaux"
+        ],
+        "a": 0,
+        "r": "Paris est la capitale de la France."
+    },
+    {
+        "t": "Géographie",
+        "q": "Sur quel continent se situe la France métropolitaine ?",
+        "o": [
+            "L'Europe",
+            "L'Asie",
+            "L'Afrique",
+            "L'Amérique"
+        ],
+        "a": 0,
+        "r": "La France métropolitaine se situe sur le continent européen."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quelle île est un département d'outre-mer français ?",
+        "o": [
+            "La Guadeloupe",
+            "La Sicile",
+            "La Sardaigne",
+            "La Crète"
+        ],
+        "a": 0,
+        "r": "La Guadeloupe est une île et un département français situé outre-mer."
+    },
+    {
+        "t": "Géographie",
+        "q": "Combien y a-t-il de régions en France métropolitaine ?",
+        "o": [
+            "13",
+            "10",
+            "15",
+            "12"
+        ],
+        "a": 0,
+        "r": "Il y a 13 régions en France métropolitaine."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quelle ville est un grand port maritime ?",
+        "o": [
+            "Le Havre",
+            "Paris",
+            "Lille",
+            "Strasbourg"
+        ],
+        "a": 0,
+        "r": "Le Havre est un grand port au bord de la mer (la Manche)."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quelle est la mer au sud de la France métropolitaine ?",
+        "o": [
+            "La Mer Méditerranée",
+            "La Mer du Nord",
+            "La Manche",
+            "L'Océan Atlantique"
+        ],
+        "a": 0,
+        "r": "La Mer Méditerranée se trouve au sud de la France métropolitaine."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quelle ville est située au bord de la mer Méditerranée ?",
+        "o": [
+            "Nice",
+            "Brest",
+            "Nantes",
+            "Rouen"
+        ],
+        "a": 0,
+        "r": "Nice est une ville au bord de la mer Méditerranée."
+    },
+    {
+        "t": "Géographie",
+        "q": "Où se situe la Corse ?",
+        "o": [
+            "En mer Méditerranée",
+            "Dans l'Océan Atlantique",
+            "Au large de l'Afrique",
+            "Près de la Grande-Bretagne"
+        ],
+        "a": 0,
+        "r": "La Corse est une île française située dans la mer Méditerranée."
+    },
+    {
+        "t": "Géographie",
+        "q": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+        "o": [
+            "Les Alpes",
+            "Les Pyrénées",
+            "Le Jura",
+            "Les Vosges"
+        ],
+        "a": 0,
+        "r": "C'est les Alpes. Cette chaîne de montagnes marque la frontière avec l'Italie. C'est là que se trouve le Mont Blanc (le plus haut sommet)."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était Molière ?",
+        "o": [
+            "Un écrivain de théâtre et un acteur.",
+            "Un roi de France.",
+            "Un peintre célèbre.",
+            "Un président de la République."
+        ],
+        "a": 0,
+        "r": "Molière est un auteur de théâtre très célèbre. Il écrivait des comédies pour faire rire le public et il était aussi acteur."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était Charles Baudelaire ?",
+        "o": [
+            "Un poète français célèbre.",
+            "Un président de la République.",
+            "Un médecin.",
+            "Un architecte."
+        ],
+        "a": 0,
+        "r": "Charles Baudelaire est un grand écrivain français du 19e siècle. Il est très connu pour ses livres de poèmes."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était George Sand ?",
+        "o": [
+            "Une écrivaine célèbre.",
+            "Une reine de France.",
+            "Une chanteuse d'opéra.",
+            "Une championne de sport."
+        ],
+        "a": 0,
+        "r": "George Sand était une écrivaine célèbre. Elle a choisi un prénom d'homme pour pouvoir publier ses livres plus facilement à son époque."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était Simone de Beauvoir ?",
+        "o": [
+            "Une écrivaine célèbre.",
+            "Une reine de France.",
+            "Une chanteuse de variété.",
+            "Une championne de sport."
+        ],
+        "a": 0,
+        "r": "Simone de Beauvoir est une grande écrivaine française. Elle est très importante car elle s'est battue pour les droits et la liberté des femmes."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était Albert Camus ?",
+        "o": [
+            "Un écrivain",
+            "Un scientifique",
+            "Un homme politique",
+            "Un sportif"
+        ],
+        "a": 0,
+        "r": "Albert Camus était un écrivain français célèbre."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était Paul Cézanne ?",
+        "o": [
+            "Un peintre",
+            "Un écrivain",
+            "Un musicien",
+            "Un architecte"
+        ],
+        "a": 0,
+        "r": "Paul Cézanne était un peintre français."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était Marc Chagall ?",
+        "o": [
+            "Un peintre",
+            "Un médecin",
+            "Un danseur",
+            "Un écrivain"
+        ],
+        "a": 0,
+        "r": "Marc Chagall était un peintre célèbre qui a vécu en France."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était Joséphine Baker ?",
+        "o": [
+            "Une artiste et une résistante",
+            "Une scientifique",
+            "Une femme politique",
+            "Une reine"
+        ],
+        "a": 0,
+        "r": "Joséphine Baker était une artiste. Elle a aidé la France pendant la guerre."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était une chanteuse française célèbre ?",
+        "o": [
+            "Madonna",
+            "Édith Piaf",
+            "Coco Chanel",
+            "Marie Curie"
+        ],
+        "a": 1,
+        "r": "Édith Piaf est une célèbre chanteuse française."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qu'est-ce que le Louvre ?",
+        "o": [
+            "Un grand musée d'art",
+            "Une montagne",
+            "Un fleuve",
+            "Une gare"
+        ],
+        "a": 0,
+        "r": "Le Louvre est un grand musée d'art très célèbre à Paris."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Qui était Jean de la Fontaine ?",
+        "o": [
+            "Un écrivain de fables",
+            "Un explorateur",
+            "Un roi",
+            "Un inventeur"
+        ],
+        "a": 0,
+        "r": "Jean de la Fontaine est un célèbre écrivain français. Il a écrit des fables connues."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quel écrivain est français ?",
+        "o": [
+            "Victor Hugo",
+            "William Shakespeare",
+            "J.K. Rowling",
+            "Stephen King"
+        ],
+        "a": 0,
+        "r": "Victor Hugo est l'un des plus célèbres écrivains français."
+    },
+    {
+        "t": "Géographie",
+        "q": "Dans quelle ville se trouve la tour Eiffel ?",
+        "o": [
+            "Paris",
+            "Lyon",
+            "Marseille",
+            "Bordeaux"
+        ],
+        "a": 0,
+        "r": "La Tour Eiffel est à Paris. Paris est la capitale de la France."
+    },
+    {
+        "t": "Valeurs",
+        "q": "Quand célèbre-t-on Noël ?",
+        "o": [
+            "Le 25 décembre",
+            "Le 1er janvier",
+            "Le 14 juillet",
+            "Le 1er mai"
+        ],
+        "a": 0,
+        "r": "Noël est célébré le 25 décembre. C'est une fête importante."
+    },
+    {
+        "t": "Société",
+        "q": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+        "o": [
+            "Le 15",
+            "Le 18",
+            "Le 110",
+            "Le 17"
+        ],
+        "a": 0,
+        "r": "Le 15 est le numéro pour appeler le SAMU (urgence médicale)."
+    },
+    {
+        "t": "Société",
+        "q": "Quel numéro d'urgence permet d'appeler les pompiers ?",
+        "o": [
+            "Le 18",
+            "Le 15",
+            "Le 115",
+            "Le 17"
+        ],
+        "a": 0,
+        "r": "Le numéro d'urgence pour appeler les pompiers est le 18."
+    },
+    {
+        "t": "Société",
+        "q": "Après avoir obtenu le permis de conduire, que faut-il faire pour pouvoir conduire sa voiture ?",
+        "o": [
+            "Prendre une assurance pour la voiture",
+            "Faire un contrôle technique",
+            "Passer un examen pratique supplémentaire",
+            "Obtenir une autorisation de la mairie"
+        ],
+        "a": 0,
+        "r": "Il est obligatoire d'avoir une assurance pour conduire une voiture en France."
+    },
+    {
+        "t": "Société",
+        "q": "À quelles conditions un mariage est-il reconnu juridiquement ?",
+        "o": [
+            "La cérémonie doit avoir lieu à la mairie",
+            "L'accord des parents",
+            "Une somme d'argent donnée par le mari",
+            "L'accord d'un chef religieux"
+        ],
+        "a": 0,
+        "r": "En France, seul le mariage civil à la mairie est reconnu officiellement."
+    },
+    {
+        "t": "Société",
+        "q": "Quand faut-il déclarer son enfant au service d'état civil de la mairie ?",
+        "o": [
+            "Dans les 5 jours qui suivent sa naissance",
+            "Dans le mois qui suit sa naissance",
+            "Avant sa naissance",
+            "Dans les 24 heures qui suivent sa naissance"
+        ],
+        "a": 0,
+        "r": "La déclaration de naissance d'un enfant doit être faite à la mairie dans les 5 jours qui suivent sa naissance."
+    },
+    {
+        "t": "Société",
+        "q": "Le travail non déclaré est :",
+        "o": [
+            "Interdit et puni par la loi",
+            "Une pratique tolérée dans certains cas",
+            "Un moyen de réduire les impôts",
+            "Légal si le montant est faible"
+        ],
+        "a": 0,
+        "r": "Le travail non déclaré est interdit par la loi. On peut être puni si on le fait."
+    },
+    {
+        "t": "Société",
+        "q": "Que doit faire un employeur pour fixer un salaire ?",
+        "o": [
+            "Respecter le salaire minimum (le SMIC).",
+            "Payer le montant qu'il veut.",
+            "Payer moins que le SMIC si l'employé est d'accord.",
+            "Demander la permission au maire de la ville."
+        ],
+        "a": 0,
+        "r": "En France, un employeur ne peut pas payer moins que le SMIC. C'est le salaire minimum fixé par la loi."
+    },
+    {
+        "t": "Société",
+        "q": "Qu'est-ce que le SMIC ?",
+        "o": [
+            "Le salaire minimum légal",
+            "Un impôt sur le revenu",
+            "Une prime de fin d'année",
+            "Un régime de retraite"
+        ],
+        "a": 0,
+        "r": "Le SMIC est le salaire minimum légal en France."
+    },
+    {
+        "t": "Société",
+        "q": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
+        "o": [
+            "S'inscrire à France Travail",
+            "Attendre chez soi qu'une entreprise appelle",
+            "Demander de l'argent à la banque",
+            "S'inscrire à la mairie de sa ville"
+        ],
+        "a": 0,
+        "r": "Il faut s'inscrire à France Travail pour recevoir des offres d'emploi et être aidé."
+    },
+    {
+        "t": "Société",
+        "q": "Quelle est la durée légale du temps de travail par semaine ?",
+        "o": [
+            "35 heures",
+            "40 heures",
+            "39 heures",
+            "30 heures"
+        ],
+        "a": 0,
+        "r": "La durée légale du temps de travail en France est de 35 heures par semaine."
+    },
+    {
+        "t": "Société",
+        "q": "Qui est aidé par France Travail ?",
+        "o": [
+            "Les demandeurs d'emploi",
+            "Uniquement les jeunes diplômés",
+            "Les retraités",
+            "Les étudiants à temps plein"
+        ],
+        "a": 0,
+        "r": "France Travail (anciennement Pôle emploi) accompagne les demandeurs d'emploi dans leurs recherches."
+    },
+    {
+        "t": "Société",
+        "q": "Une personne étrangère en situation régulière peut créer son entreprise :",
+        "o": [
+            "Oui, selon son titre de séjour",
+            "Non, c'est réservé aux Français",
+            "Seulement si elle est mariée à un Français",
+            "Uniquement si elle a vécu plus de 10 ans en France"
+        ],
+        "a": 0,
+        "r": "Oui, c'est possible si le titre de séjour autorise de travailler."
+    },
+    {
+        "t": "Société",
+        "q": "Une femme peut-elle créer son entreprise ?",
+        "o": [
+            "Oui, librement",
+            "Seulement avec l'accord de son mari",
+            "Non, c'est une activité réservée aux hommes",
+            "Uniquement si elle a plus de 40 ans"
+        ],
+        "a": 0,
+        "r": "En France, les femmes et les hommes ont les mêmes droits pour travailler et créer une entreprise."
+    },
+    {
+        "t": "Société",
+        "q": "À partir de quel âge un mineur peut-il travailler ?",
+        "o": [
+            "À partir de 16 ans",
+            "À partir de 18 ans",
+            "À partir de 10 ans",
+            "À partir de 12 ans"
+        ],
+        "a": 0,
+        "r": "En principe, un mineur peut travailler à partir de 16 ans, quand l'école n'est plus obligatoire."
+    },
+    {
+        "t": "Société",
+        "q": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
+        "o": [
+            "La Sécurité Sociale",
+            "Le trésor public",
+            "La CAF (Caisse d'Allocations Familiales)",
+            "La banque"
+        ],
+        "a": 0,
+        "r": "Le remboursement des frais de santé est principalement assuré par la Sécurité Sociale."
+    },
+    {
+        "t": "Société",
+        "q": "Qu’est-ce qu’un numéro d’urgence ?",
+        "o": [
+            "Un numéro à composer en cas de danger ou de besoin de secours rapide",
+            "Un numéro pour prendre rendez-vous chez le médecin",
+            "Un numéro pour obtenir des informations administratives",
+            "Un numéro pour appeler un ami ou un membre de la famille"
+        ],
+        "a": 0,
+        "r": "Un numéro d'urgence sert à appeler à l'aide très vite en cas de danger (par exemple, la police ou les pompiers)."
+    },
+    {
+        "t": "Société",
+        "q": "Concernant l'accès aux soins, quelle proposition est correcte ?",
+        "o": [
+            "Chacun a droit à la protection de la santé",
+            "Seuls les riches ont accès aux soins",
+            "Les soins sont réservés aux Français",
+            "Les soins sont payants pour tous"
+        ],
+        "a": 0,
+        "r": "En France, tout le monde a le droit à la protection de sa santé. Ainsi, chacun peut avoir accès aux soins."
+    },
+    {
+        "t": "Société",
+        "q": "En cas de problème de santé non urgent, à qui faut-il s’adresser en premier ?",
+        "o": [
+            "Au médecin traitant",
+            "Directement aux urgences de l'hôpital",
+            "Au SAMU",
+            "À son pharmacien"
+        ],
+        "a": 0,
+        "r": "Pour un problème de santé qui n'est pas urgent, on doit d'abord voir son médecin traitant."
+    },
+    {
+        "t": "Société",
+        "q": "Quel est le rôle du médecin traitant ?",
+        "o": [
+            "Vendre les médicaments aux patients.",
+            "Suivre la santé et envoyer voir un spécialiste.",
+            "Opérer les patients à l'hôpital.",
+            "S'occuper uniquement des accidents graves."
+        ],
+        "a": 1,
+        "r": "C'est le médecin qu'on voit d'habitude. Il nous soigne et nous envoie chez un autre médecin spécialiste si c'est nécessaire."
+    },
+    {
+        "t": "Société",
+        "q": "Dans quelles situations doit-on se rendre aux urgences de l'hôpital ?",
+        "o": [
+            "Seulement pour un accident grave ou un danger de mort.",
+            "Pour soigner un simple rhume ou une fatigue.",
+            "Pour demander une ordonnance de médicaments.",
+            "Pour faire un vaccin ou une visite de contrôle."
+        ],
+        "a": 0,
+        "r": "Les urgences sont réservées aux accidents graves. Pour les petites maladies comme un rhume, il faut aller chez son médecin."
+    },
+    {
+        "t": "Société",
+        "q": "Quel est l’objectif des vaccinations obligatoires ?",
+        "o": [
+            "Protéger la population contre des maladies graves.",
+            "Guérir une personne qui est déjà malade.",
+            "Permettre de voyager dans tous les pays du monde.",
+            "Remplacer les visites chez le médecin."
+        ],
+        "a": 0,
+        "r": "Le vaccin sert à éviter d'attraper et de transmettre des maladies très graves. Il protège la personne vaccinée, mais aussi toute la population."
+    },
+    {
+        "t": "Société",
+        "q": "À quoi sert la carte Vitale ?",
+        "o": [
+            "Pour se faire rembourser les frais de santé (médecin, pharmacie).",
+            "Pour payer les courses comme une carte bancaire.",
+            "Pour prouver son identité à la police.",
+            "Pour voyager à l'étranger."
+        ],
+        "a": 0,
+        "r": "La carte Vitale est la carte de l'Assurance Maladie (Sécurité sociale). Elle sert à être remboursé de vos frais de santé. Elle ne sert pas à payer et n'est pas une pièce d'identité."
+    },
+    {
+        "t": "Société",
+        "q": "À quoi sert une mutuelle santé ?",
+        "o": [
+            "À compléter les remboursements de la Sécurité sociale.",
+            "À remplacer la Sécurité sociale.",
+            "À passer devant tout le monde aux urgences.",
+            "À acheter des médicaments sans ordonnance."
+        ],
+        "a": 0,
+        "r": "La Sécurité sociale ne rembourse pas toutes les dépenses de santé. La mutuelle (ou complémentaire santé) paie la partie qui reste à votre charge."
+    },
+    {
+        "t": "Institutions",
+        "q": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+        "o": [
+            "16 ans",
+            "18 ans",
+            "15 ans",
+            "12 ans"
+        ],
+        "a": 0,
+        "r": "En France, l'école est obligatoire pour tous les enfants, de 3 ans jusqu'à leurs 16 ans."
+    },
+    {
+        "t": "Institutions",
+        "q": "L'autorité parentale prévoit l'obligation :",
+        "o": [
+            "D'assurer l'éducation de son enfant",
+            "De ne jamais laisser son enfant seul",
+            "De choisir la carrière de son enfant",
+            "De fournir une résidence à l'enfant jusqu'à 25 ans"
+        ],
+        "a": 0,
+        "r": "L'autorité parentale veut dire que les parents doivent éduquer et protéger leur enfant."
+    },
+    {
+        "t": "Institutions",
+        "q": "Pour qui l'école est elle obligatoire ?",
+        "o": [
+            "Pour tous les enfants",
+            "Uniquement pour les garçons",
+            "Seulement pour les enfants français",
+            "Pour les enfants qui ne travaillent pas"
+        ],
+        "a": 0,
+        "r": "En France, l'école est obligatoire pour tous les enfants. Ils vont à l'école de 3 ans à 16 ans."
+    },
+    {
+        "t": "Institutions",
+        "q": "Quel diplôme obtient-on à la fin du lycée ?",
+        "o": [
+            "Le Baccalauréat",
+            "Le Brevet des collèges",
+            "Un Certificat d'aptitude",
+            "Un diplôme d'ingénieur"
+        ],
+        "a": 0,
+        "r": "Le Baccalauréat est le diplôme de fin de lycée. Il permet de faire des études après le lycée."
+    },
+    {
+        "t": "Institutions",
+        "q": "Dans quels établissements scolaires vont les élèves après l'école élémentaire ?",
+        "o": [
+            "Au collège",
+            "Au lycée professionnel",
+            "À l'université",
+            "En école maternelle"
+        ],
+        "a": 0,
+        "r": "Après l'école élémentaire (ou école primaire), les élèves vont au collège."
+    },
+    {
+        "t": "Vivre dans la société française",
+        "q": "Un enfant inscrit à l'école :",
+        "o": [
+            "A le droit d'apprendre et d'étudier.",
+            "Peut faire tout ce qu'il veut en classe.",
+            "N'a pas le droit d'aller à l'école.",
+            "Peut rester à la maison s'il est fatigué."
+        ],
+        "a": 0,
+        "r": "En France, l'école est un droit pour tous les enfants. Ils doivent apprendre et étudier."
+    },
+    {
+        "t": "Institutions",
+        "q": "Les enfants qui ne parlent pas français :",
+        "o": [
+            "Vont à l'école et reçoivent de l'aide pour apprendre.",
+            "Sont refusés à l'école publique.",
+            "Doivent payer pour aller à l'école.",
+            "Doivent attendre de bien parler français avant de s'inscrire."
+        ],
+        "a": 0,
+        "r": "En France, l'école est obligatoire et gratuite pour tous. Les enfants qui ne parlent pas français vont à l'école et suivent des cours pour apprendre la langue."
+    },
+    {
+        "t": "Droits et devoirs",
+        "q": "Comment s'appelle le texte qui énonce les droits et devoirs des personnes résidant en France ?",
+        "o": [
+            "Le règlement intérieur de la préfecture.",
+            "La Charte des principes de la République.",
+            "Le grand traité de l'Union européenne.",
+            "Le contrat de travail de l'entreprise."
+        ],
+        "a": 1,
+        "r": "Quand vous vivez en France, cette Charte officielle explique les règles pour bien vivre ensemble. Elle montre vos libertés (droits) et vos obligations (devoirs)."
+    }
+]

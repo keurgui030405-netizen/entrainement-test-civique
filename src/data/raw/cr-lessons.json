@@ -1,0 +1,2301 @@
+[
+  {
+    "questionId": 1,
+    "questionTitle": "Parmi les propositions suivantes, laquelle constitue une participation citoyenne ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Voter aux élections."
+    ],
+    "explanation": "La meilleure façon de participer à la vie démocratique du pays, c'est de voter. Cela permet de choisir ses représentants (le maire, le président). S'engager dans une association pour aider les autres est aussi une belle forme de participation citoyenne."
+  },
+  {
+    "questionId": 2,
+    "questionTitle": "Que garantit la liberté d’expression ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La possibilité de critiquer les institutions."
+    ],
+    "explanation": "En France, la liberté d'expression est un droit très important. Vous avez le droit de dire ou d'écrire ce que vous pensez. Vous pouvez critiquer le gouvernement, le Président ou les religions."
+  },
+  {
+    "questionId": 3,
+    "questionTitle": "À quoi sert un titre de séjour ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "À permettre à un étranger de vivre (séjourner) légalement en France."
+    ],
+    "explanation": "Le titre de séjour est une carte officielle donnée par la préfecture. Ce document prouve que vous êtes en situation régulière. Il vous donne le droit de vivre en France en toute légalité et, selon le type de carte, le droit d'y travailler."
+  },
+  {
+    "questionId": 4,
+    "questionTitle": "La liberté de circulation permet à toute personne de :",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Se déplacer librement partout en France."
+    ],
+    "explanation": "La liberté de circulation signifie que vous pouvez voyager d'une ville à une autre, ou changer de maison, quand vous le voulez. Vous n'avez pas besoin de demander une autorisation à la police ou à la mairie pour vous déplacer en France."
+  },
+  {
+    "questionId": 5,
+    "questionTitle": "Sur quel site internet peut-on retrouver le symbole de la République française ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "service-public.fr"
+    ],
+    "explanation": "Le symbole de la République (le visage de Marianne avec les mots \"Liberté, Égalité, Fraternité\") se trouve sur tous les sites officiels du gouvernement. Le site le plus important pour vos démarches de tous les jours est \"service-public.fr\"."
+  },
+  {
+    "questionId": 6,
+    "questionTitle": "Complétez ces paroles de la Marseillaise : \"Aux armes […] ! Formez vos bataillons\"",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Citoyens"
+    ],
+    "explanation": "Les paroles correctes sont \"Aux armes citoyens ! Formez vos bataillons\"."
+  },
+  {
+    "questionId": 7,
+    "questionTitle": "Complétez les paroles de la Marseillaise : \"Allons enfants de la patrie […]\"",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le jour de gloire est arrivé"
+    ],
+    "explanation": "Ce sont les toutes premières phrases de La Marseillaise, le chant national de la France : \"Allons enfants de la patrie, le jour de gloire est arrivé !\""
+  },
+  {
+    "questionId": 8,
+    "questionTitle": "En application de la liberté individuelle, quelle proposition est correcte ? Une personne peut :",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Choisir sa religion."
+    ],
+    "explanation": "La liberté individuelle, c'est le droit de faire ses propres choix de vie. En France, la \"liberté de conscience\" vous donne le droit de choisir votre religion, d'en changer quand vous voulez, ou de ne pas avoir de religion du tout.."
+  },
+  {
+    "questionId": 9,
+    "questionTitle": "Concernant la pratique de la religion, quelle proposition est correcte ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La France garantit la liberté de croire et de pratiquer sa religion."
+    ],
+    "explanation": "La laïcité en France n'est pas contre les religions. Au contraire, l'État est neutre et protège le droit de chaque personne de pratiquer sa religion en paix, tant que cela respecte les lois françaises."
+  },
+  {
+    "questionId": 10,
+    "questionTitle": "En tant que parent, peut-on refuser que son enfant participe aux cours de sport à l'école car ils sont mixtes ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Non, l'école publique est laïque et mixte."
+    ],
+    "explanation": "En France, l'école publique mélange toujours les filles et les garçons dans toutes les classes et pour toutes les matières, y compris pour le sport (gymnastique, piscine, etc.). C'est ce qu'on appelle la mixité."
+  },
+  {
+    "questionId": 11,
+    "questionTitle": "Quelle est la devise de la France ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Liberté, Égalité, Fraternité"
+    ],
+    "explanation": "Ces trois mots résument les valeurs de la République. On les voit partout en France : sur les pièces de monnaie, sur le mur des mairies et des écoles."
+  },
+  {
+    "questionId": 12,
+    "questionTitle": "La répudiation de sa femme est :",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Interdite en France."
+    ],
+    "explanation": "La répudiation (le droit pour un mari de renvoyer sa femme sur simple décision de sa part) n'existe pas dans la loi française. En France, l'homme et la femme ont les mêmes droits. Pour se séparer, il faut faire une procédure de divorce."
+  },
+  {
+    "questionId": 13,
+    "questionTitle": "Les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Les impôts servent au financement des services publics."
+    ],
+    "explanation": "Payer ses impôts est un devoir. Cet argent ne va pas à des personnes privées, il est utilisé par l'État pour payer ce qui est gratuit ou utile à tout le monde : l'école pour les enfants, la réparation des routes, les hôpitaux, la sécurité."
+  },
+  {
+    "questionId": 14,
+    "questionTitle": "Peut-on brûler publiquement un drapeau français ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Non, cela constitue une offense au symbole national."
+    ],
+    "explanation": "Le drapeau bleu, blanc, rouge est le symbole de la France. Le détruire, cracher dessus ou le brûler en public s'appelle un \"outrage\". C'est un délit très grave qui est puni par la justice avec une forte amende."
+  },
+  {
+    "questionId": 15,
+    "questionTitle": "Que fait l’État pour lutter contre les discriminations ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Il prend des lois et met en place des organismes."
+    ],
+    "explanation": "L'État ne laisse pas faire les injustices. Il utilise la justice (les tribunaux) pour punir ceux qui font des discriminations (par exemple, refuser un logement à cause de la couleur de peau). Il crée aussi des organismes officiels gratuits pour aider les victimes."
+  },
+  {
+    "questionId": 16,
+    "questionTitle": "Que représente Marianne ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La République française."
+    ],
+    "explanation": "Marianne est le visage de la France. C'est un personnage imaginaire (une allégorie) inventé pendant la Révolution française. Elle porte souvent un bonnet phrygien rouge, qui est le symbole de la liberté."
+  },
+  {
+    "questionId": 17,
+    "questionTitle": "Qu'est-ce que la liberté d'association ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le droit de créer des groupes pour des activités communes."
+    ],
+    "explanation": "En France, vous êtes libre de vous rassembler avec d'autres personnes pour faire du sport, aider les plus pauvres ou organiser des événements culturels. Il n'y a pas besoin d'une autorisation spéciale du gouvernement pour créer une association."
+  },
+  {
+    "questionId": 18,
+    "questionTitle": "Qu'est-ce que la liberté ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Pouvoir faire tout ce qui ne nuit pas à autrui."
+    ],
+    "explanation": "est une définition très importante écrite dans la Déclaration des droits de l'homme de 1789. \"Autrui\" veut dire \"les autres personnes\". \"Nuire\" veut dire \"faire du mal\" ou \"déranger\". En résumé, votre liberté s'arrête là où commence celle des autres."
+  },
+  {
+    "questionId": 19,
+    "questionTitle": "Qu'est-ce que la Marseillaise ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'hymne national français."
+    ],
+    "explanation": "C'est le chant que l'on entend lors des grandes cérémonies (le 14 juillet) ou avant les matchs de l'équipe de France de football. Il a été écrit pendant la Révolution française par Rouget de Lisle pour donner du courage aux soldats."
+  },
+  {
+    "questionId": 20,
+    "questionTitle": "Sur quel document peut-on voir Marianne ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Sur les timbres-poste."
+    ],
+    "explanation": "Marianne est partout dans la vie de tous les jours. On voit son profil sur les timbres rouges ou verts pour envoyer du courrier, sur les pièces de 1, 2 et 5 centimes d'euro français, et sur tous les papiers de la mairie."
+  },
+  {
+    "questionId": 21,
+    "questionTitle": "Un employeur refuse d’embaucher des femmes dans son entreprise. Que dit la loi ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La loi l'interdit."
+    ],
+    "explanation": "La loi interdit toute discrimination à l'embauche fondée sur le sexe. Un employeur ne peut refuser d'embaucher une personne en raison de son sexe."
+  },
+  {
+    "questionId": 22,
+    "questionTitle": "Une des valeurs de la devise républicaine est l'égalité. Qu'est-ce que cela signifie ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Que tous les citoyens ont les mêmes droits et les mêmes devoirs."
+    ],
+    "explanation": "L'égalité veut dire que la justice et la loi sont pareilles pour tout le monde, riches ou pauvres, hommes ou femmes. Nous avons tous les mêmes droits, mais aussi les mêmes devoirs (comme payer ses impôts ou respecter la loi)."
+  },
+  {
+    "questionId": 23,
+    "questionTitle": "Quelle est la place de la langue française dans la République ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Elle est la langue de la République."
+    ],
+    "explanation": "En France, le français est la seule langue officielle. C'est la langue obligatoire pour écrire les lois, signer des contrats, parler avec la mairie, la préfecture ou à l'école."
+  },
+  {
+    "questionId": 24,
+    "questionTitle": "Quels sont des symboles officiels de la République française ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le drapeau tricolore, Marianne, la Marseillaise."
+    ],
+    "explanation": "La France possède plusieurs grands symboles qui la représentent : son drapeau à trois couleurs, sa chanson nationale (la Marseillaise), ses trois mots (la devise), le visage de Marianne et le jour de sa fête nationale (le 14 juillet)."
+  },
+  {
+    "questionId": 25,
+    "questionTitle": "A-t-on le droit d'insulter publiquement quelqu’un parce qu’il est différent (handicap, apparence physique, sexe…) ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Non, cela constitue une infraction."
+    ],
+    "explanation": "La loi française interdit et punit les insultes, la haine ou les moqueries en public envers une personne à cause de son corps, de son origine, de son sexe ou de sa religion. C'est ce qu'on appelle de la discrimination."
+  },
+  {
+    "questionId": 26,
+    "questionTitle": "Le régime de la France est :",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Une république semi-présidentielle."
+    ],
+    "explanation": "a France est une démocratie où le peuple vote pour choisir le Président. On dit \"semi-présidentielle\" car le pouvoir est partagé entre le Président de la République (le chef de l'État) et le gouvernement (dirigé par le Premier ministre)."
+  },
+  {
+    "questionId": 27,
+    "questionTitle": "Pourquoi le principe de laïcité doit-il être respecté à l'école ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Pour garantir la neutralité de l'enseignement et l'égalité de tous les élèves."
+    ],
+    "explanation": "Le principe de laïcité à l'école garantit que l'enseignement est neutre et que tous les élèves, quelles que soient leurs croyances, sont traités de manière égale."
+  },
+  {
+    "questionId": 28,
+    "questionTitle": "En quelle année la loi de séparation des Églises et de l'Etat a-t-elle été votée ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "1905"
+    ],
+    "explanation": "La loi de séparation des Églises et de l'État a été votée en 1905."
+  },
+  {
+    "questionId": 29,
+    "questionTitle": "Une personne a-t-elle le droit de ne pas croire en une religion ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Oui, c'est la liberté de conscience."
+    ],
+    "explanation": "En France, la laïcité protège la liberté de chaque personne. Vous avez le droit de pratiquer une religion, de changer de religion, mais vous avez aussi le droit absolu de ne croire en aucun dieu (être athée)."
+  },
+  {
+    "questionId": 30,
+    "questionTitle": "Quel droit est garanti par la laïcité ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La liberté de conscience."
+    ],
+    "explanation": "La laïcité garantit la liberté de conscience, c'est-à-dire la liberté de croire ou de ne pas croire, et de pratiquer sa religion dans le respect de l'ordre public."
+  },
+  {
+    "questionId": 31,
+    "questionTitle": "À l'école publique, qui peut porter des signes religieux très visibles ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Les parents d'élèves."
+    ],
+    "explanation": "À l'école publique, les professeurs (qui travaillent pour l'État) et les enfants n'ont pas le droit de porter des signes religieux visibles (comme un grand voile, une croix ou une kippa). Mais les parents, eux, sont libres : ils peuvent porter ces signes quand ils entrent dans l'école ou attendent devant la porte."
+  },
+  {
+    "questionId": 32,
+    "questionTitle": "Selon le principe de laïcité, que signifie la neutralité de l’État ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Que l'État n'a pas de religion."
+    ],
+    "explanation": "L'État français (le gouvernement, la justice, la police, les impôts) est neutre. Il n'a pas de religion officielle. Il traite toutes les religions exactement de la même façon."
+  },
+  {
+    "questionId": 33,
+    "questionTitle": "Que peut faire un usager du service public dans une mairie ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "S'inscrire sur les listes électorales."
+    ],
+    "explanation": "La mairie est le bâtiment officiel le plus proche des citoyens. On y va pour les grands événements de la vie (mariage, naissance d'un bébé) ou pour faire ses papiers et s'inscrire pour voter."
+  },
+  {
+    "questionId": 34,
+    "questionTitle": "Qui doit respecter le principe de neutralité religieuse dans une préfecture ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Tous les agents publics."
+    ],
+    "explanation": "La préfecture représente l'État. Donc, les personnes qui y travaillent (les agents publics) n'ont pas le droit de montrer leur religion. Ils doivent être complètement neutres pendant leur travail."
+  },
+  {
+    "questionId": 35,
+    "questionTitle": "La laïcité impose-t-elle aux agents publics d'être neutres vis-à-vis des usagers ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Oui, ils doivent faire preuve de neutralité."
+    ],
+    "explanation": "Une personne qui travaille pour l'État (à la mairie, à l'hôpital public, à la préfecture) doit servir tout le monde de la même façon. Elle cache sa propre religion pour que chaque citoyen se sente respecté et traité à égalité."
+  },
+  {
+    "questionId": 36,
+    "questionTitle": "Que garantit le principe de laïcité ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La liberté de conscience et la séparation des institutions."
+    ],
+    "explanation": "La laïcité repose sur trois bases : la liberté (le droit de croire ou non), la séparation (l'État ne dirige pas les religions et les religions ne dirigent pas l'État) et l'égalité (toutes les religions sont respectées de la même manière)."
+  },
+  {
+    "questionId": 37,
+    "questionTitle": "A-t-on le droit de changer de religion ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Oui, c'est un droit fondamental."
+    ],
+    "explanation": "Oui, le droit de changer de religion est garanti par la liberté de conscience et fait partie des libertés fondamentales."
+  },
+  {
+    "questionId": 38,
+    "questionTitle": "Que représente la laïcité ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le respect de toutes les religions et l'absence d'une religion d'État."
+    ],
+    "explanation": "La laïcité est l'outil de la France pour que tout le monde vive en paix. Comme l'État n'a pas de religion préférée, il peut protéger tout le monde de manière juste, que vous soyez chrétien, musulman, juif, bouddhiste ou sans religion."
+  },
+  {
+    "questionId": 39,
+    "questionTitle": "Qu'est-ce qui est interdit aux élèves par la Charte de la laïcité à l'école ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Porter des signes religieux ostentatoires."
+    ],
+    "explanation": "À l'école publique, il est interdit de porter des signes religieux très visibles (voile, kippa, grande croix). En revanche, on a le droit de croire (liberté de conscience) et on étudie l'histoire des croyances."
+  },
+  {
+    "questionId": 40,
+    "questionTitle": "Que dit l'article 1er de la Constitution française ?",
+    "questionTheme": "Principes et valeurs de la République",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La France est une République indivisible, laïque, démocratique et sociale."
+    ],
+    "explanation": "Elle veut dire que le pays ne peut pas être divisé en morceaux (indivisible), qu'il est séparé de la religion (laïque), que le peuple choisit ses chefs par le vote (démocratique) et que l'État aide les personnes les plus fragiles (sociale)."
+  },
+  {
+    "questionId": 41,
+    "questionTitle": "Qu'est-ce que l'État de droit ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Un système où les gouvernants sont soumis aux lois."
+    ],
+    "explanation": "Dans un État de droit, personne n'est au-dessus de la loi. Le Président, les ministres et la police doivent obéir aux mêmes lois que tous les autres citoyens."
+  },
+  {
+    "questionId": 42,
+    "questionTitle": "Le président de la République a commis un crime. Quelle proposition est correcte ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Il pourra être jugé par la justice après la fin de son mandat."
+    ],
+    "explanation": "En France, le Président n'est pas au-dessus de la justice. S'il fait une chose très grave, il sera jugé et condamné. Mais pour protéger le pays pendant qu'il travaille, la justice attend la fin de sa présidence pour le convoquer au tribunal."
+  },
+  {
+    "questionId": 43,
+    "questionTitle": "La loi est l'expression de :",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La volonté du peuple."
+    ],
+    "explanation": "Dans une démocratie, le pouvoir appartient aux citoyens. Comme on ne peut pas demander l'avis de tout le monde tous les jours, on élit des députés. Quand les députés votent une loi, on considère que c'est la volonté de tous les Français (la volonté générale)."
+  },
+  {
+    "questionId": 44,
+    "questionTitle": "Quelle est la durée du mandat du conseil municipal et du maire ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "6 ans"
+    ],
+    "explanation": "es citoyens votent aux élections municipales pour choisir les conseillers de la ville. Ensuite, ces conseillers élisent le maire. L'équipe dirige et gère la ville pendant 6 ans."
+  },
+  {
+    "questionId": 45,
+    "questionTitle": "Que garantit l’État de droit ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La protection des droits fondamentaux des citoyens."
+    ],
+    "explanation": "L'État de droit protège vos libertés de base (comme la liberté de dire ce que vous pensez ou le droit d'avoir un procès juste). Il empêche le gouvernement ou la police d'utiliser leur pouvoir de manière injuste contre vous."
+  },
+  {
+    "questionId": 46,
+    "questionTitle": "Une personne peut-elle voter à la place d'une autre ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Oui, avec une procuration officielle."
+    ],
+    "explanation": "Si vous êtes malade ou en voyage le jour de l'élection, vous pouvez demander à une personne de confiance de voter pour vous. Pour cela, il faut faire un document officiel à l'avance (au commissariat, à la gendarmerie ou en ligne). Cela s'appelle faire une \"procuration\"."
+  },
+  {
+    "questionId": 47,
+    "questionTitle": "Est-ce que le vote est obligatoire ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Non, c'est un droit et un devoir civique."
+    ],
+    "explanation": "En France, vous êtes libre de voter ou de ne pas voter. Vous n'aurez pas d'amende ni de punition si vous restez chez vous le jour de l'élection. Cependant, la République considère que voter est très important pour participer à la vie du pays (c'est un devoir civique)."
+  },
+  {
+    "questionId": 48,
+    "questionTitle": "À la fin de son mandat, le Président peut-il décider de rester au pouvoir sans élection ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Non, il doit obligatoirement être réélu par les citoyens."
+    ],
+    "explanation": "Dans une démocratie, personne ne peut garder le pouvoir tout seul. Le contrat du Président de la République (le mandat) dure 5 ans. S'il veut continuer à diriger le pays, il doit demander à nouveau l'avis du peuple lors d'une nouvelle élection."
+  },
+  {
+    "questionId": 49,
+    "questionTitle": "Qui dirige l'action du Gouvernement ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le Premier ministre."
+    ],
+    "explanation": "En France, le Premier ministre est le chef du Gouvernement. C'est lui qui choisit les autres ministres (avec l'accord du Président) et qui dirige leur travail tous les jours pour appliquer les lois."
+  },
+  {
+    "questionId": 50,
+    "questionTitle": "Qui nomme le Premier ministre ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le Président de la République."
+    ],
+    "explanation": "En France, c'est le Président de la République qui choisit et nomme le Premier ministre."
+  },
+  {
+    "questionId": 51,
+    "questionTitle": "Quelle est l'organisation administrative de la France ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Décentralisée."
+    ],
+    "explanation": "La France est un seul pays avec les mêmes lois pour tous (unitaire). Mais pour mieux fonctionner, son administration est \"décentralisée\". Cela veut dire que l'État donne du pouvoir aux maires et aux régions pour gérer les choses locales (comme les écoles, les bus ou les routes)."
+  },
+  {
+    "questionId": 52,
+    "questionTitle": "Qu'est-ce que le pouvoir législatif ? Le pouvoir :",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le pouvoir de faire les lois."
+    ],
+    "explanation": "Le mot \"législatif\" vient du mot \"loi\". Ce pouvoir sert à proposer, discuter et voter les lois du pays. En France, ce sont les députés et les sénateurs (le Parlement) qui ont ce pouvoir."
+  },
+  {
+    "questionId": 53,
+    "questionTitle": "Pourquoi séparer les trois pouvoirs dans une démocratie ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Pour éviter la concentration du pouvoir et garantir les libertés."
+    ],
+    "explanation": "Si une seule personne fait la loi, applique la loi et juge les gens, c'est une dictature. Séparer ces trois pouvoirs (législatif, exécutif et judiciaire) est la meilleure solution pour protéger les citoyens contre les abus."
+  },
+  {
+    "questionId": 54,
+    "questionTitle": "Qui sanctionne l'auteur d'un vol ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le pouvoir judiciaire (les juges)."
+    ],
+    "explanation": "En France, seule la justice a le droit de punir. Si une personne vole, la police l'arrête, mais elle n'a pas le droit de décider de la sanction. C'est le juge (le pouvoir judiciaire) qui écoute, décide si la personne est coupable et choisit la punition."
+  },
+  {
+    "questionId": 55,
+    "questionTitle": "Quel est le rôle du gouvernement ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Exécuter les lois et diriger l'administration."
+    ],
+    "explanation": "Le gouvernement a le pouvoir \"exécutif\". Son travail est d'exécuter (d'appliquer) les lois dans la vraie vie et de diriger les services de l'État (la police, les écoles, les hôpitaux)."
+  },
+  {
+    "questionId": 56,
+    "questionTitle": "Que se passe-t-il si un ministre ne respecte pas la loi ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Il peut être démis de ses fonctions et poursuivi en justice."
+    ],
+    "explanation": "Un ministre est un citoyen comme les autres. S'il fait quelque chose de grave ou d'illégal, le Président peut le renvoyer tout de suite (on dit \"démettre de ses fonctions\"). Ensuite, il sera jugé et puni par la justice."
+  },
+  {
+    "questionId": 57,
+    "questionTitle": "Combien de députés composent l’Assemblée nationale ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "577"
+    ],
+    "explanation": "Il y a exactement 577 députés à l'Assemblée nationale. Ils sont élus par les citoyens français pour représenter le peuple, discuter des problèmes du pays et voter les lois."
+  },
+  {
+    "questionId": 58,
+    "questionTitle": "Qui peut voter aux élections en France ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Les citoyens français majeurs."
+    ],
+    "explanation": "Seuls les citoyens français majeurs, inscrits sur les listes électorales, peuvent voter aux élections nationales en France."
+  },
+  {
+    "questionId": 59,
+    "questionTitle": "Pour combien de temps sont élus les sénateurs ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "6 ans"
+    ],
+    "explanation": "Les sénateurs sont élus pour un mandat de 6 ans, renouvelable par moitié tous les 3 ans."
+  },
+  {
+    "questionId": 60,
+    "questionTitle": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Législatif, exécutif, judiciaire."
+    ],
+    "explanation": "Pour protéger les citoyens de la dictature, le pouvoir est coupé en trois : le Parlement fait la loi (législatif), le Gouvernement applique la loi (exécutif) et les juges punissent ceux qui ne la respectent pas (judiciaire)."
+  },
+  {
+    "questionId": 61,
+    "questionTitle": "Est-ce que le président de la République a tous les pouvoirs ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Non, ses pouvoirs sont encadrés par la Constitution et la séparation des pouvoirs."
+    ],
+    "explanation": "Le Président de la République est le chef de l'État, il a beaucoup d'autorité. Mais il ne peut pas faire tout ce qu'il veut : il n'a pas le droit de voter les lois tout seul ni de juger les gens à la place des tribunaux."
+  },
+  {
+    "questionId": 62,
+    "questionTitle": "Qui est le préfet ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le représentant de l'État dans le département."
+    ],
+    "explanation": "Le préfet n'est pas élu par les citoyens. Il est choisi directement par le Président de la République pour représenter l'État dans une ville ou un département. Il dirige notamment les policiers et les pompiers, et délivre les titres de séjour."
+  },
+  {
+    "questionId": 63,
+    "questionTitle": "Quelle condition est nécessaire pour voter aux élections ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Être majeur et citoyen français."
+    ],
+    "explanation": "Pour pouvoir voter en France, il faut être majeur et de nationalité française, et être inscrit sur les listes électorales."
+  },
+  {
+    "questionId": 64,
+    "questionTitle": "Qui dirige la commune ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le Maire."
+    ],
+    "explanation": "Une \"commune\" est le nom officiel pour dire \"une ville\" ou \"un village\". C'est le Maire qui dirige la mairie. Il s'occupe de la vie quotidienne de la commune : les écoles primaires, les rues, l'état civil (mariages, naissances)."
+  },
+  {
+    "questionId": 65,
+    "questionTitle": "Quel est le régime politique de la France aujourd'hui ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Une République démocratique."
+    ],
+    "explanation": "La France est une République : cela veut dire que le pouvoir appartient aux citoyens. Et c'est une démocratie car les citoyens choisissent leurs chefs en votant librement. Nous sommes actuellement dans la \"Cinquième République\"."
+  },
+  {
+    "questionId": 66,
+    "questionTitle": "Qu'est-ce que l'Hôtel de Matignon ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le siège du Premier ministre et du Gouvernement."
+    ],
+    "explanation": "C'est le bâtiment situé à Paris où le Premier ministre travaille tous les jours avec son équipe. Quand les journalistes parlent de \"Matignon\" à la télévision, ils parlent des décisions du Premier ministre."
+  },
+  {
+    "questionId": 67,
+    "questionTitle": "Le Parlement est composé :",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "De l'Assemblée nationale et du Sénat."
+    ],
+    "explanation": "Le Parlement est l'endroit où on fabrique la loi. Il est coupé en deux groupes pour mieux réfléchir : d'un côté l'Assemblée nationale (les députés), et de l'autre le Sénat (les sénateurs). Les deux groupes doivent se mettre d'accord pour qu'une loi soit acceptée."
+  },
+  {
+    "questionId": 68,
+    "questionTitle": "Quel est le rôle principal du président de la République ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Il est le Chef de l'État et des Armées."
+    ],
+    "explanation": "Le Président est le Chef de l'État, il représente la France et commande les armées."
+  },
+  {
+    "questionId": 69,
+    "questionTitle": "Quel est le rôle du Premier ministre ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Diriger le Gouvernement et sa politique."
+    ],
+    "explanation": "Le Premier ministre est le chef de l'équipe des ministres. Son travail est de s'occuper de la politique de tous les jours en France (l'économie, la santé, l'éducation) et de faire appliquer les lois votées par les députés."
+  },
+  {
+    "questionId": 70,
+    "questionTitle": "Qui est le chef du Gouvernement ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le Premier Ministre."
+    ],
+    "explanation": "Le Premier ministre est le chef du Gouvernement en France."
+  },
+  {
+    "questionId": 71,
+    "questionTitle": "Combien y a-t-il de régions en France ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "18"
+    ],
+    "explanation": "La France est découpée en très grands territoires appelés \"régions\" (comme la Bretagne, l'Île-de-France ou la Normandie). Il y en a 13 sur le continent européen (la métropole) et 5 loin de l'Europe (les outre-mer, comme la Guadeloupe ou La Réunion). En tout, cela fait 18 régions."
+  },
+  {
+    "questionId": 72,
+    "questionTitle": "Quel est le rôle du Défenseur des droits ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Défendre les citoyens contre les abus de l'administration."
+    ],
+    "explanation": "C'est une personne officielle et indépendante. Si vous avez un problème grave avec un service public (par exemple, la préfecture, la CAF ou la police refuse un droit de façon injuste ou vous discrimine), vous pouvez contacter le Défenseur des droits gratuitement pour qu'il vous aide."
+  },
+  {
+    "questionId": 73,
+    "questionTitle": "Depuis quand l'euro est-elle la monnaie unique ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "2002"
+    ],
+    "explanation": "L'euro a remplacé l'ancienne monnaie de la France (le franc). Les Français ont commencé à utiliser les billets et les pièces en euros pour payer leurs courses le 1er janvier 2002."
+  },
+  {
+    "questionId": 74,
+    "questionTitle": "Quel est le rôle principal du département ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Gérer les routes départementales et l'action sociale."
+    ],
+    "explanation": "Le département s'occupe surtout de la solidarité. C'est lui qui gère le versement du RSA, l'aide pour les personnes âgées ou handicapées, et la protection des enfants. Il paie aussi pour les routes moyennes et les bâtiments des collèges."
+  },
+  {
+    "questionId": 75,
+    "questionTitle": "Quel est le rôle principal des communes ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La gestion des services de proximité (état civil, écoles primaires)."
+    ],
+    "explanation": "La commune (la mairie) gère la vie de tous les jours près de chez vous. C'est là qu'on va pour se marier, déclarer la naissance d'un bébé (état civil), inscrire son enfant à l'école primaire, ou demander un permis de construire."
+  },
+  {
+    "questionId": 76,
+    "questionTitle": "Combien de communes environ existe-t-il en France ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "35 000"
+    ],
+    "explanation": "Il y a environ 35 000 mairies sur tout le territoire."
+  },
+  {
+    "questionId": 77,
+    "questionTitle": "Quel traité concerne la construction de l'Union européenne ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le Traité de Maastricht."
+    ],
+    "explanation": "C'est le Traité de Maastricht (1992). Il a créé l'Union européenne et préparé l'arrivée de l'Euro. Le Traité de Versailles marque la fin de la Première Guerre mondiale."
+  },
+  {
+    "questionId": 78,
+    "questionTitle": "Quel État a quitté l'Union européenne en 2020 ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le Royaume-Uni"
+    ],
+    "explanation": "Le Royaume-Uni (qui comprend l'Angleterre) a décidé de quitter l'Union européenne en 2020. Cet événement historique est très connu sous le nom de \"Brexit\" (British Exit)."
+  },
+  {
+    "questionId": 79,
+    "questionTitle": "Quelle est la devise de l’Union européenne ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Unie dans la diversité."
+    ],
+    "explanation": "Cette phrase veut dire que les pays européens travaillent tous ensemble pour la paix (\"Unie\"), mais en gardant chacun sa propre culture, sa langue et son histoire (\"diversité\")."
+  },
+  {
+    "questionId": 80,
+    "questionTitle": "Quel est l'hymne de l'Union européenne ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "L'Ode à la Joie."
+    ],
+    "explanation": "L'Ode à la Joie est une musique classique très célèbre composée par Beethoven. L'hymne européen n'a pas de paroles officielles, c'est seulement de la musique pour que tous les pays puissent la comprendre."
+  },
+  {
+    "questionId": 81,
+    "questionTitle": "De quoi est composé le drapeau européen ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "D'étoiles sur fond bleu."
+    ],
+    "explanation": "Le drapeau de l'Europe a toujours 12 étoiles jaunes placées en cercle. Le cercle représente l'union et l'harmonie entre les peuples d'Europe."
+  },
+  {
+    "questionId": 82,
+    "questionTitle": "De quelle couleur est le drapeau européen ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Bleu"
+    ],
+    "explanation": "Le drapeau européen est de couleur bleue, avec douze étoiles jaunes formant un cercle."
+  },
+  {
+    "questionId": 83,
+    "questionTitle": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "1992"
+    ],
+    "explanation": "e Traité de Maastricht a été signé en 1992. C'est le texte de loi qui a créé officiellement l'\"Union européenne\" et qui a lancé le projet de la monnaie unique (l'euro)."
+  },
+  {
+    "questionId": 84,
+    "questionTitle": "Où est le siège du Parlement européen ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Strasbourg"
+    ],
+    "explanation": "Les députés de toute l'Europe se réunissent en France, dans la ville de Strasbourg, pour discuter et voter les lois européennes."
+  },
+  {
+    "questionId": 85,
+    "questionTitle": "Où est le siège de la Commission européenne ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Bruxelles"
+    ],
+    "explanation": "La Commission européenne, c'est comme le gouvernement de l'Europe. Ses bureaux principaux sont installés à Bruxelles, qui est la capitale de la Belgique."
+  },
+  {
+    "questionId": 86,
+    "questionTitle": "Quel État n'est pas membre de l'Union européenne ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La Norvège."
+    ],
+    "explanation": "Tous les pays du continent européen ne font pas partie de l'Union européenne ! Par exemple, la Suisse et la Norvège ont toujours refusé d'y entrer pour garder leur indépendance."
+  },
+  {
+    "questionId": 87,
+    "questionTitle": "Quand célèbre-t-on la journée de l'Europe ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le 9 mai"
+    ],
+    "explanation": "Le 9 mai 1950, un ministre français (Robert Schuman) a proposé à l'Allemagne de travailler ensemble pour éviter une nouvelle guerre. C'est le point de départ de la création de l'Europe. C'est pour cela qu'on célèbre l'Europe tous les 9 mai."
+  },
+  {
+    "questionId": 88,
+    "questionTitle": "À quelle fréquence les élections européennes sont-elles organisées ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Tous les 5 ans"
+    ],
+    "explanation": "Les élections européennes sont organisées tous les 5 ans pour élire les députés du Parlement européen."
+  },
+  {
+    "questionId": 89,
+    "questionTitle": "Quelle condition est nécessaire pour voter aux élections européennes ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Être citoyen d'un pays de l'UE, résider en France et avoir 18 ans."
+    ],
+    "explanation": "Il faut remplir 3 conditions cumulatives : avoir la nationalité d'un pays de l'UE, jouir de ses droits civils (être inscrit sur les listes) et avoir au moins 18 ans."
+  },
+  {
+    "questionId": 90,
+    "questionTitle": "Quel pays est un pays fondateur de l'Union européenne ?",
+    "questionTheme": "Système institutionnel et politique",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'Allemagne."
+    ],
+    "explanation": "Au tout début, en 1957, il n'y avait que 6 pays pour créer l'ancêtre de l'Union européenne. L'objectif était de faire la paix, surtout entre la France et l'Allemagne."
+  },
+  {
+    "questionId": 91,
+    "questionTitle": "À quelle liberté la PMA fait-elle référence ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La liberté de fonder une famille."
+    ],
+    "explanation": "La PMA (Procréation Médicalement Assistée), c'est l'aide des médecins pour avoir un bébé. En France, la loi autorise cette aide médicale pour permettre à des couples (hommes/femmes ou deux femmes) ou à des femmes seules de réaliser leur droit de fonder une famille."
+  },
+  {
+    "questionId": 92,
+    "questionTitle": "Au nom de quoi l'État justifie-t-il la restriction des droits ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Au nom de la sécurité publique et de la protection des droits d'autrui."
+    ],
+    "explanation": "En France, vous êtes libre. Mais si une situation est très dangereuse, l'État a le droit de limiter vos libertés pour protéger la vie des gens (par exemple, vous obliger à rester chez vous pendant une grave épidémie ou interdire une manifestation s'il y a un grand danger de violence)."
+  },
+  {
+    "questionId": 93,
+    "questionTitle": "Concernant le droit de se marier, quelle proposition est correcte ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le mariage est un contrat civil, pour deux personnes majeures de même sexe ou de sexe différent."
+    ],
+    "explanation": "Le droit de se marier est un droit civil en France. Le mariage est un contrat entre deux personnes majeures, indépendamment de leur sexe."
+  },
+  {
+    "questionId": 94,
+    "questionTitle": "Est-il toujours possible de divorcer ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Oui, le divorce est possible et encadré par la loi."
+    ],
+    "explanation": "En France, le mariage n'est pas une obligation à vie. Si une personne veut se séparer, la loi lui donne toujours le droit de divorcer. On peut divorcer rapidement si on est d'accord (à l'amiable avec des avocats), ou devant un juge s'il y a un conflit."
+  },
+  {
+    "questionId": 95,
+    "questionTitle": "La peine de mort est :",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Abolie"
+    ],
+    "explanation": "La peine de mort a été supprimée (on dit \"abolie\") par une loi votée en 1981. Aujourd'hui, la punition la plus grave en France est la prison à vie (la perpétuité)."
+  },
+  {
+    "questionId": 96,
+    "questionTitle": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'homme et du Citoyen de 1789 ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "\"Les hommes naissent et demeurent libres et égaux en droits.\""
+    ],
+    "explanation": "Ce texte, écrit pendant la Révolution française, est la base de nos lois aujourd'hui. Il définit l'égalité (nous avons tous les mêmes droits à la naissance), la liberté (faire ce qu'on veut sans déranger les autres), la justice (on est innocent tant que le juge n'a pas prouvé la faute) et la liberté d'expression."
+  },
+  {
+    "questionId": 97,
+    "questionTitle": "Le recours à l'avortement est-il autorisé ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Oui, sous conditions et dans le respect de la loi."
+    ],
+    "explanation": "En France, une femme a le droit de choisir d'arrêter une grossesse si elle ne veut pas avoir d'enfant. C'est l'avortement (ou IVG). C'est un soin médical autorisé, gratuit, qui doit être fait avant un certain nombre de semaines. Depuis 2024, cette liberté est même protégée par la Constitution."
+  },
+  {
+    "questionId": 98,
+    "questionTitle": "Que contient la Constitution ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Les principes fondamentaux de l'organisation de l'État et les droits des citoyens."
+    ],
+    "explanation": "La Constitution, c'est comme le \"règlement intérieur\" de la France. C'est le livre de lois le plus important de tous. Il explique comment le pays fonctionne (le rôle du Président, du Gouvernement) et fait la liste de nos grandes libertés."
+  },
+  {
+    "questionId": 99,
+    "questionTitle": "Que garantit la liberté de la presse ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La liberté de publier des informations sans contrôle préalable."
+    ],
+    "explanation": "En France, les journaux, la radio et internet sont libres. Le Gouvernement n'a pas le droit de lire les articles avant leur publication pour les interdire (c'est l'absence de censure). Mais attention, les journalistes doivent respecter la loi et ne pas mentir ou insulter."
+  },
+  {
+    "questionId": 100,
+    "questionTitle": "Que prévoit la Charte de l'environnement ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le droit de vivre dans un environnement équilibré et respectueux de la santé."
+    ],
+    "explanation": "Ce texte a été ajouté à la Constitution. Il dit que tous les Français ont le droit de vivre dans une nature propre (sans trop de pollution). En retour, l'État et tous les citoyens ont l'obligation de protéger la planète pour les générations futures."
+  },
+  {
+    "questionId": 101,
+    "questionTitle": "Que signifie la dignité humaine ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La reconnaissance de la valeur intrinsèque de chaque personne, indépendamment de ses caractéristiques."
+    ],
+    "explanation": "La dignité humaine est le droit le plus basique. Cela veut dire que chaque personne mérite un respect total, simplement parce qu'elle est un être humain."
+  },
+  {
+    "questionId": 102,
+    "questionTitle": "Que signifie le droit de manifester ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le droit d'exprimer publiquement son opinion, souvent en groupe, pour attirer l'attention sur une cause."
+    ],
+    "explanation": "En France, les citoyens ont le droit de se regrouper dans la rue pour dire qu'ils ne sont pas d'accord avec le gouvernement ou pour défendre leurs droits. Mais il faut prévenir la préfecture à l'avance et la manifestation doit rester calme."
+  },
+  {
+    "questionId": 103,
+    "questionTitle": "Que signifie PMA ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Procréation Médicalement Assistée"
+    ],
+    "explanation": "C'est l'aide des médecins (avec des techniques médicales) pour permettre à une personne ou à un couple d'avoir un bébé, quand ils n'y arrivent pas naturellement."
+  },
+  {
+    "questionId": 104,
+    "questionTitle": "Quel texte est le plus difficile à modifier ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La Constitution."
+    ],
+    "explanation": "La Constitution est en haut de la pyramide des lois. C'est la base du pays. Pour la changer, il ne suffit pas d'un simple vote : il faut un très grand accord de tous les députés et sénateurs, ou alors demander directement l'avis du peuple (référendum)."
+  },
+  {
+    "questionId": 105,
+    "questionTitle": "Quelle liberté permet à une personne de croire en la religion de son choix ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La liberté de conscience."
+    ],
+    "explanation": "En France, le fait de croire en Dieu, de changer de religion ou de décider de ne croire en rien (être athée), se passe dans votre tête et votre cœur. C'est ce qu'on appelle la \"liberté de conscience\". C'est un choix personnel protégé par la loi."
+  },
+  {
+    "questionId": 106,
+    "questionTitle": "Qu'est-ce que le droit de grève ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le droit pour les salariés de cesser collectivement le travail pour défendre leurs intérêts."
+    ],
+    "explanation": "Si les travailleurs d'une entreprise veulent une augmentation de salaire ou plus de sécurité, ils ont le droit de se mettre d'accord pour arrêter de travailler pendant un moment. C'est un droit protégé par la Constitution."
+  },
+  {
+    "questionId": 107,
+    "questionTitle": "Qu'est-ce que la Constitution ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "C'est le texte suprême qui organise les pouvoirs et les droits."
+    ],
+    "explanation": "C'est le grand \"règlement intérieur\" de la France. Elle explique qui a le pouvoir, comment on fait les lois, et elle fait la liste des droits les plus importants des citoyens. Toutes les autres lois doivent respecter la Constitution."
+  },
+  {
+    "questionId": 108,
+    "questionTitle": "Qui peut demander à avorter ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Toute femme enceinte, sous conditions légales."
+    ],
+    "explanation": "Le droit à l'avortement (IVG) est libre. Une femme, qu'elle soit majeure ou mineure (moins de 18 ans), n'a pas besoin de se justifier. C'est son corps et sa décision, à condition de le faire avant la limite de semaines prévue par la loi."
+  },
+  {
+    "questionId": 109,
+    "questionTitle": "Une femme majeure de nationalité française a-t-elle le droit de voter aux élections ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Oui, à condition d'être inscrite sur les listes électorales."
+    ],
+    "explanation": "Depuis 1944, les femmes ont exactement le même droit de vote que les hommes. Pour voter, la règle est la même pour tout le monde : avoir la nationalité française, avoir 18 ans, et être inscrit sur la liste de la mairie."
+  },
+  {
+    "questionId": 110,
+    "questionTitle": "Concernant l'utilisation des réseaux sociaux, quelle proposition est correcte ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Il faut respecter la vie privée d'autrui et ne pas tenir de propos haineux."
+    ],
+    "explanation": "Internet et les réseaux sociaux (Facebook, TikTok, X) ne sont pas des endroits sans règles. Les lois françaises s'y appliquent normalement. Si vous insultez quelqu'un, partagez une photo privée sans son accord ou publiez des messages racistes derrière votre écran, vous pouvez être puni par la justice."
+  },
+  {
+    "questionId": 111,
+    "questionTitle": "Jeter un mégot par terre est :",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Une infraction et une atteinte à l'environnement."
+    ],
+    "explanation": "eter un mégot de cigarette dans la rue ou dans la nature n'est pas seulement un manque de politesse, c'est interdit par la loi. C'est une infraction qui pollue l'eau et qui est punie par une forte amende."
+  },
+  {
+    "questionId": 112,
+    "questionTitle": "L'État peut-il limiter les droits et libertés ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Oui, si la loi le prévoit pour des raisons d'intérêt général."
+    ],
+    "explanation": "Vos libertés sont très protégées. Mais si la situation est très grave pour le pays (une épidémie ou un risque terroriste), l'État peut limiter vos déplacements pour protéger la santé ou la vie des autres."
+  },
+  {
+    "questionId": 113,
+    "questionTitle": "Parmi ces actions, laquelle permet d'adopter une attitude respectueuse de l’environnement ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Trier ses déchets et réduire sa consommation d'eau."
+    ],
+    "explanation": "Le respect de l'environnement passe par des actions simples tous les jours : ne pas gaspiller l'eau ou l'électricité, prendre le bus, et bien jeter ses poubelles."
+  },
+  {
+    "questionId": 114,
+    "questionTitle": "Quelle proposition constitue une obligation ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Payer ses impôts."
+    ],
+    "explanation": "En France, vous avez beaucoup de droits, mais vous avez aussi des devoirs (des obligations envers l'État). Si vous gagnez de l'argent, vous êtes obligé de le déclarer et de payer des impôts pour financer les hôpitaux et les écoles."
+  },
+  {
+    "questionId": 115,
+    "questionTitle": "Pour quel motif peut-on limiter la liberté d'expression ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Pour tenir des propos racistes ou diffamatoires."
+    ],
+    "explanation": "Vous avez le droit de critiquer et de donner votre opinion. Mais la liberté d'expression s'arrête si vous utilisez vos mots pour attaquer quelqu'un. Le racisme, les insultes et les mensonges pour détruire la réputation de quelqu'un (diffamation) sont des délits punis par la loi."
+  },
+  {
+    "questionId": 116,
+    "questionTitle": "Pourquoi doit-on trier ses déchets ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Pour réduire la quantité de déchets envoyés en décharge et recycler les matériaux."
+    ],
+    "explanation": "Le tri (mettre le verre dans la poubelle verte, le carton et le plastique dans la poubelle jaune..) permet aux usines de récupérer ces matières pour fabriquer de nouveaux objets. C'est ce qu'on appelle le recyclage. Cela évite de polluer la terre."
+  },
+  {
+    "questionId": 117,
+    "questionTitle": "Que doit faire une victime de violences ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Porter plainte et se faire aider par les autorités et les associations."
+    ],
+    "explanation": "Si une personne subit des violences (dans la rue ou à la maison), la première chose à faire est d'aller à la police ou à la gendarmerie pour faire une déclaration officielle (porter plainte). Il existe aussi des associations gratuites pour aider les victimes à se protéger."
+  },
+  {
+    "questionId": 118,
+    "questionTitle": "Que doit-on faire face aux ordres des policiers ou gendarmes ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Les respecter."
+    ],
+    "explanation": "Il faut respecter les ordres des policiers et gendarmes dans le cadre de leurs missions, sauf s'ils sont manifestement illégaux et portent atteinte aux libertés fondamentales."
+  },
+  {
+    "questionId": 119,
+    "questionTitle": "Quel est le rôle de la police ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Protéger les citoyens, maintenir l'ordre public et faire respecter la loi."
+    ],
+    "explanation": "La mission de la police nationale et de la gendarmerie est de protéger les personnes, de sécuriser les rues et d'arrêter ceux qui commettent des crimes pour les amener devant les tribunaux."
+  },
+  {
+    "questionId": 120,
+    "questionTitle": "Quel est un exemple d’assistance à personne en danger ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Appeler les secours pour une personne qui a un malaise."
+    ],
+    "explanation": "Si vous voyez une personne blessée ou malade, la loi française vous oblige à l'aider, sans vous mettre vous-même en danger. Le geste le plus simple et obligatoire est de téléphoner aux secours (le 15 pour le SAMU, le 18 pour les pompiers ou le 112)."
+  },
+  {
+    "questionId": 121,
+    "questionTitle": "Quel exemple illustre une limitation de liberté pour protéger l'intérêt général ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le port du masque en période épidémique."
+    ],
+    "explanation": "Normalement, vous êtes totalement libre de vous habiller comme vous voulez et de sortir. Mais lors d'une grave maladie (comme le COVID-19), l'État a le droit de vous obliger à porter un masque. Votre liberté individuelle est limitée pour protéger la santé de toute la population (l'intérêt général)."
+  },
+  {
+    "questionId": 122,
+    "questionTitle": "Quelle est l’attitude à avoir lorsque qu'on est témoin de violences ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Prodiguer les premiers secours et appeler les secours si nécessaire."
+    ],
+    "explanation": "Si vous voyez quelqu'un se faire frapper, vous devez réagir, mais sans risquer votre propre vie. La meilleure chose à faire est d'appeler immédiatement la police ou la gendarmerie (le 17), puis de rassurer et d'aider la victime quand l'agresseur n'est plus un danger."
+  },
+  {
+    "questionId": 123,
+    "questionTitle": "Quelle est l'infraction la plus grave ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le crime."
+    ],
+    "explanation": "La justice française classe les fautes (les infractions) en trois niveaux. La plus petite est la \"contravention\" (comme un excès de vitesse). La moyenne est le \"délit\" (comme un vol). Et la faute la plus grave absolue est le \"crime\" (comme un assassinat ou un viol), punie par de nombreuses années de prison."
+  },
+  {
+    "questionId": 124,
+    "questionTitle": "Quelle obligation concerne toutes les personnes résidant en France quelle que soit leur nationalité ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Respecter la loi française."
+    ],
+    "explanation": "Dès que vous avez les pieds sur le sol français (que vous soyez un touriste de passage, un étranger ou un citoyen français), vous êtes obligé de respecter les lois de la France. Il n'y a aucune exception."
+  },
+  {
+    "questionId": 125,
+    "questionTitle": "Quelle proposition représente un exemple de crime ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Un meurtre."
+    ],
+    "explanation": "Un crime est l'acte le plus terrible qu'une personne puisse faire contre une autre. Tuer quelqu'un volontairement (un meurtre) est considéré par la loi comme un crime. C'est jugé par un tribunal spécial appelé la Cour d'assises."
+  },
+  {
+    "questionId": 126,
+    "questionTitle": "Parmi ces infractions, laquelle est un délit ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Un vol."
+    ],
+    "explanation": "Le délit est la faute moyenne. Ce n'est pas une simple amende sur le pare-brise de la voiture (contravention), et ce n'est pas un meurtre (crime). Voler l'objet d'une autre personne est un délit. C'est puni par le tribunal correctionnel avec de la prison ou une grosse amende."
+  },
+  {
+    "questionId": 127,
+    "questionTitle": "Qui veille au maintien de l’ordre public ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Les forces de l'ordre (police et gendarmerie)."
+    ],
+    "explanation": "L'État a le devoir de protéger les habitants. Pour cela, il utilise la police (surtout dans les villes) et la gendarmerie (dans les zones rurales et campagnes) pour arrêter la délinquance et maintenir la paix dans les rues."
+  },
+  {
+    "questionId": 128,
+    "questionTitle": "S'agissant des déchets, quelle proposition est correcte ?",
+    "questionTheme": "Droits et devoirs",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Il est important de trier ses déchets pour le recyclage."
+    ],
+    "explanation": "Mettre tous ses déchets mélangés dans la même poubelle est mauvais pour la planète. Il faut séparer les matières pour que les usines puissent les transformer en de nouveaux objets (c'est le recyclage). Cela réduit la pollution."
+  },
+  {
+    "questionId": 129,
+    "questionTitle": "Quel était le surnom de Louis XIV ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le Roi Soleil."
+    ],
+    "explanation": "Louis XIV (14) est l'un des rois les plus célèbres de l'histoire de France. C'est lui qui a fait construire le magnifique château de Versailles. Il a choisi le soleil comme emblème car c'est l'astre qui donne la vie, symbolisant ainsi son pouvoir absolu sur tout le pays."
+  },
+  {
+    "questionId": 130,
+    "questionTitle": "Quel roi de France a été exécuté pendant la Révolution française ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Louis XVI."
+    ],
+    "explanation": "C'est le roi Louis XVI (16). Pendant la Révolution française, le peuple s'est révolté contre la royauté pour demander plus de justice et de liberté. Le roi a été jugé, condamné à mort et guillotiné (on lui a coupé la tête) à Paris en 1793."
+  },
+  {
+    "questionId": 131,
+    "questionTitle": "En quelle année Napoléon Ier est-il devenu empereur ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "1804"
+    ],
+    "explanation": "Le célèbre général militaire Napoléon Bonaparte a décidé de prendre le pouvoir absolu. Lors d'une grande cérémonie à Paris, il a mis la couronne sur sa tête lui-même et a pris le titre d'\"Empereur des Français\" en l'an 1804."
+  },
+  {
+    "questionId": 132,
+    "questionTitle": "Lequel de ces personnages a un lien avec la République française ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Charles de Gaulle."
+    ],
+    "explanation": "Charles de Gaulle est un grand militaire et homme politique du 20ème siècle. C'est lui qui a créé notre système politique actuel en 1958 : la Cinquième (Ve) République. Il a été le premier Président de cette nouvelle République."
+  },
+  {
+    "questionId": 133,
+    "questionTitle": "De quand date l'appel à la résistance du général de Gaulle ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "18 juin 1940."
+    ],
+    "explanation": "En 1940, l'armée allemande a envahi la France. Le gouvernement français de l'époque (dirigé par Pétain) voulait abandonner la guerre. Mais le 18 juin 1940, le général de Gaulle a parlé à la radio depuis l'Angleterre. Il a demandé aux Français de ne pas abandonner et de continuer à se battre : c'est le célèbre \"Appel du 18 juin\"."
+  },
+  {
+    "questionId": 134,
+    "questionTitle": "Pourquoi la Shoah est-elle étudiée à l'école ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Pour comprendre l'antisémitisme et prévenir de futures atrocités."
+    ],
+    "explanation": "Le mot \"Shoah\" désigne le massacre terrible de millions de Juifs par les nazis pendant la Seconde Guerre mondiale (on appelle cela un génocide). L'école française enseigne cette histoire pour que les enfants comprennent le danger du racisme (l'antisémitisme) et pour que cette horreur ne se reproduise jamais."
+  },
+  {
+    "questionId": 135,
+    "questionTitle": "Quel pays a été colonisé par la France ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'Algérie."
+    ],
+    "explanation": "Dans le passé, la France a conquis et dirigé des territoires un peu partout dans le monde (l'empire colonial). L'Algérie est probablement souvent demandé à l'examen car c'est un pays qui a été français pendant très longtemps (de 1830 à 1962)."
+  },
+  {
+    "questionId": 136,
+    "questionTitle": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "1962"
+    ],
+    "explanation": "e \"suffrage universel direct\", cela veut dire que tous les citoyens vont voter eux-mêmes pour choisir le Président. Avant 1962, ce n'était pas le cas : c'était seulement un petit groupe de politiciens qui décidait. C'est le général de Gaulle qui a changé la loi pour donner ce pouvoir au peuple."
+  },
+  {
+    "questionId": 137,
+    "questionTitle": "Quelle est la première étape de la construction européenne en 1951 ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La création de la - La création de la Communauté européenne du charbon et de l'acier (CECA).\n - La CECA (le charbon et l'acier).\n - La mise en commun du charbon et de l'acier entre six pays. européenne du charbon et de l'acier (CECA)."
+    ],
+    "explanation": "Juste après la guerre, la France et l'Allemagne ont décidé de mélanger leurs productions de charbon et d'acier (les matériaux pour faire des armes). Ainsi, il devenait impossible de fabriquer des armes en secret pour se faire la guerre ! C'est le tout premier pas vers l'Europe que nous connaissons aujourd'hui."
+  },
+  {
+    "questionId": 138,
+    "questionTitle": "Durant le mandat de quel président la peine de mort a-t-elle été abolie ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "François Mitterrand"
+    ],
+    "explanation": "La peine de mort (le droit pour la justice de tuer un criminel) a été supprimée définitivement en 1981 en France. C'est le président François Mitterrand et son ministre de la Justice (Robert Badinter) qui ont fait voter cette loi historique."
+  },
+  {
+    "questionId": 139,
+    "questionTitle": "Quel régime politique a été mis en place pendant la Révolution française en 1792 ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La Première République."
+    ],
+    "explanation": "En 1792, la monarchie a été abolie et la Première République a été proclamée en France, marquant une rupture majeure dans l'histoire politique du pays."
+  },
+  {
+    "questionId": 140,
+    "questionTitle": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Jean Moulin."
+    ],
+    "explanation": "Jean Moulin est le grand héros de la Résistance. Pendant la Seconde Guerre mondiale, la France était occupée par l'armée allemande. Le général de Gaulle lui a demandé d'unir tous les groupes de résistants français pour combattre les nazis en secret."
+  },
+  {
+    "questionId": 141,
+    "questionTitle": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Elles ont obtenu le droit de vote."
+    ],
+    "explanation": "Avant 1944, la France n'était pas une démocratie complète car seuls les hommes avaient le droit de voter. À la fin de la guerre, le général de Gaulle a signé la loi qui donne enfin le droit de vote aux femmes."
+  },
+  {
+    "questionId": 142,
+    "questionTitle": "Quelle organisation internationale a été créée en 1945 après la Seconde Guerre mondiale ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'Organisation des Nations Unies (ONU)."
+    ],
+    "explanation": "Après la Seconde Guerre mondiale, les pays du monde entier ont décidé de créer un groupe pour discuter au lieu de se faire la guerre. C'est l'ONU. Son but principal est de protéger la paix et la sécurité sur la planète."
+  },
+  {
+    "questionId": 143,
+    "questionTitle": "Quelle peine a été supprimée en 1981 ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La peine de mort."
+    ],
+    "explanation": "Depuis 1981 (sous le président François Mitterrand), la justice française n'a plus le droit de condamner un criminel à mort. La peine maximale est désormais la prison à vie."
+  },
+  {
+    "questionId": 144,
+    "questionTitle": "En quelle année l'euro est-elle devenue la monnaie utilisée en France ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "2002"
+    ],
+    "explanation": "Les Français ont abandonné le franc et ont commencé à utiliser les pièces et les billets en euros le 1er janvier 2002."
+  },
+  {
+    "questionId": 145,
+    "questionTitle": "En quelle année a commencé la Première Guerre mondiale ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "1914"
+    ],
+    "explanation": "La Première Guerre mondiale a commencé pendant l'été 1914 et s'est terminée en 1918."
+  },
+  {
+    "questionId": 146,
+    "questionTitle": "Où a eu lieu le débarquement en 1944 ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "En Normandie."
+    ],
+    "explanation": "Le 6 juin 1944, des milliers de bateaux américains, britanniques et canadiens sont arrivés sur les plages du nord-ouest de la France pour combattre les Allemands et libérer le pays. Cette région s'appelle la Normandie."
+  },
+  {
+    "questionId": 147,
+    "questionTitle": "Quel continent a été le plus concerné par la décolonisation française après la Seconde Guerre mondiale ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'Afrique."
+    ],
+    "explanation": "Après 1945, les pays qui étaient dirigés par la France ont demandé leur indépendance (la décolonisation). La très grande majorité de ces pays se trouvaient en Afrique (comme le Sénégal, la Côte d'Ivoire, le Maroc ou l'Algérie).."
+  },
+  {
+    "questionId": 148,
+    "questionTitle": "Que fête-t-on le 8 mai ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La Victoire de 1945."
+    ],
+    "explanation": "Le 8 mai est un jour de repos (férié) en France. Il célèbre le 8 mai 1945, le jour où l'armée allemande a signé sa défaite et où la Seconde Guerre mondiale s'est terminée en Europe."
+  },
+  {
+    "questionId": 149,
+    "questionTitle": "Quelle mer ou océan borde la France métropolitaine ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'océan Atlantique."
+    ],
+    "explanation": "La France métropolitaine est bordée par l'océan Atlantique à l'ouest, la Manche au nord, et la mer Méditerranée au sud."
+  },
+  {
+    "questionId": 150,
+    "questionTitle": "Quel pays a une frontière terrestre avec la France métropolitaine ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La Suisse."
+    ],
+    "explanation": "La France partage des frontières terrestres avec plusieurs pays, dont la Suisse. Le Portugal est voisin de l'Espagne, l'Irlande est une île, et le Royaume-Uni est séparé par la Manche."
+  },
+  {
+    "questionId": 151,
+    "questionTitle": "Quelle ville française est un port maritime ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Marseille."
+    ],
+    "explanation": "Marseille est une très grande ville située dans le sud de la France. C'est le plus grand port de commerce du pays, situé au bord de la mer Méditerranée."
+  },
+  {
+    "questionId": 152,
+    "questionTitle": "Quelle mer se situe entre la France et l'Angleterre ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La Manche."
+    ],
+    "explanation": "La Manche est l'étendue d'eau qui sépare le nord de la France et le sud de l'Angleterre (la Grande-Bretagne)."
+  },
+  {
+    "questionId": 153,
+    "questionTitle": "Qu'est ce que la France d'outre-mer ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'ensemble des territoires français situés hors de l'Europe."
+    ],
+    "explanation": "La France possède des régions et des territoires sur d'autres continents (en Amérique, en Afrique, en Océanie). On les appelle \"l'outre-mer\". Les lois françaises s'y appliquent exactement de la même manière qu'en Europe."
+  },
+  {
+    "questionId": 154,
+    "questionTitle": "Quelle chaîne de montagnes est située entre la France et l’Espagne ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Les Pyrénées."
+    ],
+    "explanation": "es Pyrénées sont de grandes montagnes situées dans le sud-ouest de la France. Elles forment une frontière géographique naturelle avec l'Espagne."
+  },
+  {
+    "questionId": 155,
+    "questionTitle": "Quelle île française se trouve dans l'océan Indien ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "La Réunion."
+    ],
+    "explanation": "La Réunion est un département français. C'est une île située très loin de l'Europe, dans l'océan Indien, près de la côte est de l'Afrique et de Madagascar."
+  },
+  {
+    "questionId": 156,
+    "questionTitle": "Quelle est la population approximative de la France en 2025 ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Environ 70 millions d'habitants."
+    ],
+    "explanation": "En additionnant les habitants de la métropole (en Europe) et ceux des territoires d'outre-mer, la population totale de la France est estimée à un peu moins de 70 millions de personnes."
+  },
+  {
+    "questionId": 157,
+    "questionTitle": "Quel fleuve traverse Paris ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La Seine."
+    ],
+    "explanation": "La Seine est le fleuve qui passe au milieu de Paris. Il divise la ville en deux parties : la Rive droite (au nord) et la Rive gauche (au sud)"
+  },
+  {
+    "questionId": 158,
+    "questionTitle": "Lequel de ces pays partage des frontières terrestres avec la France ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'Italie."
+    ],
+    "explanation": "La France a plusieurs voisins directs rattachés à son territoire en Europe."
+  },
+  {
+    "questionId": 159,
+    "questionTitle": "Quel pays a une frontière avec la France métropolitaine au nord-est ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'Allemagne."
+    ],
+    "explanation": "Au nord-est de la carte, la France partage une frontière terrestre avec l'Allemagne. Une grande partie de cette frontière est marquée par un fleuve (le Rhin)"
+  },
+  {
+    "questionId": 160,
+    "questionTitle": "Où se trouvent les principales activités économiques en France ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Principalement dans les grandes métropoles et les zones industrielles."
+    ],
+    "explanation": "En France, les grandes entreprises, les banques et les usines s'installent majoritairement autour des très grandes villes (les métropoles). C'est là qu'on trouve les transports (aéroports, trains) et la main-d'œuvre qualifiée."
+  },
+  {
+    "questionId": 161,
+    "questionTitle": "Parmi ces pays, lequel attire le plus de visiteurs chaque année ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La France."
+    ],
+    "explanation": "La France est la première destination touristique au monde. Elle attire des dizaines de millions de visiteurs internationaux grâce à ses paysages, son histoire et sa culture."
+  },
+  {
+    "questionId": 162,
+    "questionTitle": "Où habite la majorité des Français ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Dans les grandes villes et leurs périphéries (zones urbaines)."
+    ],
+    "explanation": "Aujourd'hui, environ 80 % de la population française vit dans les villes ou juste à côté des villes (les banlieues ou la périphérie). On appelle cela les zones urbaines. C'est là que se trouvent les emplois et les services."
+  },
+  {
+    "questionId": 163,
+    "questionTitle": "Quelle région est la plus peuplée ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "L'Île-de-France."
+    ],
+    "explanation": "L'Île-de-France est la région qui se trouve tout autour de Paris. C'est le centre politique et économique du pays. À elle seule, cette région compte près de 20 % de la population totale du pays."
+  },
+  {
+    "questionId": 164,
+    "questionTitle": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Paris."
+    ],
+    "explanation": "Derrière Paris (qui est la capitale), d'autres très grandes villes structurent le territoire français. Le QCM le jour de l'examen proposera l'une de ces 10 grandes métropoles comme bonne réponse. Elles concentrent une part très importante de la population et de l'économie."
+  },
+  {
+    "questionId": 165,
+    "questionTitle": "Lequel de ces départements de France est le plus touristique ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Paris."
+    ],
+    "explanation": null
+  },
+  {
+    "questionId": 166,
+    "questionTitle": "Quand peut-on visiter gratuitement des lieux culturels en France ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Lors des Journées Européennes du Patrimoine."
+    ],
+    "explanation": "Un week-end par an, au mois de septembre, la France organise les \"Journées du Patrimoine\". Pendant ces deux jours, beaucoup de monuments, de musées ou même des lieux de l'État (comme le bureau du Président) sont ouverts au public gratuitement."
+  },
+  {
+    "questionId": 167,
+    "questionTitle": "Combien de personnes parlent français dans le monde ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Environ 300 millions."
+    ],
+    "explanation": "Le français n'est pas seulement parlé en France. Il est utilisé au Québec (Canada), dans plusieurs pays d'Afrique, en Belgique ou en Suisse. L'ensemble de ces pays s'appelle la \"Francophonie\", ce qui représente environ 300 millions de locuteurs."
+  },
+  {
+    "questionId": 168,
+    "questionTitle": "Qui était Marguerite Yourcenar ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Une écrivaine."
+    ],
+    "explanation": "Marguerite Yourcenar est une femme très célèbre pour les livres qu'elle a écrits. Elle est surtout connue dans l'histoire pour être la toute première femme élue à l'Académie française (le groupe qui protège la langue française)."
+  },
+  {
+    "questionId": 169,
+    "questionTitle": "Quel peintre est français ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Claude Monet."
+    ],
+    "explanation": "Le QCM officiel va vous proposer une liste de peintres très connus dans le monde, mais un seul est français. Claude Monet (qui a peint beaucoup de paysages et de fleurs) est l'un des plus connu, et donc probablement proposé en bonne réponse."
+  },
+  {
+    "questionId": 170,
+    "questionTitle": "Quel musée est situé à Paris ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le musée du Louvre."
+    ],
+    "explanation": "Paris possède plusieurs des plus grands musées du monde. Le Louvre (où se trouve le tableau de La Joconde), Orsay (pour les peintures du 19ème siècle) et Pompidou (pour l'art moderne) sont tous dans la capitale."
+  },
+  {
+    "questionId": 171,
+    "questionTitle": "Qui était Auguste Rodin ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Un sculpteur."
+    ],
+    "explanation": "Auguste Rodin ne faisait pas de la peinture ou de la musique. Il fabriquait des statues (des sculptures) en bronze ou en pierre. Son œuvre la plus connue dans le monde entier s'appelle \"Le Penseur\" (un homme assis qui réfléchit)."
+  },
+  {
+    "questionId": 172,
+    "questionTitle": "Quel est le classement de la langue française parmi les langues les plus parlées dans le monde ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Cinquième."
+    ],
+    "explanation": "Le français est une langue très importante. Sur toute la planète, c'est la 5ème langue la plus utilisée par les gens (après l'anglais, le mandarin en Chine, l'hindi en Inde et l'espagnol)."
+  },
+  {
+    "questionId": 173,
+    "questionTitle": "Quelle cathédrale célèbre a été en partie détruite par un incendie en 2019 ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La cathédrale Notre-Dame de Paris."
+    ],
+    "explanation": "La cathédrale Notre-Dame de Paris a subi un grave incendie en avril 2019."
+  },
+  {
+    "questionId": 174,
+    "questionTitle": "Qui était une écrivaine française célèbre ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Simone de Beauvoir."
+    ],
+    "explanation": "Simone de Beauvoir était une philosophe, romancière et essayiste française, figure majeure du féminisme du XXe siècle. Édith Piaf était chanteuse, Brigitte Bardot actrice et Marie Curie scientifique."
+  },
+  {
+    "questionId": 175,
+    "questionTitle": "Qui était un célèbre musicien français ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Claude Debussy."
+    ],
+    "explanation": "Pour la musique classique, la France a de grands compositeurs. Claude Debussy et Maurice Ravel (qui a composé le fameux \"Boléro\") sont les plus connus,"
+  },
+  {
+    "questionId": 176,
+    "questionTitle": "Qui était Auguste Renoir ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Un peintre."
+    ],
+    "explanation": "Auguste Renoir est l'un des peintres français les plus célèbres du 19ème siècle. Il peignait beaucoup de scènes de la vie quotidienne, des gens qui dansent et des portraits, avec beaucoup de couleurs (le mouvement impressionniste)."
+  },
+  {
+    "questionId": 177,
+    "questionTitle": "Quelle fête est française ?",
+    "questionTheme": "Histoire géographie et culture",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le 14 juillet."
+    ],
+    "explanation": "Le 14 juillet est la fête nationale française, qui célèbre la Révolution de 1789."
+  },
+  {
+    "questionId": 178,
+    "questionTitle": "Quel mariage est reconnu par l'État ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Le mariage civil célébré à la mairie."
+    ],
+    "explanation": "En France, l'État est laïque. Il sépare la religion et la loi. Pour que le mariage soit officiel, légal et inscrit sur vos papiers, il doit obligatoirement être célébré par le maire (le mariage civil)."
+  },
+  {
+    "questionId": 179,
+    "questionTitle": "Auprès de quelle institution les parents peuvent-ils inscrire leur enfant à l'école publique ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "La mairie."
+    ],
+    "explanation": "L'école publique est gratuite et obligatoire. Pour inscrire un enfant à l'école maternelle ou primaire, la première démarche administrative ne se fait pas directement à l'école, mais au bureau de la mairie de la ville où vous habitez."
+  },
+  {
+    "questionId": 180,
+    "questionTitle": "En cas de divorce, qui exerce l'autorité parentale ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Les deux parents, sauf décision contraire du juge."
+    ],
+    "explanation": "En principe, l'autorité parentale est exercée conjointement par les deux parents, même après un divorce, sauf si le juge en a décidé autrement pour des raisons graves concernant l'intérêt de l'enfant."
+  },
+  {
+    "questionId": 181,
+    "questionTitle": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "L'aide juridictionnelle."
+    ],
+    "explanation": "La justice doit être accessible à tout le monde. Si vous devez aller au tribunal (pour un divorce, un conflit au travail ou un problème pénal) mais que vous n'avez pas assez d'argent, l'État peut payer une partie ou la totalité de votre avocat. Ce droit s'appelle l'aide juridictionnelle."
+  },
+  {
+    "questionId": 182,
+    "questionTitle": "Où faut-il déclarer la naissance d'un enfant ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "À la mairie du lieu de naissance."
+    ],
+    "explanation": "Quand un bébé naît, il est obligatoire d'aller faire sa déclaration officielle pour qu'il existe légalement. Cette démarche se fait à la mairie de la ville où se trouve l'hôpital. Attention, il faut le faire très rapidement (dans les 5 jours maximum après l'accouchement)."
+  },
+  {
+    "questionId": 183,
+    "questionTitle": "Quelle est l'une des conditions pour passer l'examen du permis de conduire ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Avoir suivi une formation obligatoire."
+    ],
+    "explanation": "En France, on ne peut pas conduire une voiture simplement en payant une taxe. Il faut obligatoirement apprendre les règles de sécurité (le code de la route) et s'entraîner à conduire avec un professionnel avant de passer l'examen final."
+  },
+  {
+    "questionId": 184,
+    "questionTitle": "Un bail locatif est valide s'il est :",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Écrit et signé par les deux parties."
+    ],
+    "explanation": "Un \"bail\", c'est le contrat officiel pour louer un appartement. Pour que la loi protège à la fois le propriétaire et le locataire, il est strictement interdit de faire un accord seulement oral. Le document doit être imprimé sur papier et signé par les deux personnes."
+  },
+  {
+    "questionId": 185,
+    "questionTitle": "Où peut-on déposer un lave-vaisselle cassé ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Auprès d'un centre de recyclage ou d'une déchetterie."
+    ],
+    "explanation": "Les gros objets (les encombrants) et les appareils électriques ne doivent jamais être jetés avec les poubelles normales. Il faut les apporter dans un endroit spécial appelé \"déchetterie\" pour qu'ils soient détruits sans polluer la nature."
+  },
+  {
+    "questionId": 186,
+    "questionTitle": "Quel numéro d'urgence permet d'appeler la police ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "17"
+    ],
+    "explanation": "En France, les numéros d'urgence sont gratuits. Si vous êtes en danger ou victime d'une agression, il faut composer le 17 pour joindre la police ou la gendarmerie."
+  },
+  {
+    "questionId": 187,
+    "questionTitle": "Concernant l'accès aux soins, quelle proposition est correcte ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'Assurance Maladie rembourse une partie des frais de santé."
+    ],
+    "explanation": "Le système de santé français est basé sur la solidarité. Quand vous allez chez le médecin ou à la pharmacie (en présentant votre carte Vitale verte), l'Assurance Maladie de l'État prend en charge une grande partie de la facture."
+  },
+  {
+    "questionId": 188,
+    "questionTitle": "À qui est accessible la contraception ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "À toutes les personnes, quel que soit leur âge ou leur situation."
+    ],
+    "explanation": "La loi française garantit le droit de choisir si l'on veut des enfants ou non. Les moyens de contraception (comme la pilule ou le préservatif) sont autorisés et accessibles à tous. Même une jeune fille mineure (moins de 18 ans) a le droit d'obtenir une contraception gratuitement et en secret, sans l'autorisation de ses parents."
+  },
+  {
+    "questionId": 189,
+    "questionTitle": "Qu’est-ce que le principe de confidentialité dans le domaine de la santé ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le secret médical concernant les informations de santé d'un patient."
+    ],
+    "explanation": "Quand vous parlez à un médecin ou à une infirmière, la loi les oblige à garder le secret absolu. Ils n'ont pas le droit de parler de vos maladies ou de vos traitements à votre famille, à vos amis, ou à votre patron. C'est ce qu'on appelle le secret médical."
+  },
+  {
+    "questionId": 190,
+    "questionTitle": "L'inscription à l'Assurance maladie est :",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Obligatoire pour toute personne résidant en France."
+    ],
+    "explanation": "En France, la couverture maladie n'est pas un choix optionnel. Si vous habitez et travaillez en France de façon légale, vous êtes obligé de vous inscrire à la Sécurité sociale (l'Assurance maladie) pour être protégé et pour participer au financement du système."
+  },
+  {
+    "questionId": 191,
+    "questionTitle": "Qui peut demander un congé parental d'éducation ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Les pères et les mères salariés qui élèvent un enfant."
+    ],
+    "explanation": "Quand un bébé arrive dans la famille, la loi permet d'arrêter temporairement de travailler pour s'en occuper (c'est le congé parental). Ce n'est pas réservé aux femmes. La France encourage l'égalité : les pères ont exactement le même droit que les mères de demander ce congé à leur employeur.."
+  },
+  {
+    "questionId": 192,
+    "questionTitle": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Les litiges entre un salarié et son employeur."
+    ],
+    "explanation": "En France, il existe des tribunaux différents selon le problème. Si vous avez un grave problème avec votre patron (par exemple s'il refuse de vous payer votre salaire ou vous renvoie de façon injuste), vous ne devez pas aller à la police, mais au \"Conseil de prud'hommes\". C'est le tribunal spécial pour le travail."
+  },
+  {
+    "questionId": 193,
+    "questionTitle": "Travailler sans être déclaré est :",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Un travail au noir, illégal et puni par la loi."
+    ],
+    "explanation": "Tout travail doit faire l'objet d'un contrat officiel et de fiches de paie. Travailler en cachette (on dit \"travailler au noir\") est très dangereux. C'est illégal et puni par la loi. De plus, le travailleur n'a aucune protection : s'il a un accident sur le chantier, l'hôpital ne sera pas remboursé par l'employeur et il n'aura pas de retraite plus tard."
+  },
+  {
+    "questionId": 194,
+    "questionTitle": "Lorsqu'un employeur veut qu'un salarié travaille plus longtemps que la durée prévue dans le contrat de travail :",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Il doit obtenir l'accord du salarié et respecter la législation sur les heures supplémentaires."
+    ],
+    "explanation": "Les heures supplémentaires doivent être proposées par l'employeur et acceptées par le salarié. Elles sont encadrées par la loi en termes de durée maximale et donnent lieu à une majoration de salaire."
+  },
+  {
+    "questionId": 195,
+    "questionTitle": "Quelle est la mission de France Travail ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Accompagner les demandeurs d'emploi et les employeurs."
+    ],
+    "explanation": "France Travail (qui s'appelait \"Pôle emploi\" avant 2024) est l'organisme officiel de l'État pour le travail. Il a deux missions : aider les personnes sans travail (les demandeurs d'emploi) à trouver un poste ou une formation, et aider les entreprises à recruter du personnel."
+  },
+  {
+    "questionId": 196,
+    "questionTitle": "Dans une entreprise, le droit syndical permet :",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Aux salariés de se regrouper pour défendre leurs droits et intérêts professionnels."
+    ],
+    "explanation": "En France, les travailleurs ont le droit de s'organiser en groupe. Ce groupe s'appelle un syndicat. Son rôle est de discuter avec le patron pour protéger les employés, demander de meilleurs salaires ou améliorer la sécurité dans l'usine ou les bureaux."
+  },
+  {
+    "questionId": 197,
+    "questionTitle": "Dans une entreprise, le droit de grève autorise :",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "L'arrêt collectif et concerté du travail pour soutenir des revendications professionnelles."
+    ],
+    "explanation": "Si la discussion avec le patron ne fonctionne pas, la Constitution donne aux salariés le droit de faire la grève. Cela veut dire qu'ils peuvent se mettre d'accord pour arrêter de travailler tous ensemble afin de montrer leur désaccord. Pendant la grève, le salaire n'est pas payé, mais le salarié ne peut pas être renvoyé pour cette raison."
+  },
+  {
+    "questionId": 198,
+    "questionTitle": "Quelles sont les conditions pour toucher les allocations chômage ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Avoir perdu involontairement son emploi et remplir certaines conditions d'activité antérieure."
+    ],
+    "explanation": "L'État donne une aide financière temporaire si vous perdez votre travail, mais il y a des règles strictes. Il faut avoir travaillé un certain nombre de mois pour \"cotiser\". Surtout, la perte d'emploi doit être involontaire (comme un licenciement ou une fin de contrat). Enfin, vous avez l'obligation de chercher activement un nouveau travail."
+  },
+  {
+    "questionId": 199,
+    "questionTitle": "Qu'est-ce que l'école maternelle ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le premier cycle de l'enseignement scolaire pour les enfants avant l'âge de 6 ans."
+    ],
+    "explanation": "L'école maternelle est la toute première école pour les petits enfants. Ce n'est pas juste une garderie, c'est un vrai lieu d'apprentissage (dessin, langage, vivre ensemble) pour les préparer à la lecture qu'ils apprendront plus tard, à 6 ans, à l'école élémentaire."
+  },
+  {
+    "questionId": 200,
+    "questionTitle": "Comment s'appelle le diplôme passé par les élèves à la fin du collège ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Le brevet des collèges."
+    ],
+    "explanation": "Les jeunes vont au collège entre 11 et 15 ans. À la fin de leur dernière année au collège (qu'on appelle la classe de \"troisième\"), ils passent un examen officiel écrit et oral. S'ils réussissent, ils obtiennent leur tout premier diplôme : le brevet."
+  },
+  {
+    "questionId": 201,
+    "questionTitle": "Les parents d'élève ont le droit de :",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Demander un rendez-vous avec les enseignants pour discuter de la scolarité de leur enfant."
+    ],
+    "explanation": "L'école publique française veut que les parents participent à la réussite de leur enfant. Vous avez le droit de demander à voir le maître, la maîtresse ou les professeurs pour faire le point sur le comportement et les notes de votre enfant."
+  },
+  {
+    "questionId": 202,
+    "questionTitle": "Qui peut manger à la cantine scolaire ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Les élèves et le personnel de l'établissement scolaire."
+    ],
+    "explanation": "La cantine est le lieu de restauration situé dans l'école. À midi, c'est un endroit réservé uniquement aux enfants qui sont élèves dans cette école et aux adultes qui y travaillent (le directeur, les professeurs, les agents d'entretien)."
+  },
+  {
+    "questionId": 203,
+    "questionTitle": "À quel âge commence l'instruction obligatoire des enfants ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "3 ans"
+    ],
+    "explanation": "Tous les enfants (filles et garçons, français ou étrangers) ont l'obligation d'aller à l'école ou de suivre un enseignement dès l'âge de 3 ans. Cette obligation dure jusqu'à ce que l'enfant ait 16 ans."
+  },
+  {
+    "questionId": 204,
+    "questionTitle": "Quel est l'âge de la majorité ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "18 ans"
+    ],
+    "explanation": "La majorité civile en France est fixée à 18 ans. À cet âge, une personne acquiert la pleine capacité juridique et est considérée comme responsable de ses actes."
+  },
+  {
+    "questionId": 205,
+    "questionTitle": "À l'école, il est interdit aux parents de :",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Faire du bruit dans les couloirs pendant les heures de classe."
+    ],
+    "explanation": "L'école est un lieu de travail pour les enfants et les professeurs. Les parents ont le droit d'entrer dans l'école pour certaines démarches, mais ils doivent respecter le calme. Il est strictement interdit de faire du bruit, de crier ou de déranger une classe pendant les heures de cours."
+  },
+  {
+    "questionId": 206,
+    "questionTitle": "Quel motif d'absence est accepté par l'école ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "Une maladie de l'enfant."
+    ],
+    "explanation": "L'école est obligatoire tous les jours de la semaine prévus par l'emploi du temps. Un enfant ne peut pas rater l'école sans une raison très sérieuse. Si l'enfant est malade, c'est une raison valable, mais les parents doivent prévenir le directeur le matin même (et parfois donner un mot du médecin)."
+  },
+  {
+    "questionId": 207,
+    "questionTitle": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Une amende de 7 500 euros et 6 mois d'emprisonnement."
+    ],
+    "explanation": "L'instruction est obligatoire en France pour tous les enfants de 3 à 16 ans. Si des parents refusent d'envoyer leur enfant à l'école sans raison valable, ils commettent un délit. La justice protège le droit de l'enfant à apprendre et punit très sévèrement cet abandon par de la prison et une très grosse somme d'argent à payer."
+  },
+  {
+    "questionId": 208,
+    "questionTitle": "Quand ont lieu les vacances scolaires de Noël ?",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Bonne réponse suggérée",
+    "answers": [
+      "Fin décembre et début janvier."
+    ],
+    "explanation": "En France, l'année d'école est coupée par plusieurs périodes de repos pour les enfants. Celles de la fin de l'année (les vacances de Noël) durent toujours deux semaines complètes pour toutes les écoles de France. Elles commencent juste avant le 25 décembre et se terminent après le 1er janvier."
+  },
+  {
+    "questionId": 209,
+    "questionTitle": "À l'école, un enfant en situation de handicap :",
+    "questionTheme": "Vivre dans la société française",
+    "questionThemeId": null,
+    "answerInfo": "Plusieurs bonnes réponses possibles",
+    "answers": [
+      "A les mêmes droits à l'éducation que tous les enfants."
+    ],
+    "explanation": "La loi de la République garantit l'égalité. Un enfant qui a un handicap (physique ou mental) a le droit d'aller dans la même école que les autres enfants de son quartier. L'école publique doit s'adapter à lui, par exemple avec du matériel spécial ou avec un adulte pour l'aider dans la classe."
+  }
+]

@@ -1,19 +1,29 @@
+import { useEffect } from 'react';
 import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 import { motion } from 'motion/react';
-import { Trophy, Target, AlertCircle, RotateCcw, Home } from 'lucide-react';
+import { AlertCircle, Home, RotateCcw, Target, Trophy } from 'lucide-react';
 import confetti from 'canvas-confetti';
-import { useEffect } from 'react';
 
 interface QuizResultScreenProps {
   score: number;
   total: number;
+  passingScore?: number;
+  mode?: 'exam' | 'quiz';
   onNavigate: (screen: string, data?: any) => void;
 }
 
-export const QuizResultScreen = ({ score = 8, total = 10, onNavigate }: QuizResultScreenProps) => {
+export const QuizResultScreen = ({
+  score = 8,
+  total = 10,
+  passingScore,
+  mode = 'quiz',
+  onNavigate,
+}: QuizResultScreenProps) => {
   const percentage = Math.round((score / total) * 100);
-  const isPassed = percentage >= 70;
+  const requiredScore = passingScore ?? Math.ceil(total * 0.7);
+  const isPassed = score >= requiredScore;
+  const isExam = mode === 'exam';
 
   useEffect(() => {
     if (isPassed) {
@@ -24,11 +34,6 @@ export const QuizResultScreen = ({ score = 8, total = 10, onNavigate }: QuizResu
       });
     }
   }, [isPassed]);
-
-  const weakThemes = [
-    { name: 'Le Président', icon: '🏛️', mistakes: 2 },
-    { name: 'Le Parlement', icon: '📜', mistakes: 1 },
-  ];
 
   return (
     <div className="min-h-screen bg-background pb-20 md:pb-6 md:pl-64">
@@ -55,19 +60,26 @@ export const QuizResultScreen = ({ score = 8, total = 10, onNavigate }: QuizResu
               <Trophy className={`w-10 h-10 ${isPassed ? 'text-success' : 'text-primary'}`} />
             </motion.div>
             <h1 className="text-white mb-2">
-              {isPassed ? 'Félicitations !' : 'Bon travail !'}
+              {isPassed ? 'Félicitations !' : isExam ? 'Examen non validé' : 'Bon travail !'}
             </h1>
             <p className="text-white/90 mb-6">
               {isPassed
-                ? 'Vous avez réussi ce quiz avec succès'
-                : 'Continuez vos efforts, vous progressez bien'}
+                ? isExam
+                  ? "Vous avez atteint le seuil de réussite de l'examen blanc."
+                  : 'Vous avez réussi ce quiz avec succès.'
+                : isExam
+                ? `Il faut au moins ${requiredScore} bonnes réponses pour valider l'examen blanc.`
+                : 'Continuez vos efforts, vous progressez bien.'}
             </p>
-            <div className="text-6xl text-white mb-2">
-              {percentage}%
-            </div>
+            <div className="text-6xl text-white mb-2">{percentage}%</div>
             <div className="text-white/80">
               {score} bonnes réponses sur {total}
             </div>
+            {isExam && (
+              <div className="text-white/80 text-sm mt-2">
+                Seuil de réussite: {requiredScore}/{total}
+              </div>
+            )}
           </Card>
         </motion.div>
 
@@ -84,51 +96,12 @@ export const QuizResultScreen = ({ score = 8, total = 10, onNavigate }: QuizResu
           </Card>
         </div>
 
-        {weakThemes.length > 0 && (
-          <div className="mb-6">
-            <h3 className="mb-4">Points à améliorer</h3>
-            <div className="space-y-3">
-              {weakThemes.map((theme) => (
-                <Card key={theme.name} padding="lg">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-3">
-                      <div className="text-2xl">{theme.icon}</div>
-                      <div>
-                        <div>{theme.name}</div>
-                        <div className="text-sm text-muted-foreground">
-                          {theme.mistakes} {theme.mistakes > 1 ? 'erreurs' : 'erreur'}
-                        </div>
-                      </div>
-                    </div>
-                    <Button
-                      variant="outline"
-                      size="sm"
-                      onClick={() => onNavigate('quiz', { theme: theme.name })}
-                    >
-                      Réviser
-                    </Button>
-                  </div>
-                </Card>
-              ))}
-            </div>
-          </div>
-        )}
-
         <div className="space-y-3">
-          <Button
-            onClick={() => onNavigate('errors')}
-            variant="outline"
-            fullWidth
-            size="lg"
-          >
+          <Button onClick={() => onNavigate('errors')} variant="outline" fullWidth size="lg">
             <RotateCcw className="w-5 h-5 mr-2" />
             Revoir mes erreurs
           </Button>
-          <Button
-            onClick={() => onNavigate('home')}
-            fullWidth
-            size="lg"
-          >
+          <Button onClick={() => onNavigate('home')} fullWidth size="lg">
             <Home className="w-5 h-5 mr-2" />
             Retour à l'accueil
           </Button>

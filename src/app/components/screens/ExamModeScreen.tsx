@@ -1,9 +1,15 @@
-import { useState, useEffect } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 import { ProgressBar } from '../ui/ProgressBar';
-import { Clock, AlertCircle } from 'lucide-react';
-import { motion } from 'motion/react';
+import { AlertCircle, CheckCircle2, Clock } from 'lucide-react';
+import { getObjectiveDefinition, getQuestionBank, type Question } from '../../lib/questionBank';
+import { recordAnswer } from '../../lib/progressStore';
+
+const EXAM_QUESTION_COUNT = 40;
+const EXAM_DURATION_SECONDS = 45 * 60;
+const PASSING_SCORE = 32;
+const SITUATION_QUESTION_TARGET = 12;
 
 interface ExamModeScreenProps {
   onNavigate: (screen: string, data?: any) => void;
@@ -11,42 +17,101 @@ interface ExamModeScreenProps {
 }
 
 export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
-  const [timeLeft, setTimeLeft] = useState(30 * 60);
+  const objective = getObjectiveDefinition(localStorage.getItem('userObjective'));
+  const questions = useMemo(() => buildExamQuestions(getQuestionBank(objective.id)), [objective.id]);
+  const [timeLeft, setTimeLeft] = useState(EXAM_DURATION_SECONDS);
   const [currentQuestion, setCurrentQuestion] = useState(0);
-  const [selectedAnswers, setSelectedAnswers] = useState<(number | null)[]>(new Array(20).fill(null));
+  const [selectedAnswers, setSelectedAnswers] = useState<(number | null)[]>(
+    () => new Array(questions.length).fill(null),
+  );
+  const [isFinished, setIsFinished] = useState(false);
+
+  const totalQuestions = questions.length;
+  const answeredCount = selectedAnswers.filter((answer) => answer !== null).length;
+  const minutes = Math.floor(timeLeft / 60);
+  const seconds = timeLeft % 60;
+  const isLowTime = timeLeft < 5 * 60;
+  const question = questions[currentQuestion];
+  const situationCount = questions.filter(isSituationQuestion).length;
+  const knowledgeCount = totalQuestions - situationCount;
 
   useEffect(() => {
-    const timer = setInterval(() => {
+    const timer = window.setInterval(() => {
       setTimeLeft((prev) => {
-        if (prev <= 0) {
-          clearInterval(timer);
+        if (prev <= 1) {
+          window.clearInterval(timer);
+          finishExam();
           return 0;
         }
+
         return prev - 1;
       });
     }, 1000);
 
-    return () => clearInterval(timer);
-  }, []);
+    return () => window.clearInterval(timer);
+  }, [selectedAnswers, questions]);
 
-  const minutes = Math.floor(timeLeft / 60);
-  const seconds = timeLeft % 60;
-  const isLowTime = timeLeft < 5 * 60;
+  const selectAnswer = (answerIndex: number) => {
+    const nextAnswers = [...selectedAnswers];
+    nextAnswers[currentQuestion] = answerIndex;
+    setSelectedAnswers(nextAnswers);
+  };
 
-  const totalQuestions = 20;
-  const answeredCount = selectedAnswers.filter((a) => a !== null).length;
+  const finishExam = () => {
+    if (isFinished) return;
+
+    setIsFinished(true);
+
+    let score = 0;
+
+    questions.forEach((examQuestion, index) => {
+      const selectedAnswer = selectedAnswers[index];
+      if (selectedAnswer === null) return;
+
+      recordAnswer(examQuestion, selectedAnswer);
+
+      if (selectedAnswer === examQuestion.correctAnswer) {
+        score += 1;
+      }
+    });
+
+    onNavigate('quiz-result', {
+      score,
+      total: totalQuestions,
+      passingScore: PASSING_SCORE,
+      mode: 'exam',
+    });
+  };
+
+  if (!question) {
+    return (
+      <div className="min-h-screen bg-background pb-20 md:pb-6 md:pl-64">
+        <div className="max-w-3xl mx-auto p-6">
+          <Card padding="lg">
+            <h2 className="mb-2">Examen indisponible</h2>
+            <p className="text-muted-foreground">
+              Le parcours actuel ne contient pas assez de questions pour générer un examen blanc.
+            </p>
+          </Card>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-background pb-20 md:pb-6 md:pl-64">
       <div className="max-w-3xl mx-auto p-6">
         <Card padding="lg" className="mb-6 sticky top-6 z-10 bg-card/95 backdrop-blur-sm">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-4">
             <div>
-              <div className="text-sm text-muted-foreground mb-1">Examen blanc</div>
+              <div className="text-sm text-muted-foreground mb-1">Examen blanc · {objective.title}</div>
               <div className="flex items-center gap-2">
                 <span>
                   {answeredCount} / {totalQuestions} répondu{answeredCount > 1 ? 's' : ''}
                 </span>
+              </div>
+              <div className="text-xs text-muted-foreground mt-1">
+                Objectif: {PASSING_SCORE}/{EXAM_QUESTION_COUNT} bonnes réponses
               </div>
             </div>
             <div className={`text-center ${isLowTime ? 'text-destructive' : ''}`}>
@@ -59,26 +124,27 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
               </div>
             </div>
           </div>
+          <ProgressBar value={(answeredCount / totalQuestions) * 100} size="sm" className="mt-4" />
         </Card>
 
         <Card padding="lg" className="mb-6">
-          <h2 className="mb-6">
-            Question {currentQuestion + 1}: Qui élit le Président de la République en France ?
-          </h2>
+          <div className="flex items-center justify-between gap-3 mb-4">
+            <div className="text-sm text-muted-foreground">
+              Question {currentQuestion + 1} / {totalQuestions}
+            </div>
+            <span className="text-xs bg-accent text-accent-foreground px-3 py-1 rounded-full">
+              {isSituationQuestion(question) ? 'Mise en situation' : 'Connaissance'}
+            </span>
+          </div>
+
+          <h2 className="mb-2">{question.question}</h2>
+          <div className="text-sm text-muted-foreground mb-6">{question.theme}</div>
+
           <div className="space-y-3">
-            {[
-              'Le Parlement',
-              'Les citoyens français au suffrage universel direct',
-              'Le Conseil constitutionnel',
-              'Les députés et sénateurs',
-            ].map((answer, index) => (
+            {question.options.map((answer, index) => (
               <button
-                key={index}
-                onClick={() => {
-                  const newAnswers = [...selectedAnswers];
-                  newAnswers[currentQuestion] = index;
-                  setSelectedAnswers(newAnswers);
-                }}
+                key={`${question.id}-${index}`}
+                onClick={() => selectAnswer(index)}
                 className={`w-full p-4 rounded-2xl border-2 text-left transition-all ${
                   selectedAnswers[currentQuestion] === index
                     ? 'border-primary bg-accent'
@@ -87,7 +153,7 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
               >
                 <div className="flex items-center gap-3">
                   <div
-                    className={`w-8 h-8 rounded-full border-2 flex items-center justify-center ${
+                    className={`w-8 h-8 rounded-full border-2 flex items-center justify-center flex-shrink-0 ${
                       selectedAnswers[currentQuestion] === index
                         ? 'border-primary bg-primary text-white'
                         : 'border-border'
@@ -102,65 +168,139 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
           </div>
         </Card>
 
-        <div className="grid grid-cols-10 gap-2 mb-6">
-          {Array.from({ length: totalQuestions }, (_, i) => (
+        <div className="grid grid-cols-8 md:grid-cols-10 gap-2 mb-6">
+          {questions.map((_, index) => (
             <button
-              key={i}
-              onClick={() => setCurrentQuestion(i)}
-              className={`aspect-square rounded-lg border-2 flex items-center justify-center transition-all ${
-                i === currentQuestion
+              key={index}
+              onClick={() => setCurrentQuestion(index)}
+              className={`aspect-square rounded-lg border-2 flex items-center justify-center transition-all text-sm ${
+                index === currentQuestion
                   ? 'border-primary bg-primary text-white'
-                  : selectedAnswers[i] !== null
+                  : selectedAnswers[index] !== null
                   ? 'border-success bg-success/10 text-success'
                   : 'border-border hover:border-primary/50'
               }`}
             >
-              {i + 1}
+              {index + 1}
             </button>
           ))}
         </div>
 
         <div className="flex gap-3">
-          {currentQuestion > 0 && (
-            <Button
-              variant="outline"
-              onClick={() => setCurrentQuestion(currentQuestion - 1)}
-              className="flex-1"
-            >
-              Précédent
-            </Button>
-          )}
+          <Button
+            variant="outline"
+            onClick={() => setCurrentQuestion(Math.max(currentQuestion - 1, 0))}
+            className="flex-1"
+            disabled={currentQuestion === 0}
+          >
+            Précédent
+          </Button>
+
           {currentQuestion < totalQuestions - 1 ? (
             <Button onClick={() => setCurrentQuestion(currentQuestion + 1)} className="flex-1">
               Suivant
             </Button>
           ) : (
-            <Button
-              onClick={() =>
-                onNavigate('quiz-result', {
-                  score: 16,
-                  total: totalQuestions,
-                })
-              }
-              className="flex-1"
-              disabled={answeredCount < totalQuestions}
-            >
+            <Button onClick={finishExam} className="flex-1" disabled={answeredCount === 0}>
               Terminer l'examen
             </Button>
           )}
         </div>
 
-        {answeredCount < totalQuestions && (
-          <Card padding="lg" className="mt-6 bg-accent border-primary/20">
-            <div className="flex items-start gap-3">
+        <Card padding="lg" className="mt-6 bg-accent border-primary/20">
+          <div className="flex items-start gap-3">
+            {answeredCount === totalQuestions ? (
+              <CheckCircle2 className="w-5 h-5 text-success mt-0.5" />
+            ) : (
               <AlertCircle className="w-5 h-5 text-primary mt-0.5" />
-              <div className="text-sm text-muted-foreground">
-                Il reste {totalQuestions - answeredCount} question{totalQuestions - answeredCount > 1 ? 's' : ''} sans réponse
+            )}
+            <div className="text-sm text-muted-foreground">
+              {answeredCount < totalQuestions
+                ? `Il reste ${totalQuestions - answeredCount} question${
+                    totalQuestions - answeredCount > 1 ? 's' : ''
+                  } sans réponse.`
+                : 'Toutes les questions ont une réponse.'}
+              <div className="mt-1">
+                Tirage: {knowledgeCount} connaissances · {situationCount} mises en situation.
               </div>
             </div>
-          </Card>
-        )}
+          </div>
+        </Card>
       </div>
     </div>
   );
 };
+
+function buildExamQuestions(allQuestions: Question[]): Question[] {
+  const available = shuffleQuestions(allQuestions).filter((question) => question.options.length === 4);
+  const situations = available.filter(isSituationQuestion);
+  const knowledge = available.filter((question) => !isSituationQuestion(question));
+  const selectedSituations = takeBalancedByTheme(situations, SITUATION_QUESTION_TARGET);
+  const selectedKnowledge = takeBalancedByTheme(
+    knowledge.filter((question) => !selectedSituations.some((selected) => selected.id === question.id)),
+    EXAM_QUESTION_COUNT - selectedSituations.length,
+  );
+  const selected = [...selectedSituations, ...selectedKnowledge];
+
+  if (selected.length < EXAM_QUESTION_COUNT) {
+    const selectedIds = new Set(selected.map((question) => question.id));
+    selected.push(
+      ...takeBalancedByTheme(
+        available.filter((question) => !selectedIds.has(question.id)),
+        EXAM_QUESTION_COUNT - selected.length,
+      ),
+    );
+  }
+
+  return shuffleQuestions(selected).slice(0, EXAM_QUESTION_COUNT);
+}
+
+function takeBalancedByTheme(questions: Question[], count: number): Question[] {
+  const byTheme = new Map<string, Question[]>();
+
+  for (const question of questions) {
+    const themeQuestions = byTheme.get(question.themeId) ?? [];
+    themeQuestions.push(question);
+    byTheme.set(question.themeId, themeQuestions);
+  }
+
+  const selected: Question[] = [];
+  const themeBuckets = Array.from(byTheme.values()).map(shuffleQuestions);
+
+  while (selected.length < count && themeBuckets.some((bucket) => bucket.length > 0)) {
+    for (const bucket of themeBuckets) {
+      const question = bucket.shift();
+      if (question) selected.push(question);
+      if (selected.length >= count) break;
+    }
+  }
+
+  return selected;
+}
+
+function isSituationQuestion(question: Question): boolean {
+  const text = `${question.question} ${question.options.join(' ')}`.toLowerCase();
+  const situationMarkers = [
+    'vous ',
+    'votre ',
+    'vos ',
+    'que devez-vous',
+    'que pouvez-vous',
+    'que faut-il',
+    'dans le cadre',
+    'lorsque',
+    'si vous',
+    'un candidat',
+    'une personne',
+    'un étranger',
+    'une étrangère',
+    'entretien',
+    'situation',
+  ];
+
+  return situationMarkers.some((marker) => text.includes(marker));
+}
+
+function shuffleQuestions(questions: Question[]): Question[] {
+  return [...questions].sort(() => Math.random() - 0.5);
+}

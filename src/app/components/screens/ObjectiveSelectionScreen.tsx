@@ -25,8 +25,8 @@ export const ObjectiveSelectionScreen = ({ onComplete }: ObjectiveSelectionScree
       duration: '2-4 ans',
     },
     {
-      id: 'naturalisation',
-      title: 'Naturalisation',
+      id: 'nationalite',
+      title: 'NationalitÃ© franÃ§aise',
       description: 'Acquisition de la nationalité française par décret ou mariage',
       duration: 'Définitive',
     },

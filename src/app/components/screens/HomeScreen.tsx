@@ -1,21 +1,44 @@
 import { QuickActionCard } from '../ui/QuickActionCard';
 import { Card } from '../ui/Card';
 import { ProgressBar } from '../ui/ProgressBar';
-import { Play, Zap, AlertCircle, BookOpen, Award, ChevronRight } from 'lucide-react';
+import { ObjectiveSwitcher } from '../ui/ObjectiveSwitcher';
+import { PWAInstallButton } from '../ui/PWAInstallButton';
+import { AlertCircle, Award, BookOpen, ChevronRight, ClipboardCheck, FileText, Play, Zap } from 'lucide-react';
 import { motion } from 'motion/react';
+import {
+  getObjectiveDefinition,
+  getQuestionThemesForObjective,
+  type ObjectiveId,
+  type ThemeSummary,
+} from '../../lib/questionBank';
+import { getObjectiveProgressSummary, getThemeProgress, type ThemeProgressSummary } from '../../lib/progressStore';
 
 interface HomeScreenProps {
+  objective: ObjectiveId;
+  onObjectiveChange: (objective: ObjectiveId) => void;
   onNavigate: (screen: string, data?: any) => void;
 }
 
-export const HomeScreen = ({ onNavigate }: HomeScreenProps) => {
+export const HomeScreen = ({ objective, onObjectiveChange, onNavigate }: HomeScreenProps) => {
+  const objectiveDefinition = getObjectiveDefinition(objective);
+  const summary = getObjectiveProgressSummary(objective);
+  const themesToReview = getThemesToReview(objective).slice(0, 3);
+  const nextTheme = themesToReview[0];
+
   return (
     <div className="min-h-screen bg-background pb-20 md:pb-6 md:pl-64">
       <div className="max-w-4xl mx-auto p-6">
+        <div className="mb-6 md:hidden">
+          <ObjectiveSwitcher value={objective} onChange={onObjectiveChange} />
+          <div className="mt-3">
+            <PWAInstallButton fullWidth />
+          </div>
+        </div>
+
         <div className="mb-8">
-          <h1 className="mb-2">Bonjour ! 👋</h1>
+          <h1 className="mb-2">Bonjour</h1>
           <p className="text-muted-foreground">
-            Continuez votre préparation à l'examen civique
+            {objectiveDefinition.title} · {summary.errors} erreur{summary.errors > 1 ? 's' : ''} à revoir
           </p>
         </div>
 
@@ -28,15 +51,15 @@ export const HomeScreen = ({ onNavigate }: HomeScreenProps) => {
             <div className="flex items-center justify-between mb-4">
               <div>
                 <div className="text-white/80 mb-1">Progression globale</div>
-                <h2 className="text-white">64% complété</h2>
+                <h2 className="text-white">{summary.overallProgress}% complété</h2>
               </div>
               <div className="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center backdrop-blur-sm">
                 <Award className="w-8 h-8 text-white" />
               </div>
             </div>
-            <ProgressBar value={64} color="success" size="lg" className="mb-3" />
+            <ProgressBar value={summary.overallProgress} color="success" size="lg" className="mb-3" />
             <div className="text-white/90 text-sm">
-              Encore 3 thèmes à réviser pour atteindre 80%
+              Quiz {summary.quizProgress}% · Fiches {summary.lessonProgress}%
             </div>
           </Card>
         </motion.div>
@@ -46,29 +69,44 @@ export const HomeScreen = ({ onNavigate }: HomeScreenProps) => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <QuickActionCard
               icon={Play}
-              title="Continuer la révision"
-              description="Histoire de France · 12 questions restantes"
+              title={nextTheme ? 'Continuer la révision' : 'Démarrer la révision'}
+              description={
+                nextTheme
+                  ? `${nextTheme.name} · ${nextTheme.progress.quizProgress}% maîtrisé`
+                  : 'Choisir un thème de quiz'
+              }
               color="primary"
-              onClick={() => onNavigate('quiz', { theme: 'histoire', continue: true })}
+              onClick={() =>
+                nextTheme
+                  ? onNavigate('theme-detail', { themeId: nextTheme.id })
+                  : onNavigate('themes')
+              }
             />
             <QuickActionCard
               icon={Zap}
               title="Quiz rapide"
-              description="10 questions aléatoires · 5 minutes"
+              description="10 questions aléatoires du parcours actuel"
               color="success"
               onClick={() => onNavigate('quiz', { type: 'quick' })}
             />
             <QuickActionCard
               icon={AlertCircle}
               title="Revoir mes erreurs"
-              description="23 questions à réviser"
+              description={`${summary.errors} question${summary.errors > 1 ? 's' : ''} à retravailler`}
               color="destructive"
               onClick={() => onNavigate('errors')}
             />
             <QuickActionCard
-              icon={BookOpen}
+              icon={FileText}
+              title="Fiches de révision"
+              description={`${summary.viewedLessons}/${summary.totalLessons} fiches vues`}
+              color="primary"
+              onClick={() => onNavigate('flashcards')}
+            />
+            <QuickActionCard
+              icon={ClipboardCheck}
               title="Examen blanc"
-              description="Simulation complète · 30 minutes"
+              description="40 questions · 45 minutes · seuil 32/40"
               color="primary"
               onClick={() => onNavigate('exam')}
             />
@@ -87,41 +125,57 @@ export const HomeScreen = ({ onNavigate }: HomeScreenProps) => {
             </button>
           </div>
           <div className="space-y-3">
-            {[
-              { theme: 'Institutions', icon: '🏛️', progress: 45 },
-              { theme: 'Histoire', icon: '📜', progress: 78 },
-              { theme: 'Valeurs', icon: '⚖️', progress: 92 },
-            ].map((item) => (
-              <Card
-                key={item.theme}
-                hover
-                onClick={() => onNavigate('theme-detail', { theme: item.theme.toLowerCase() })}
-                padding="lg"
-              >
-                <div className="flex items-center gap-4">
-                  <div className="text-3xl">{item.icon}</div>
-                  <div className="flex-1">
-                    <h4 className="mb-2">{item.theme}</h4>
-                    <ProgressBar
-                      value={item.progress}
-                      color={item.progress >= 80 ? 'success' : 'primary'}
-                      size="md"
-                    />
+            {themesToReview.length === 0 ? (
+              <Card padding="lg">
+                <div className="flex items-start gap-3">
+                  <BookOpen className="w-5 h-5 text-primary mt-1" />
+                  <div>
+                    <h4 className="mb-1">Aucun thème disponible</h4>
+                    <p className="text-muted-foreground">
+                      Sélectionnez un parcours ou démarrez un quiz pour initialiser votre suivi.
+                    </p>
                   </div>
-                  <div className="text-sm text-muted-foreground">{item.progress}%</div>
                 </div>
               </Card>
-            ))}
+            ) : (
+              themesToReview.map((item) => (
+                <Card
+                  key={item.id}
+                  hover
+                  onClick={() => onNavigate('theme-detail', { themeId: item.id })}
+                  padding="lg"
+                >
+                  <div className="flex items-center gap-4">
+                    <div className="text-3xl">{getThemeIcon(item.name)}</div>
+                    <div className="flex-1">
+                      <div className="flex items-center justify-between mb-2">
+                        <h4>{item.name}</h4>
+                        <span className="text-sm text-muted-foreground">{item.progress.quizProgress}%</span>
+                      </div>
+                      <ProgressBar
+                        value={item.progress.quizProgress}
+                        color={item.progress.quizProgress >= 80 ? 'success' : 'primary'}
+                        size="md"
+                      />
+                      <div className="text-xs text-muted-foreground mt-2">
+                        {item.progress.masteredQuestions}/{item.progress.totalQuestions} maîtrisées ·{' '}
+                        {item.progress.wrongQuestions} erreur{item.progress.wrongQuestions > 1 ? 's' : ''}
+                      </div>
+                    </div>
+                  </div>
+                </Card>
+              ))
+            )}
           </div>
         </div>
 
         <Card padding="lg" className="bg-accent border-primary/20">
           <div className="flex items-start gap-3">
-            <div className="text-2xl">💡</div>
+            <BookOpen className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
             <div>
               <h4 className="mb-1">Conseil du jour</h4>
               <p className="text-muted-foreground">
-                Révisez 15 minutes par jour pour une meilleure mémorisation. La régularité est plus efficace que les longues sessions.
+                Alternez quiz et fiches: les questions valident vos acquis, les leçons consolident les thèmes faibles.
               </p>
             </div>
           </div>
@@ -130,3 +184,31 @@ export const HomeScreen = ({ onNavigate }: HomeScreenProps) => {
     </div>
   );
 };
+
+function getThemesToReview(objective: ObjectiveId): Array<ThemeSummary & { progress: ThemeProgressSummary }> {
+  return getQuestionThemesForObjective(objective)
+    .map((theme) => ({
+      ...theme,
+      progress: getThemeProgress(objective, theme.id),
+    }))
+    .sort((a, b) => {
+      if (b.progress.wrongQuestions !== a.progress.wrongQuestions) {
+        return b.progress.wrongQuestions - a.progress.wrongQuestions;
+      }
+
+      return a.progress.quizProgress - b.progress.quizProgress;
+    });
+}
+
+function getThemeIcon(theme: string): string {
+  const normalized = theme.toLowerCase();
+
+  if (normalized.includes('institution') || normalized.includes('politique')) return '🏛️';
+  if (normalized.includes('histoire') || normalized.includes('culture')) return '📜';
+  if (normalized.includes('géographie') || normalized.includes('geographie')) return '🗺️';
+  if (normalized.includes('droit') || normalized.includes('devoir')) return '⚖️';
+  if (normalized.includes('société') || normalized.includes('societe')) return '🗳️';
+  if (normalized.includes('république') || normalized.includes('republique')) return '🇫🇷';
+
+  return '📚';
+}

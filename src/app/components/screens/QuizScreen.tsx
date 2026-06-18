@@ -1,56 +1,61 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 import { ProgressBar } from '../ui/ProgressBar';
-import { ArrowLeft, Clock, Check, X } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { ArrowLeft, Check, Clock, X } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
+import {
+  getObjectiveDefinition,
+  getQuestionBank,
+  getQuestionsByTheme,
+  type Question,
+} from '../../lib/questionBank';
+import { getErrors, recordAnswer } from '../../lib/progressStore';
 
 interface QuizScreenProps {
+  data?: {
+    themeId?: string;
+    type?: string;
+    questionIds?: string[];
+  };
   onNavigate: (screen: string, data?: any) => void;
   onBack: () => void;
 }
 
-export const QuizScreen = ({ onNavigate, onBack }: QuizScreenProps) => {
+export const QuizScreen = ({ data, onNavigate, onBack }: QuizScreenProps) => {
+  const objective = getObjectiveDefinition(localStorage.getItem('userObjective'));
+  const questions = useMemo(() => {
+    const allQuestions = getQuestionBank(objective.id);
+    const source = data?.questionIds
+      ? allQuestions.filter((question) => data.questionIds?.includes(question.id))
+      : data?.type === 'errors'
+      ? getErrors(objective.id).map((item) => item.question)
+      : data?.themeId
+      ? getQuestionsByTheme(objective.id, data.themeId)
+      : allQuestions;
+
+    const shuffled = shuffleQuestions(source);
+    return data?.type === 'quick' ? shuffled.slice(0, 10) : shuffled;
+  }, [data?.questionIds, data?.themeId, data?.type, objective.id]);
+
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [showExplanation, setShowExplanation] = useState(false);
   const [score, setScore] = useState(0);
 
-  const questions = [
-    {
-      question: 'Qui est le chef de l\'État en France ?',
-      answers: [
-        'Le Premier ministre',
-        'Le Président de la République',
-        'Le Président de l\'Assemblée nationale',
-        'Le Président du Sénat',
-      ],
-      correctAnswer: 1,
-      explanation: 'Le Président de la République est le chef de l\'État français, élu au suffrage universel direct pour un mandat de 5 ans renouvelable.',
-    },
-    {
-      question: 'Quelle est la devise de la République française ?',
-      answers: [
-        'Unité, Égalité, Fraternité',
-        'Liberté, Égalité, Fraternité',
-        'Liberté, Justice, Solidarité',
-        'Honneur, Patrie, Fraternité',
-      ],
-      correctAnswer: 1,
-      explanation: 'La devise de la République française est "Liberté, Égalité, Fraternité". Elle est héritée de la Révolution française de 1789.',
-    },
-  ];
-
   const question = questions[currentQuestion];
-  const isCorrect = selectedAnswer === question.correctAnswer;
-  const progress = ((currentQuestion + 1) / questions.length) * 100;
+  const isCorrect = question ? selectedAnswer === question.correctAnswer : false;
+  const progress = questions.length > 0 ? ((currentQuestion + 1) / questions.length) * 100 : 0;
 
   const handleAnswerSelect = (index: number) => {
-    if (showExplanation) return;
+    if (showExplanation || !question) return;
+
     setSelectedAnswer(index);
     setShowExplanation(true);
+    recordAnswer(question, index);
+
     if (index === question.correctAnswer) {
-      setScore(score + 1);
+      setScore((currentScore) => currentScore + 1);
     }
   };
 
@@ -59,10 +64,32 @@ export const QuizScreen = ({ onNavigate, onBack }: QuizScreenProps) => {
       setCurrentQuestion(currentQuestion + 1);
       setSelectedAnswer(null);
       setShowExplanation(false);
-    } else {
-      onNavigate('quiz-result', { score, total: questions.length });
+      return;
     }
+
+    onNavigate('quiz-result', { score, total: questions.length });
   };
+
+  if (!question) {
+    return (
+      <div className="min-h-screen bg-background pb-20 md:pb-6 md:pl-64">
+        <div className="max-w-3xl mx-auto p-6">
+          <button
+            onClick={onBack}
+            className="w-10 h-10 flex items-center justify-center rounded-xl hover:bg-secondary mb-6"
+          >
+            <ArrowLeft className="w-5 h-5" />
+          </button>
+          <Card padding="lg">
+            <h2 className="mb-2">Aucune question disponible</h2>
+            <p className="text-muted-foreground">
+              Ce parcours ou ce thème ne contient pas encore de questions.
+            </p>
+          </Card>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-background pb-20 md:pb-6 md:pl-64">
@@ -76,7 +103,7 @@ export const QuizScreen = ({ onNavigate, onBack }: QuizScreenProps) => {
           </button>
           <div className="flex items-center gap-2 text-muted-foreground">
             <Clock className="w-4 h-4" />
-            <span>15:24</span>
+            <span>{objective.title}</span>
           </div>
         </div>
 
@@ -90,11 +117,12 @@ export const QuizScreen = ({ onNavigate, onBack }: QuizScreenProps) => {
             </span>
           </div>
           <ProgressBar value={progress} size="lg" />
+          <div className="text-sm text-muted-foreground mt-2">{question.theme}</div>
         </div>
 
         <AnimatePresence mode="wait">
           <motion.div
-            key={currentQuestion}
+            key={question.id}
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -20 }}
@@ -103,7 +131,7 @@ export const QuizScreen = ({ onNavigate, onBack }: QuizScreenProps) => {
             <Card padding="lg" className="mb-6">
               <h2 className="mb-6">{question.question}</h2>
               <div className="space-y-3">
-                {question.answers.map((answer, index) => {
+                {question.options.map((answer, index) => {
                   const isSelected = selectedAnswer === index;
                   const isCorrectAnswer = index === question.correctAnswer;
                   const showAsCorrect = showExplanation && isCorrectAnswer;
@@ -111,7 +139,7 @@ export const QuizScreen = ({ onNavigate, onBack }: QuizScreenProps) => {
 
                   return (
                     <motion.button
-                      key={index}
+                      key={answer}
                       onClick={() => handleAnswerSelect(index)}
                       disabled={showExplanation}
                       whileTap={{ scale: showExplanation ? 1 : 0.98 }}
@@ -192,3 +220,7 @@ export const QuizScreen = ({ onNavigate, onBack }: QuizScreenProps) => {
     </div>
   );
 };
+
+function shuffleQuestions(questions: Question[]): Question[] {
+  return [...questions].sort(() => Math.random() - 0.5);
+}

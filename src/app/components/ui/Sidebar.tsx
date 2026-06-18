@@ -1,16 +1,22 @@
-import { Home, BookOpen, FileText, TrendingUp, Settings } from 'lucide-react';
+import { Home, BookOpen, ClipboardCheck, FileText, TrendingUp, Settings } from 'lucide-react';
 import { motion } from 'motion/react';
+import { type ObjectiveId } from '../../lib/questionBank';
+import { ObjectiveSwitcher } from './ObjectiveSwitcher';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface SidebarProps {
   active: string;
+  objective: ObjectiveId;
+  onObjectiveChange: (objective: ObjectiveId) => void;
   onNavigate: (screen: string) => void;
 }
 
-export const Sidebar = ({ active, onNavigate }: SidebarProps) => {
+export const Sidebar = ({ active, objective, onObjectiveChange, onNavigate }: SidebarProps) => {
   const navItems = [
     { id: 'home', icon: Home, label: 'Accueil' },
     { id: 'themes', icon: BookOpen, label: 'Révision' },
     { id: 'flashcards', icon: FileText, label: 'Fiches' },
+    { id: 'exam', icon: ClipboardCheck, label: 'Examen blanc' },
     { id: 'progression', icon: TrendingUp, label: 'Progression' },
     { id: 'settings', icon: Settings, label: 'Réglages' },
   ];
@@ -30,6 +36,13 @@ export const Sidebar = ({ active, onNavigate }: SidebarProps) => {
       </div>
 
       <nav className="flex-1 p-4">
+        <div className="mb-4">
+          <ObjectiveSwitcher value={objective} onChange={onObjectiveChange} compact />
+        </div>
+        <div className="mb-4">
+          <PWAInstallButton fullWidth />
+        </div>
+
         {navItems.map((item) => {
           const Icon = item.icon;
           const isActive = active === item.id;

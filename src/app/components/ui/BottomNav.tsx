@@ -1,4 +1,4 @@
-import { Home, BookOpen, FileText, TrendingUp, Settings } from 'lucide-react';
+import { Home, BookOpen, ClipboardCheck, FileText, TrendingUp, Settings } from 'lucide-react';
 import { motion } from 'motion/react';
 
 interface BottomNavProps {
@@ -11,6 +11,7 @@ export const BottomNav = ({ active, onNavigate }: BottomNavProps) => {
     { id: 'home', icon: Home, label: 'Accueil' },
     { id: 'themes', icon: BookOpen, label: 'Révision' },
     { id: 'flashcards', icon: FileText, label: 'Fiches' },
+    { id: 'exam', icon: ClipboardCheck, label: 'Examen' },
     { id: 'progression', icon: TrendingUp, label: 'Progrès' },
     { id: 'settings', icon: Settings, label: 'Réglages' },
   ];
