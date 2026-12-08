@@ -8,6 +8,9 @@ import {
 } from './questionBank';
 
 const STORAGE_KEY = 'civicExamProgress:v1';
+const CURRENT_PROGRESS_VERSION = 2;
+const RECENT_SESSION_LIMIT = 5;
+const LOW_SCORE_THRESHOLD = 70;
 
 export interface QuestionProgress {
   questionId: string;
@@ -31,14 +34,48 @@ export interface LessonProgress {
   lastViewedAt: string;
 }
 
+export type AssessmentMode = 'quiz' | 'questionnaire' | 'quick' | 'errors' | 'exam';
+export type EvolutionTrendDirection = 'up' | 'down' | 'neutral';
+
+export interface CompletedAssessmentSession {
+  id: string;
+  objective: ObjectiveId;
+  mode: AssessmentMode;
+  score: number;
+  totalQuestions: number;
+  percentage: number;
+  completedAt: string;
+  durationSeconds: number | null;
+  questionIds: string[];
+  themeIds: string[];
+}
+
 export interface ObjectiveProgress {
   questions: Record<string, QuestionProgress>;
   lessons: Record<string, LessonProgress>;
+  sessions: Record<string, CompletedAssessmentSession>;
 }
 
 export interface ProgressState {
-  version: 1;
+  version: 2;
   objectives: Partial<Record<ObjectiveId, ObjectiveProgress>>;
+}
+
+interface LegacyProgressState {
+  version: 1;
+  objectives?: Partial<Record<ObjectiveId, Partial<ObjectiveProgress>>>;
+}
+
+export interface RecordAssessmentSessionInput {
+  id?: string;
+  objective: string | null | undefined;
+  mode: AssessmentMode;
+  score: number;
+  totalQuestions: number;
+  durationSeconds?: number | null;
+  questionIds: string[];
+  themeIds: string[];
+  completedAt?: string;
 }
 
 export interface ThemeProgressSummary {
@@ -59,6 +96,27 @@ export interface ThemeProgressSummary {
 export interface ErrorReviewItem {
   question: Question;
   progress: QuestionProgress;
+}
+
+export interface EvolutionTrend {
+  direction: EvolutionTrendDirection;
+  delta: number;
+}
+
+export interface ObjectiveEvolutionSummary {
+  totalSessions: number;
+  bestScorePercentage: number;
+  recentAveragePercentage: number;
+  trend: EvolutionTrend;
+  lastSession: CompletedAssessmentSession | null;
+}
+
+export interface WeakAreaSummary {
+  themeId: string;
+  theme: string;
+  unresolvedErrors: number;
+  lowScoreSessions: number;
+  lastPracticedAt: string | null;
 }
 
 export function recordAnswer(question: Question, selectedAnswer: number): QuestionProgress {
@@ -87,6 +145,32 @@ export function recordAnswer(question: Question, selectedAnswer: number): Questi
   objective.questions[question.id] = updated;
   writeProgressState(state);
   return updated;
+}
+
+export function recordAssessmentSession(input: RecordAssessmentSessionInput): CompletedAssessmentSession {
+  const state = readProgressState();
+  const objectiveId = normalizeObjectiveId(input.objective);
+  const objective = ensureObjectiveProgress(state, objectiveId);
+  const completedAt = input.completedAt ?? new Date().toISOString();
+  const percentageValue = percentage(input.score, input.totalQuestions);
+  const id = input.id ?? createSessionId(objectiveId, input.mode, completedAt, input.questionIds);
+
+  const session: CompletedAssessmentSession = {
+    id,
+    objective: objectiveId,
+    mode: input.mode,
+    score: input.score,
+    totalQuestions: input.totalQuestions,
+    percentage: percentageValue,
+    completedAt,
+    durationSeconds: input.durationSeconds ?? null,
+    questionIds: unique(input.questionIds),
+    themeIds: unique(input.themeIds),
+  };
+
+  objective.sessions[id] = session;
+  writeProgressState(state);
+  return session;
 }
 
 export function recordLessonViewed(lesson: Lesson): LessonProgress {
@@ -150,6 +234,75 @@ export function dismissError(objective: string | null | undefined, questionId: s
   progress.mastered = true;
   progress.currentCorrectStreak = Math.max(progress.currentCorrectStreak, 2);
   writeProgressState(state);
+}
+
+export function getCompletedAssessmentSessions(
+  objective: string | null | undefined,
+): CompletedAssessmentSession[] {
+  const objectiveId = normalizeObjectiveId(objective);
+  const sessions = readProgressState().objectives[objectiveId]?.sessions ?? {};
+
+  return Object.values(sessions).sort((a, b) => b.completedAt.localeCompare(a.completedAt));
+}
+
+export function getObjectiveEvolutionSummary(
+  objective: string | null | undefined,
+): ObjectiveEvolutionSummary {
+  const sessions = getCompletedAssessmentSessions(objective);
+  const totalSessions = sessions.length;
+  const bestScorePercentage = totalSessions === 0 ? 0 : Math.max(...sessions.map((session) => session.percentage));
+  const recentSessions = sessions.slice(0, RECENT_SESSION_LIMIT);
+  const comparisonSize = Math.min(RECENT_SESSION_LIMIT, Math.floor(totalSessions / 2));
+  const trendRecentSessions = sessions.slice(0, comparisonSize);
+  const trendEarlierSessions = sessions.slice(comparisonSize, comparisonSize * 2);
+  const recentAveragePercentage = averagePercentage(recentSessions);
+  const trendRecentAveragePercentage = averagePercentage(trendRecentSessions);
+  const trendEarlierAveragePercentage = averagePercentage(trendEarlierSessions);
+  const lastSession = sessions[0] ?? null;
+
+  return {
+    totalSessions,
+    bestScorePercentage,
+    recentAveragePercentage,
+    trend: calculateTrend(trendRecentAveragePercentage, trendEarlierAveragePercentage, totalSessions),
+    lastSession,
+  };
+}
+
+export function getWeakAreaSummaries(objective: string | null | undefined): WeakAreaSummary[] {
+  const objectiveId = normalizeObjectiveId(objective);
+  const state = readProgressState().objectives[objectiveId];
+  const questionProgress = state?.questions ?? {};
+  const sessions = Object.values(state?.sessions ?? {});
+  const questions = getQuestionBank(objectiveId);
+  const themeNames = new Map(questions.map((question) => [question.themeId, question.theme]));
+  const weakAreas = new Map<string, WeakAreaSummary>();
+
+  for (const progress of Object.values(questionProgress)) {
+    if (progress.wrongAttempts <= 0 || progress.mastered) continue;
+
+    const existing = weakAreas.get(progress.themeId) ?? createWeakArea(progress.themeId, progress.theme);
+    existing.unresolvedErrors += 1;
+    existing.lastPracticedAt = maxDate(existing.lastPracticedAt, progress.lastAnsweredAt);
+    weakAreas.set(progress.themeId, existing);
+  }
+
+  for (const session of sessions) {
+    if (session.percentage >= LOW_SCORE_THRESHOLD) continue;
+
+    for (const themeId of session.themeIds) {
+      const existing = weakAreas.get(themeId) ?? createWeakArea(themeId, themeNames.get(themeId) ?? themeId);
+      existing.lowScoreSessions += 1;
+      existing.lastPracticedAt = maxDate(existing.lastPracticedAt, session.completedAt);
+      weakAreas.set(themeId, existing);
+    }
+  }
+
+  return Array.from(weakAreas.values()).sort((a, b) => {
+    const severity = b.unresolvedErrors + b.lowScoreSessions - (a.unresolvedErrors + a.lowScoreSessions);
+    if (severity !== 0) return severity;
+    return (b.lastPracticedAt ?? '').localeCompare(a.lastPracticedAt ?? '');
+  });
 }
 
 export function getThemeProgress(
@@ -230,9 +383,7 @@ export function readProgressState(): ProgressState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return createEmptyState();
-    const parsed = JSON.parse(raw) as ProgressState;
-    if (parsed.version !== 1 || !parsed.objectives) return createEmptyState();
-    return parsed;
+    return migrateProgressState(JSON.parse(raw));
   } catch {
     return createEmptyState();
   }
@@ -248,6 +399,7 @@ function ensureObjectiveProgress(state: ProgressState, objective: ObjectiveId): 
     state.objectives[objective] = {
       questions: {},
       lessons: {},
+      sessions: {},
     };
   }
 
@@ -256,12 +408,98 @@ function ensureObjectiveProgress(state: ProgressState, objective: ObjectiveId): 
 
 function createEmptyState(): ProgressState {
   return {
-    version: 1,
+    version: CURRENT_PROGRESS_VERSION,
     objectives: {},
   };
+}
+
+function migrateProgressState(parsed: unknown): ProgressState {
+  if (!parsed || typeof parsed !== 'object') return createEmptyState();
+
+  const candidate = parsed as Partial<ProgressState | LegacyProgressState>;
+
+  if (candidate.version === CURRENT_PROGRESS_VERSION && candidate.objectives) {
+    return {
+      version: CURRENT_PROGRESS_VERSION,
+      objectives: normalizeObjectives(candidate.objectives),
+    };
+  }
+
+  if (candidate.version === 1 && candidate.objectives) {
+    return {
+      version: CURRENT_PROGRESS_VERSION,
+      objectives: normalizeObjectives(candidate.objectives),
+    };
+  }
+
+  return createEmptyState();
+}
+
+function normalizeObjectives(
+  objectives: Partial<Record<ObjectiveId, Partial<ObjectiveProgress>>> | undefined,
+): ProgressState['objectives'] {
+  const normalized: ProgressState['objectives'] = {};
+
+  for (const objective of Object.keys(objectives ?? {}) as ObjectiveId[]) {
+    const progress = objectives?.[objective];
+    normalized[objective] = {
+      questions: progress?.questions ?? {},
+      lessons: progress?.lessons ?? {},
+      sessions: progress?.sessions ?? {},
+    };
+  }
+
+  return normalized;
 }
 
 function percentage(value: number, total: number): number {
   if (total === 0) return 0;
   return Math.round((value / total) * 100);
+}
+
+function averagePercentage(sessions: CompletedAssessmentSession[]): number {
+  if (sessions.length === 0) return 0;
+  return Math.round(sessions.reduce((sum, session) => sum + session.percentage, 0) / sessions.length);
+}
+
+function calculateTrend(
+  recentAverage: number,
+  earlierAverage: number,
+  totalSessions: number,
+): EvolutionTrend {
+  if (totalSessions < 2 || earlierAverage === 0) {
+    return { direction: 'neutral', delta: 0 };
+  }
+
+  const delta = recentAverage - earlierAverage;
+  const direction: EvolutionTrendDirection = Math.abs(delta) < 3 ? 'neutral' : delta > 0 ? 'up' : 'down';
+  return { direction, delta };
+}
+
+function createWeakArea(themeId: string, theme: string): WeakAreaSummary {
+  return {
+    themeId,
+    theme,
+    unresolvedErrors: 0,
+    lowScoreSessions: 0,
+    lastPracticedAt: null,
+  };
+}
+
+function maxDate(current: string | null, next: string): string {
+  if (!current) return next;
+  return next.localeCompare(current) > 0 ? next : current;
+}
+
+function unique(values: string[]): string[] {
+  return Array.from(new Set(values));
+}
+
+function createSessionId(
+  objective: ObjectiveId,
+  mode: AssessmentMode,
+  completedAt: string,
+  questionIds: string[],
+): string {
+  return `${objective}:${mode}:${completedAt}:${questionIds.join(',')}`;
 }

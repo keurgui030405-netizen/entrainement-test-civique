@@ -2,14 +2,17 @@ import { useEffect } from 'react';
 import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 import { motion } from 'motion/react';
-import { AlertCircle, Home, RotateCcw, Target, Trophy } from 'lucide-react';
+import { AlertCircle, Home, RotateCcw, Target, TrendingUp, Trophy } from 'lucide-react';
 import confetti from 'canvas-confetti';
+import { getObjectiveEvolutionSummary } from '../../lib/progressStore';
 
 interface QuizResultScreenProps {
   score: number;
   total: number;
   passingScore?: number;
   mode?: 'exam' | 'quiz';
+  objective?: string;
+  sessionId?: string;
   onNavigate: (screen: string, data?: any) => void;
 }
 
@@ -18,12 +21,15 @@ export const QuizResultScreen = ({
   total = 10,
   passingScore,
   mode = 'quiz',
+  objective,
   onNavigate,
 }: QuizResultScreenProps) => {
   const percentage = Math.round((score / total) * 100);
   const requiredScore = passingScore ?? Math.ceil(total * 0.7);
   const isPassed = score >= requiredScore;
   const isExam = mode === 'exam';
+  const evolution = getObjectiveEvolutionSummary(objective ?? localStorage.getItem('userObjective'));
+  const trendLabel = getTrendLabel(evolution.trend.direction, evolution.trend.delta);
 
   useEffect(() => {
     if (isPassed) {
@@ -96,6 +102,38 @@ export const QuizResultScreen = ({
           </Card>
         </div>
 
+        <Card padding="lg" className="mb-6">
+          <div className="flex items-center gap-3 mb-4">
+            <div className="w-10 h-10 rounded-xl bg-accent flex items-center justify-center">
+              <TrendingUp className="w-5 h-5 text-primary" />
+            </div>
+            <div>
+              <h3>Evolution</h3>
+              <p className="text-sm text-muted-foreground">
+                {evolution.totalSessions > 0
+                  ? `${evolution.totalSessions} session${evolution.totalSessions > 1 ? 's' : ''} terminee${
+                      evolution.totalSessions > 1 ? 's' : ''
+                    }`
+                  : 'Aucune session terminee pour le moment'}
+              </p>
+            </div>
+          </div>
+          <div className="grid grid-cols-3 gap-3 text-center">
+            <div>
+              <div className="text-2xl">{evolution.bestScorePercentage}%</div>
+              <div className="text-xs text-muted-foreground">Meilleur score</div>
+            </div>
+            <div>
+              <div className="text-2xl">{evolution.recentAveragePercentage}%</div>
+              <div className="text-xs text-muted-foreground">Moyenne recente</div>
+            </div>
+            <div>
+              <div className="text-2xl">{trendLabel.value}</div>
+              <div className="text-xs text-muted-foreground">{trendLabel.label}</div>
+            </div>
+          </div>
+        </Card>
+
         <div className="space-y-3">
           <Button onClick={() => onNavigate('errors')} variant="outline" fullWidth size="lg">
             <RotateCcw className="w-5 h-5 mr-2" />
@@ -110,3 +148,9 @@ export const QuizResultScreen = ({
     </div>
   );
 };
+
+function getTrendLabel(direction: 'up' | 'down' | 'neutral', delta: number) {
+  if (direction === 'up') return { value: `+${delta}`, label: 'Progression' };
+  if (direction === 'down') return { value: String(delta), label: 'A surveiller' };
+  return { value: 'Stable', label: 'Tendance' };
+}

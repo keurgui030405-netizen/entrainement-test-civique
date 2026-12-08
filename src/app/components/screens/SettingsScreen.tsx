@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Card } from '../ui/Card';
-import { ArrowLeft, Moon, Sun, Type, Globe, Database, RotateCcw, ChevronRight } from 'lucide-react';
+import { ArrowLeft, Moon, Sun, Type, Globe, Database, RotateCcw, ChevronRight, type LucideIcon } from 'lucide-react';
 import * as Switch from '@radix-ui/react-switch';
 
 interface SettingsScreenProps {
@@ -12,7 +12,17 @@ export const SettingsScreen = ({ onBack }: SettingsScreenProps) => {
   const [fontSize, setFontSize] = useState('medium');
   const [language, setLanguage] = useState('fr');
 
-  const settingsSections = [
+  type SettingItem = {
+    icon: LucideIcon;
+    label: string;
+    type: 'switch' | 'select' | 'info' | 'button';
+    value?: boolean | string;
+    onChange?: (value: boolean) => void;
+    options?: string[];
+    destructive?: boolean;
+  };
+
+  const settingsSections: Array<{ title: string; items: SettingItem[] }> = [
     {
       title: 'Apparence',
       items: [

@@ -3,7 +3,7 @@ import { motion } from 'motion/react';
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: 'primary' | 'secondary' | 'outline' | 'ghost' | 'success' | 'danger';
-  size?: 'sm' | 'md' | 'lg';
+  size?: 'sm' | 'md' | 'lg' | 'default' | 'icon';
   fullWidth?: boolean;
 }
 
@@ -24,6 +24,8 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       sm: 'px-4 py-2 min-h-[40px]',
       md: 'px-6 py-3 min-h-[52px]',
       lg: 'px-8 py-4 min-h-[60px]',
+      default: 'px-6 py-3 min-h-[52px]',
+      icon: 'h-10 w-10 p-0',
     };
 
     return (
@@ -31,7 +33,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
         ref={ref}
         whileTap={{ scale: 0.98 }}
         className={`${baseStyles} ${variants[variant]} ${sizes[size]} ${fullWidth ? 'w-full' : ''} ${className}`}
-        {...props}
+        {...(props as any)}
       >
         {children}
       </motion.button>
@@ -40,3 +42,26 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
 );
 
 Button.displayName = 'Button';
+
+export function buttonVariants({
+  variant = 'default',
+  size = 'default',
+}: {
+  variant?: 'default' | 'outline' | 'ghost';
+  size?: 'default' | 'sm' | 'md' | 'lg' | 'icon';
+} = {}) {
+  const variants = {
+    default: 'bg-primary text-primary-foreground hover:opacity-90',
+    outline: 'border-2 border-primary text-primary hover:bg-accent',
+    ghost: 'text-foreground hover:bg-secondary',
+  };
+  const sizes = {
+    default: 'px-4 py-2',
+    sm: 'h-9 rounded-md px-3',
+    md: 'h-10 rounded-md px-4',
+    lg: 'h-11 rounded-md px-8',
+    icon: 'h-9 w-9',
+  };
+
+  return `${variants[variant]} ${sizes[size]} inline-flex items-center justify-center rounded-md`;
+}

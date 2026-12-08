@@ -5,10 +5,22 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'fs'
 
+const certificateKeyPath = path.resolve(__dirname, 'localhost+2-key.pem')
+const certificatePath = path.resolve(__dirname, 'localhost+2.pem')
+const hasCertificates = fs.existsSync(certificateKeyPath) && fs.existsSync(certificatePath)
+const useHttps = process.env.CIVIC_DEV_HTTPS !== 'false' && hasCertificates
+const allowTunnelHost = process.env.CIVIC_DEV_TUNNEL === 'true'
+const httpsConfig = useHttps
+  ? {
+      key: fs.readFileSync(certificateKeyPath),
+      cert: fs.readFileSync(certificatePath),
+    }
+  : undefined
+
 function figmaAssetResolver() {
   return {
     name: 'figma-asset-resolver',
-    resolveId(id) {
+    resolveId(id: string) {
       if (id.startsWith('figma:asset/')) {
         const filename = id.replace('figma:asset/', '')
         return path.resolve(__dirname, 'src/assets', filename)
@@ -47,8 +59,8 @@ export default defineConfig({
         background_color: '#ffffff',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/',
-        scope: '/',
+        start_url: '.',
+        scope: '.',
         categories: ['education', 'productivity'],
 
         icons: [
@@ -73,6 +85,22 @@ export default defineConfig({
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable',
+          },
+        ],
+
+        screenshots: [
+          {
+            src: '/screenshots/desktop-wide.png',
+            sizes: '1280x720',
+            type: 'image/png',
+            form_factor: 'wide',
+            label: 'Tableau de bord desktop de Civic Exam Prep',
+          },
+          {
+            src: '/screenshots/mobile.png',
+            sizes: '390x844',
+            type: 'image/png',
+            label: 'Accueil mobile de Civic Exam Prep',
           },
         ],
       },
@@ -141,19 +169,15 @@ export default defineConfig({
   },
 
    server: {
-    https: {
-      key: fs.readFileSync('./localhost+2-key.pem'),
-      cert: fs.readFileSync('./localhost+2.pem'),
-    },
+    ...(httpsConfig ? { https: httpsConfig } : {}),
+    ...(allowTunnelHost ? { allowedHosts: true } : {}),
     host: true,
   },
 
   preview: {
     host: true,
-    https: {
-      key: fs.readFileSync('./localhost+2-key.pem'),
-      cert: fs.readFileSync('./localhost+2.pem'),
-    },
+    ...(httpsConfig ? { https: httpsConfig } : {}),
+    ...(allowTunnelHost ? { allowedHosts: true } : {}),
   },
 
   assetsInclude: ['**/*.svg', '**/*.csv'],

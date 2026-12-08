@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 import { ProgressBar } from '../ui/ProgressBar';
-import { AlertCircle, CheckCircle2, Clock } from 'lucide-react';
+import { AlertCircle, CheckCircle2, ChevronDown, ChevronUp, Clock } from 'lucide-react';
 import { getObjectiveDefinition, getQuestionBank, type Question } from '../../lib/questionBank';
-import { recordAnswer } from '../../lib/progressStore';
+import { recordAnswer, recordAssessmentSession } from '../../lib/progressStore';
+import { getElapsedDuration } from '../../lib/assessmentTiming';
 
 const EXAM_QUESTION_COUNT = 40;
 const EXAM_DURATION_SECONDS = 45 * 60;
@@ -20,11 +21,14 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
   const objective = getObjectiveDefinition(localStorage.getItem('userObjective'));
   const questions = useMemo(() => buildExamQuestions(getQuestionBank(objective.id)), [objective.id]);
   const [timeLeft, setTimeLeft] = useState(EXAM_DURATION_SECONDS);
+  const timeLeftRef = useRef(EXAM_DURATION_SECONDS);
   const [currentQuestion, setCurrentQuestion] = useState(0);
+  const [showQuestionNavigator, setShowQuestionNavigator] = useState(false);
   const [selectedAnswers, setSelectedAnswers] = useState<(number | null)[]>(
     () => new Array(questions.length).fill(null),
   );
-  const [isFinished, setIsFinished] = useState(false);
+  const sessionIdRef = useRef(`${objective.id}:exam:${Date.now()}`);
+  const isFinishedRef = useRef(false);
 
   const totalQuestions = questions.length;
   const answeredCount = selectedAnswers.filter((answer) => answer !== null).length;
@@ -39,12 +43,15 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
     const timer = window.setInterval(() => {
       setTimeLeft((prev) => {
         if (prev <= 1) {
+          timeLeftRef.current = 0;
           window.clearInterval(timer);
           finishExam();
           return 0;
         }
 
-        return prev - 1;
+        const nextTimeLeft = prev - 1;
+        timeLeftRef.current = nextTimeLeft;
+        return nextTimeLeft;
       });
     }, 1000);
 
@@ -58,9 +65,9 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
   };
 
   const finishExam = () => {
-    if (isFinished) return;
+    if (isFinishedRef.current) return;
 
-    setIsFinished(true);
+    isFinishedRef.current = true;
 
     let score = 0;
 
@@ -75,11 +82,24 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
       }
     });
 
+    const session = recordAssessmentSession({
+      id: sessionIdRef.current,
+      objective: objective.id,
+      mode: 'exam',
+      score,
+      totalQuestions,
+      durationSeconds: getElapsedDuration(EXAM_DURATION_SECONDS, timeLeftRef.current),
+      questionIds: questions.map((item) => item.id),
+      themeIds: questions.map((item) => item.themeId),
+    });
+
     onNavigate('quiz-result', {
       score,
       total: totalQuestions,
       passingScore: PASSING_SCORE,
       mode: 'exam',
+      objective: objective.id,
+      sessionId: session.id,
     });
   };
 
@@ -100,35 +120,35 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
 
   return (
     <div className="min-h-screen bg-background pb-20 md:pb-6 md:pl-64">
-      <div className="max-w-3xl mx-auto p-6">
-        <Card padding="lg" className="mb-6 sticky top-6 z-10 bg-card/95 backdrop-blur-sm">
-          <div className="flex items-center justify-between gap-4">
+      <div className="max-w-3xl mx-auto p-3 sm:p-6">
+        <Card padding="sm" className="mb-3 sm:mb-6 sticky top-0 sm:top-6 z-10 bg-card/95 backdrop-blur-sm">
+          <div className="flex items-center justify-between gap-3 sm:gap-4 min-w-0">
             <div>
               <div className="text-sm text-muted-foreground mb-1">Examen blanc · {objective.title}</div>
-              <div className="flex items-center gap-2">
+              <div className="text-sm sm:text-base">
                 <span>
                   {answeredCount} / {totalQuestions} répondu{answeredCount > 1 ? 's' : ''}
                 </span>
               </div>
-              <div className="text-xs text-muted-foreground mt-1">
+              <div className="hidden sm:block text-xs text-muted-foreground mt-1">
                 Objectif: {PASSING_SCORE}/{EXAM_QUESTION_COUNT} bonnes réponses
               </div>
             </div>
             <div className={`text-center ${isLowTime ? 'text-destructive' : ''}`}>
-              <div className="flex items-center gap-2 mb-1">
-                <Clock className="w-4 h-4" />
-                <span className="text-sm">Temps restant</span>
+              <div className="flex items-center justify-center gap-1 sm:gap-2 mb-0 sm:mb-1">
+                <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                <span className="hidden sm:inline text-sm">Temps restant</span>
               </div>
-              <div className="text-2xl tabular-nums">
+              <div className="text-xl sm:text-2xl tabular-nums">
                 {String(minutes).padStart(2, '0')}:{String(seconds).padStart(2, '0')}
               </div>
             </div>
           </div>
-          <ProgressBar value={(answeredCount / totalQuestions) * 100} size="sm" className="mt-4" />
+          <ProgressBar value={(answeredCount / totalQuestions) * 100} size="sm" className="mt-2 sm:mt-4" />
         </Card>
 
-        <Card padding="lg" className="mb-6">
-          <div className="flex items-center justify-between gap-3 mb-4">
+        <Card padding="sm" className="mb-3 sm:mb-6 sm:p-6">
+          <div className="flex items-center justify-between gap-3 mb-3 sm:mb-4">
             <div className="text-sm text-muted-foreground">
               Question {currentQuestion + 1} / {totalQuestions}
             </div>
@@ -138,14 +158,14 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
           </div>
 
           <h2 className="mb-2">{question.question}</h2>
-          <div className="text-sm text-muted-foreground mb-6">{question.theme}</div>
+          <div className="text-sm text-muted-foreground mb-4 sm:mb-6">{question.theme}</div>
 
-          <div className="space-y-3">
+          <div className="space-y-2 sm:space-y-3">
             {question.options.map((answer, index) => (
               <button
                 key={`${question.id}-${index}`}
                 onClick={() => selectAnswer(index)}
-                className={`w-full p-4 rounded-2xl border-2 text-left transition-all ${
+                className={`w-full p-3 sm:p-4 rounded-2xl border-2 text-left transition-all ${
                   selectedAnswers[currentQuestion] === index
                     ? 'border-primary bg-accent'
                     : 'border-border hover:border-primary/50 hover:bg-accent/50'
@@ -168,25 +188,45 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
           </div>
         </Card>
 
-        <div className="grid grid-cols-8 md:grid-cols-10 gap-2 mb-6">
-          {questions.map((_, index) => (
-            <button
-              key={index}
-              onClick={() => setCurrentQuestion(index)}
-              className={`aspect-square rounded-lg border-2 flex items-center justify-center transition-all text-sm ${
-                index === currentQuestion
-                  ? 'border-primary bg-primary text-white'
-                  : selectedAnswers[index] !== null
-                  ? 'border-success bg-success/10 text-success'
-                  : 'border-border hover:border-primary/50'
-              }`}
-            >
-              {index + 1}
-            </button>
-          ))}
+        <div className="mb-3 sm:mb-6">
+          <button
+            type="button"
+            aria-expanded={showQuestionNavigator}
+            onClick={() => setShowQuestionNavigator((isOpen) => !isOpen)}
+            className="w-full flex items-center justify-between gap-3 rounded-2xl border-2 border-border px-4 py-3 text-left hover:border-primary/50 hover:bg-accent/50 transition-colors"
+          >
+            <span className="text-sm">
+              Naviguer dans les questions · {answeredCount}/{totalQuestions} répondues
+            </span>
+            {showQuestionNavigator ? <ChevronUp className="w-5 h-5" /> : <ChevronDown className="w-5 h-5" />}
+          </button>
+
+          {showQuestionNavigator && (
+            <div className="grid grid-cols-8 md:grid-cols-10 gap-2 mt-3">
+              {questions.map((_, index) => (
+                <button
+                  type="button"
+                  key={index}
+                  aria-label={`Aller à la question ${index + 1}`}
+                  aria-current={index === currentQuestion ? 'step' : undefined}
+                  onClick={() => setCurrentQuestion(index)}
+                  className={`aspect-square rounded-lg border-2 flex items-center justify-center transition-all text-sm ${
+                    index === currentQuestion
+                      ? 'border-primary bg-primary text-white'
+                      : selectedAnswers[index] !== null
+                      ? 'border-success bg-success/10 text-success'
+                      : 'border-border hover:border-primary/50'
+                  }`}
+                >
+                  {index + 1}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
-        <div className="flex gap-3">
+        <div className="sticky bottom-0 z-10 -mx-3 px-3 py-3 bg-background/95 backdrop-blur-sm sm:static sm:mx-0 sm:px-0 sm:py-0 sm:bg-transparent">
+          <div className="flex gap-2 sm:gap-3">
           <Button
             variant="outline"
             onClick={() => setCurrentQuestion(Math.max(currentQuestion - 1, 0))}
@@ -205,6 +245,7 @@ export const ExamModeScreen = ({ onNavigate, onBack }: ExamModeScreenProps) => {
               Terminer l'examen
             </Button>
           )}
+          </div>
         </div>
 
         <Card padding="lg" className="mt-6 bg-accent border-primary/20">

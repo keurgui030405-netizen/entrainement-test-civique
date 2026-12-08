@@ -9,9 +9,12 @@ import {
   type ThemeSummary,
 } from '../../lib/questionBank';
 import {
+  getObjectiveEvolutionSummary,
   getObjectiveProgressSummary,
   getThemeProgress,
+  getWeakAreaSummaries,
   type ThemeProgressSummary,
+  type WeakAreaSummary,
 } from '../../lib/progressStore';
 
 interface ProgressionScreenProps {
@@ -22,6 +25,8 @@ interface ProgressionScreenProps {
 export const ProgressionScreen = ({ objective, onBack }: ProgressionScreenProps) => {
   const objectiveDefinition = getObjectiveDefinition(objective);
   const summary = getObjectiveProgressSummary(objective);
+  const evolution = getObjectiveEvolutionSummary(objective);
+  const weakAreas = getWeakAreaSummaries(objective).slice(0, 3);
   const themes = getCombinedThemeSummaries(objective).map((theme) => ({
     ...theme,
     progress: getThemeProgress(objective, theme.id),
@@ -87,6 +92,24 @@ export const ProgressionScreen = ({ objective, onBack }: ProgressionScreenProps)
           />
         </div>
 
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+          <EvolutionCard
+            title="Sessions"
+            value={String(evolution.totalSessions)}
+            detail={evolution.totalSessions > 0 ? 'Questionnaires termines' : 'Aucun questionnaire termine'}
+          />
+          <EvolutionCard
+            title="Meilleur score"
+            value={`${evolution.bestScorePercentage}%`}
+            detail={evolution.totalSessions > 0 ? 'Depuis le debut' : 'En attente'}
+          />
+          <EvolutionCard
+            title="Moyenne recente"
+            value={`${evolution.recentAveragePercentage}%`}
+            detail={getTrendText(evolution.trend.direction, evolution.trend.delta)}
+          />
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
           <ProgressPanel
             title="Quiz"
@@ -98,6 +121,29 @@ export const ProgressionScreen = ({ objective, onBack }: ProgressionScreenProps)
             value={summary.lessonProgress}
             detail={`${summary.viewedLessons} fiches vues sur ${summary.totalLessons}`}
           />
+        </div>
+
+        <div className="mb-6">
+          <h3 className="mb-4">Zones a renforcer</h3>
+          {weakAreas.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {weakAreas.map((area) => (
+                <WeakAreaCard key={area.themeId} area={area} />
+              ))}
+            </div>
+          ) : (
+            <Card padding="lg">
+              <div className="flex items-start gap-3">
+                <Award className="w-5 h-5 text-success mt-0.5" />
+                <div>
+                  <h4 className="mb-1">Aucune zone faible detectee</h4>
+                  <p className="text-sm text-muted-foreground">
+                    Terminez des questionnaires pour obtenir des recommandations plus precises.
+                  </p>
+                </div>
+              </div>
+            </Card>
+          )}
         </div>
 
         <div>
@@ -135,6 +181,19 @@ function StatCard({
   );
 }
 
+function EvolutionCard({ title, value, detail }: { title: string; value: string; detail: string }) {
+  return (
+    <Card padding="lg">
+      <div className="flex items-center justify-between mb-2">
+        <h3>{title}</h3>
+        <TrendingUp className="w-5 h-5 text-primary" />
+      </div>
+      <div className="text-3xl mb-1">{value}</div>
+      <p className="text-sm text-muted-foreground">{detail}</p>
+    </Card>
+  );
+}
+
 function ProgressPanel({ title, value, detail }: { title: string; value: number; detail: string }) {
   return (
     <Card padding="lg">
@@ -144,6 +203,26 @@ function ProgressPanel({ title, value, detail }: { title: string; value: number;
       </div>
       <ProgressBar value={value} color={value >= 80 ? 'success' : value >= 40 ? 'primary' : 'destructive'} size="lg" />
       <p className="text-sm text-muted-foreground mt-3">{detail}</p>
+    </Card>
+  );
+}
+
+function WeakAreaCard({ area }: { area: WeakAreaSummary }) {
+  return (
+    <Card padding="lg">
+      <div className="flex items-start gap-3">
+        <AlertCircle className="w-5 h-5 text-destructive mt-0.5 flex-shrink-0" />
+        <div>
+          <h4 className="mb-2">{area.theme}</h4>
+          <div className="space-y-1 text-sm text-muted-foreground">
+            <div>{area.unresolvedErrors} erreur{area.unresolvedErrors > 1 ? 's' : ''} a revoir</div>
+            <div>
+              {area.lowScoreSessions} session{area.lowScoreSessions > 1 ? 's' : ''} difficile
+              {area.lowScoreSessions > 1 ? 's' : ''}
+            </div>
+          </div>
+        </div>
+      </div>
     </Card>
   );
 }
@@ -180,6 +259,12 @@ function ThemeProgressCard({
       </div>
     </Card>
   );
+}
+
+function getTrendText(direction: 'up' | 'down' | 'neutral', delta: number): string {
+  if (direction === 'up') return `En hausse de ${delta} points`;
+  if (direction === 'down') return `En baisse de ${Math.abs(delta)} points`;
+  return 'Tendance stable';
 }
 
 function getCombinedThemeSummaries(objective: ObjectiveId): ThemeSummary[] {

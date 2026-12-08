@@ -68,9 +68,10 @@ export default function App() {
     }
   }, []);
 
-  const navigate = (screen: Screen, data?: any) => {
+  const navigate = (screen: string, data?: any) => {
+    const nextScreen = screen as Screen;
     setHistory([...history, currentScreen]);
-    setCurrentScreen({ screen, data });
+    setCurrentScreen({ screen: nextScreen, data });
   };
 
   const goBack = () => {
@@ -145,6 +146,8 @@ export default function App() {
             total={currentScreen.data?.total || 10}
             passingScore={currentScreen.data?.passingScore}
             mode={currentScreen.data?.mode}
+            objective={currentScreen.data?.objective}
+            sessionId={currentScreen.data?.sessionId}
             onNavigate={navigate}
           />
         );

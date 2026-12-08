@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 import { ProgressBar } from '../ui/ProgressBar';
@@ -10,7 +10,7 @@ import {
   getQuestionsByTheme,
   type Question,
 } from '../../lib/questionBank';
-import { getErrors, recordAnswer } from '../../lib/progressStore';
+import { getErrors, recordAnswer, recordAssessmentSession, type AssessmentMode } from '../../lib/progressStore';
 
 interface QuizScreenProps {
   data?: {
@@ -42,6 +42,8 @@ export const QuizScreen = ({ data, onNavigate, onBack }: QuizScreenProps) => {
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [showExplanation, setShowExplanation] = useState(false);
   const [score, setScore] = useState(0);
+  const startedAtRef = useRef(Date.now());
+  const sessionIdRef = useRef(createSessionId(objective.id, data));
 
   const question = questions[currentQuestion];
   const isCorrect = question ? selectedAnswer === question.correctAnswer : false;
@@ -67,7 +69,24 @@ export const QuizScreen = ({ data, onNavigate, onBack }: QuizScreenProps) => {
       return;
     }
 
-    onNavigate('quiz-result', { score, total: questions.length });
+    const session = recordAssessmentSession({
+      id: sessionIdRef.current,
+      objective: objective.id,
+      mode: getAssessmentMode(data),
+      score,
+      totalQuestions: questions.length,
+      durationSeconds: Math.round((Date.now() - startedAtRef.current) / 1000),
+      questionIds: questions.map((item) => item.id),
+      themeIds: questions.map((item) => item.themeId),
+    });
+
+    onNavigate('quiz-result', {
+      score,
+      total: questions.length,
+      mode: 'quiz',
+      objective: objective.id,
+      sessionId: session.id,
+    });
   };
 
   if (!question) {
@@ -223,4 +242,16 @@ export const QuizScreen = ({ data, onNavigate, onBack }: QuizScreenProps) => {
 
 function shuffleQuestions(questions: Question[]): Question[] {
   return [...questions].sort(() => Math.random() - 0.5);
+}
+
+function getAssessmentMode(data: QuizScreenProps['data']): AssessmentMode {
+  if (data?.type === 'quick') return 'quick';
+  if (data?.type === 'errors') return 'errors';
+  if (data?.themeId || data?.questionIds) return 'questionnaire';
+  return 'quiz';
+}
+
+function createSessionId(objectiveId: string, data: QuizScreenProps['data']): string {
+  const scope = data?.type ?? data?.themeId ?? data?.questionIds?.join('-') ?? 'all';
+  return `${objectiveId}:${scope}:${Date.now()}`;
 }

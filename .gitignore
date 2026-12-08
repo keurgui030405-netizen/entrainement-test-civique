@@ -15,3 +15,21 @@ Thumbs.db
 
 .vite/
 coverage/
+
+# Generated PWA/service-worker files
+dev-dist/
+
+# Local HTTPS certificates
+*.pem
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Editor settings and temporary files
+.vscode/
+.idea/
+*.swp
+
+# Tool caches
+.cache/
+.eslintcache
